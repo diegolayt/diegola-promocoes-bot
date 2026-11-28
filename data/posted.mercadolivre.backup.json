@@ -1,37 +1,5 @@
 [
   {
-    "itemId": "MLB4256696421",
-    "productKey": "e6ad6b20e76f3aca",
-    "titleHash": "63fbb386c85e9033",
-    "category": "refrigeração",
-    "sourceCategoryId": "MLB1576",
-    "reservedAt": "2026-11-20T15:01:52.130Z"
-  },
-  {
-    "itemId": "MLB5387146287",
-    "productKey": "ed23dda80ccddb8e",
-    "titleHash": "2833a17e649ec0a3",
-    "category": "cuidado pessoal",
-    "sourceCategoryId": "MLB439347",
-    "reservedAt": "2026-11-20T15:16:42.964Z"
-  },
-  {
-    "itemId": "MLB4437876216",
-    "productKey": "62c93a85d3efa5a1",
-    "titleHash": "8d8f46572e1893f3",
-    "category": "fogão",
-    "sourceCategoryId": "MLB1580",
-    "reservedAt": "2026-11-20T15:16:42.964Z"
-  },
-  {
-    "itemId": "MLB5305987156",
-    "productKey": "f7922a1199c97b70",
-    "titleHash": "c0e0c146c1eaab72",
-    "category": "som",
-    "sourceCategoryId": "MLB3835",
-    "reservedAt": "2026-11-20T15:31:43.687Z"
-  },
-  {
     "itemId": "MLB2779401126",
     "productKey": "c240bbb586d73ffd",
     "titleHash": "7f9dc0d2fdfecdfd",
@@ -4798,5 +4766,37 @@
     "category": "outros:hub-6",
     "sourceCategoryId": "site",
     "reservedAt": "2026-11-28T22:45:39.354Z"
+  },
+  {
+    "itemId": "MLB52053098",
+    "productKey": "cd056bd91698fc9b",
+    "titleHash": "9ecee43ac5c2a774",
+    "category": "celular",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-28T23:00:46.723Z"
+  },
+  {
+    "itemId": "MLBU3542411519",
+    "productKey": "f6a5b10671cc0669",
+    "titleHash": "ac1bb362095e724c",
+    "category": "áudio",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-28T23:00:46.723Z"
+  },
+  {
+    "itemId": "MLB19663400",
+    "productKey": "567bbe83d2036068",
+    "titleHash": "3838635bece8c583",
+    "category": "outros:tp-link",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-28T23:00:46.723Z"
+  },
+  {
+    "itemId": "MLB68449561",
+    "productKey": "df1fbd8d7f16ae6a",
+    "titleHash": "6d8acbf7e3b61340",
+    "category": "outros:bastao-de",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-28T23:00:46.723Z"
   }
 ]
