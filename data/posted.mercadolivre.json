@@ -1,37 +1,5 @@
 [
   {
-    "itemId": "MLB7439804938",
-    "productKey": "a84cc903c81a3a5c",
-    "titleHash": "84a4aae518b07e86",
-    "category": "console",
-    "sourceCategoryId": "MLB11172",
-    "reservedAt": "2026-11-20T13:46:35.049Z"
-  },
-  {
-    "itemId": "MLB3525364839",
-    "productKey": "f8b4730edfd7a1c2",
-    "titleHash": "16dd35246dab9fd4",
-    "category": "ferramenta",
-    "sourceCategoryId": "MLB189007",
-    "reservedAt": "2026-11-20T14:01:52.328Z"
-  },
-  {
-    "itemId": "MLB7665920698",
-    "productKey": "e689be77e279c615",
-    "titleHash": "10ad4952157baf45",
-    "category": "eletrodoméstico",
-    "sourceCategoryId": "MLB31683",
-    "reservedAt": "2026-11-20T14:01:52.328Z"
-  },
-  {
-    "itemId": "MLB3949273757",
-    "productKey": "e83744dfb605c176",
-    "titleHash": "91b7e2c79272f4b5",
-    "category": "perfume",
-    "sourceCategoryId": "MLB6284",
-    "reservedAt": "2026-11-20T14:16:42.891Z"
-  },
-  {
     "itemId": "MLB4937103255",
     "productKey": "43c350cfb5bcfa4f",
     "titleHash": "3449650e195a39c3",
@@ -4798,5 +4766,37 @@
     "category": "outros:oleo-capilar",
     "sourceCategoryId": "site",
     "reservedAt": "2026-11-28T22:15:42.360Z"
+  },
+  {
+    "itemId": "MLB27773891",
+    "productKey": "493a3f9324420a34",
+    "titleHash": "54260b42a9da9d5f",
+    "category": "eletrodoméstico",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-28T22:30:44.219Z"
+  },
+  {
+    "itemId": "MLB27070501",
+    "productKey": "6bddaba706b68879",
+    "titleHash": "2d12a760f72e3407",
+    "category": "outros:video-porteiro",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-28T22:30:44.219Z"
+  },
+  {
+    "itemId": "MLB15162739",
+    "productKey": "d8dd8a0d7b38242b",
+    "titleHash": "d4caf1b61676e96d",
+    "category": "outros:multiprocessador-philco",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-28T22:30:44.219Z"
+  },
+  {
+    "itemId": "MLB35959035",
+    "productKey": "d858bc52b04fb85a",
+    "titleHash": "755580cd683fcd73",
+    "category": "outros:mineral-vitamina",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-28T22:30:44.219Z"
   }
 ]
