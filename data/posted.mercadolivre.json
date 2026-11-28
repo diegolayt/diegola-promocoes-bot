@@ -1,37 +1,5 @@
 [
   {
-    "itemId": "MLB2779401126",
-    "productKey": "c240bbb586d73ffd",
-    "titleHash": "7f9dc0d2fdfecdfd",
-    "category": "pele",
-    "sourceCategoryId": "MLB199407",
-    "reservedAt": "2026-11-20T15:31:43.688Z"
-  },
-  {
-    "itemId": "MLB5339055984",
-    "productKey": "0a6b3dfb37184691",
-    "titleHash": "92e7b66fe96dbd69",
-    "category": "móveis",
-    "sourceCategoryId": "MLB436380",
-    "reservedAt": "2026-11-20T15:31:43.688Z"
-  },
-  {
-    "itemId": "MLB5701841518",
-    "productKey": "e47e31aa7f0f7ddf",
-    "titleHash": "753d54b2272a6993",
-    "category": "ferramenta elétrica",
-    "sourceCategoryId": "MLB2526",
-    "reservedAt": "2026-11-20T15:46:43.097Z"
-  },
-  {
-    "itemId": "MLB5483774027",
-    "productKey": "7805ee503504f48a",
-    "titleHash": "4d5af61ca760ce54",
-    "category": "projetor",
-    "sourceCategoryId": "MLB2830",
-    "reservedAt": "2026-11-20T15:46:43.097Z"
-  },
-  {
     "itemId": "MLB8023689250",
     "productKey": "758e703d4c39c796",
     "titleHash": "2d709979dc8e2605",
@@ -4798,5 +4766,37 @@
     "category": "outros:bastao-de",
     "sourceCategoryId": "site",
     "reservedAt": "2026-11-28T23:00:46.723Z"
+  },
+  {
+    "itemId": "MLB22246671",
+    "productKey": "51f2596927e988df",
+    "titleHash": "b00aa8b76e42b1af",
+    "category": "computador",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-28T23:15:35.468Z"
+  },
+  {
+    "itemId": "MLBU3533066523",
+    "productKey": "5527e0e243b6bbaa",
+    "titleHash": "a180917810db2f53",
+    "category": "tv",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-28T23:15:35.469Z"
+  },
+  {
+    "itemId": "MLB17384401",
+    "productKey": "0a5ad6d31ded4127",
+    "titleHash": "b6784b218c10046c",
+    "category": "outros:whisky-blended",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-28T23:15:35.469Z"
+  },
+  {
+    "itemId": "MLB50109695",
+    "productKey": "8fa1276343fb0af7",
+    "titleHash": "d9976c0c973c9718",
+    "category": "outros:smartwatch-mertto",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-28T23:15:35.469Z"
   }
 ]
