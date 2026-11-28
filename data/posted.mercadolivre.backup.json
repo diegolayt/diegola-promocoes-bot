@@ -1,37 +1,5 @@
 [
   {
-    "itemId": "MLB6549571682",
-    "productKey": "aaf36aa09306ceb0",
-    "titleHash": "739200591979e247",
-    "category": "áudio",
-    "sourceCategoryId": "MLB3843",
-    "reservedAt": "2026-11-20T04:01:47.677Z"
-  },
-  {
-    "itemId": "MLB4035332659",
-    "productKey": "3f468fe7d81ead30",
-    "titleHash": "a0e7068095171d6a",
-    "category": "ferramenta",
-    "sourceCategoryId": "MLB189007",
-    "reservedAt": "2026-11-20T04:16:37.732Z"
-  },
-  {
-    "itemId": "MLB5768890488",
-    "productKey": "d88fc5b406c04f25",
-    "titleHash": "34a2921d017b2b95",
-    "category": "eletrodoméstico",
-    "sourceCategoryId": "MLB456045",
-    "reservedAt": "2026-11-20T04:16:37.732Z"
-  },
-  {
-    "itemId": "MLB6312313266",
-    "productKey": "3472274b89b121ef",
-    "titleHash": "e4b1ad14a95f048b",
-    "category": "console",
-    "sourceCategoryId": "MLB11172",
-    "reservedAt": "2026-11-20T04:16:37.732Z"
-  },
-  {
     "itemId": "MLB6410318636",
     "productKey": "6ecd3f12fb736735",
     "titleHash": "eec10547017c4256",
@@ -4798,5 +4766,37 @@
     "category": "outros:coenzima-q10",
     "sourceCategoryId": "site",
     "reservedAt": "2026-11-28T19:15:35.504Z"
+  },
+  {
+    "itemId": "MLB16949090",
+    "productKey": "045f6e11154045f5",
+    "titleHash": "e80e587476805b73",
+    "category": "outros:secante-para",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-28T19:30:43.892Z"
+  },
+  {
+    "itemId": "MLB54944960",
+    "productKey": "0f5cadb6509f87ef",
+    "titleHash": "9203d7f7a9fcb1a1",
+    "category": "outros:aparador-de",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-28T19:30:43.892Z"
+  },
+  {
+    "itemId": "MLB21961481",
+    "productKey": "b49f3f590892329d",
+    "titleHash": "3e8117748954da10",
+    "category": "outros:omega-3",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-28T19:30:43.892Z"
+  },
+  {
+    "itemId": "MLB44023983",
+    "productKey": "fc7c88fa2c8db860",
+    "titleHash": "eaeb5039c732a393",
+    "category": "eletrodoméstico",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-28T19:30:43.892Z"
   }
 ]
