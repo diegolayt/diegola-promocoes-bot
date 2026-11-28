@@ -1,37 +1,5 @@
 [
   {
-    "itemId": "MLB5039804027",
-    "productKey": "67b41de77f6e8bb3",
-    "titleHash": "25cf7e816ba7fd15",
-    "category": "suplemento",
-    "sourceCategoryId": "MLB438178",
-    "reservedAt": "2026-11-20T05:01:44.148Z"
-  },
-  {
-    "itemId": "MLB4379742795",
-    "productKey": "0bcf0514bbf146bf",
-    "titleHash": "4bdf6074887c635e",
-    "category": "climatização",
-    "sourceCategoryId": "MLB252358",
-    "reservedAt": "2026-11-20T05:01:44.148Z"
-  },
-  {
-    "itemId": "MLB3272696011",
-    "productKey": "766e4122d158c9d9",
-    "titleHash": "a99bf3c6493007aa",
-    "category": "lavadora",
-    "sourceCategoryId": "MLB438282",
-    "reservedAt": "2026-11-20T05:16:39.571Z"
-  },
-  {
-    "itemId": "MLB5311269647",
-    "productKey": "ee0dbc224e78ee1d",
-    "titleHash": "1a8ebcf3c93afa37",
-    "category": "suplemento",
-    "sourceCategoryId": "MLB438178",
-    "reservedAt": "2026-11-20T05:31:36.650Z"
-  },
-  {
     "itemId": "MLB7938712672",
     "productKey": "d0747d37c319a421",
     "titleHash": "5bc53b25ced2901c",
@@ -4798,5 +4766,37 @@
     "category": "outros:jogo-de",
     "sourceCategoryId": "site",
     "reservedAt": "2026-11-28T19:45:30.350Z"
+  },
+  {
+    "itemId": "MLB62892112",
+    "productKey": "43a2e475f47d89d1",
+    "titleHash": "af83380f2944fa18",
+    "category": "celular",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-28T20:00:48.021Z"
+  },
+  {
+    "itemId": "MLB42316962",
+    "productKey": "48edbf7aba988dd6",
+    "titleHash": "fd1a155afd59a990",
+    "category": "áudio",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-28T20:00:48.021Z"
+  },
+  {
+    "itemId": "MLB48937886",
+    "productKey": "2a435cf9959df138",
+    "titleHash": "9bc392897412cca7",
+    "category": "outros:protein-crisp",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-28T20:00:48.021Z"
+  },
+  {
+    "itemId": "MLB61794290",
+    "productKey": "daf1c434c4874641",
+    "titleHash": "4988971e3357adfe",
+    "category": "outros:berco-portatil",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-28T20:00:48.021Z"
   }
 ]
