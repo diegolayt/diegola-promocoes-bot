@@ -1,37 +1,5 @@
 [
   {
-    "itemId": "MLB6160472112",
-    "productKey": "88b04575a2628994",
-    "titleHash": "9342b0d5015d0472",
-    "category": "segurança",
-    "sourceCategoryId": "MLB7069",
-    "reservedAt": "2026-11-20T16:31:47.943Z"
-  },
-  {
-    "itemId": "MLB7579921440",
-    "productKey": "047b8841586368ce",
-    "titleHash": "d0d73644404827f4",
-    "category": "ciclismo",
-    "sourceCategoryId": "MLB1292",
-    "reservedAt": "2026-11-20T16:46:38.521Z"
-  },
-  {
-    "itemId": "MLB4929844213",
-    "productKey": "23ea03873a1f5617",
-    "titleHash": "8ceb375a5a1615e0",
-    "category": "celular",
-    "sourceCategoryId": "MLB1055",
-    "reservedAt": "2026-11-20T16:46:38.521Z"
-  },
-  {
-    "itemId": "MLB6233077460",
-    "productKey": "5023cde27034c973",
-    "titleHash": "2b53c4ca6bda3d81",
-    "category": "ferramenta",
-    "sourceCategoryId": "MLB189007",
-    "reservedAt": "2026-11-20T17:01:48.379Z"
-  },
-  {
     "itemId": "MLB5577326917",
     "productKey": "be39b75dae01ea03",
     "titleHash": "958915ba465fdc7d",
@@ -4798,5 +4766,37 @@
     "category": "outros:vaso-sanitario",
     "sourceCategoryId": "site",
     "reservedAt": "2026-11-28T23:30:38.574Z"
+  },
+  {
+    "itemId": "MLB19540092",
+    "productKey": "f4749a1609e26f91",
+    "titleHash": "c187e9ba2e5ff345",
+    "category": "esporte",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-28T23:45:40.747Z"
+  },
+  {
+    "itemId": "MLBU3417006420",
+    "productKey": "2279a5b99ef88772",
+    "titleHash": "78bd674d3259c5f6",
+    "category": "outros:relogio-smartwatch",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-28T23:45:40.747Z"
+  },
+  {
+    "itemId": "MLB27150260",
+    "productKey": "8ce62bb60e2adc66",
+    "titleHash": "8942d90c64bbedbe",
+    "category": "outros:hoverboard-skate",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-28T23:45:40.747Z"
+  },
+  {
+    "itemId": "MLB-3676440389-polo-masculina-lacoste-slim-fit-original-_JM",
+    "productKey": "9a43611169413ae3",
+    "titleHash": "eb0d69e30dbcea40",
+    "category": "outros:polo-masculina",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-28T23:45:40.747Z"
   }
 ]
