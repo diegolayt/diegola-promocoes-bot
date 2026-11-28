@@ -1,37 +1,5 @@
 [
   {
-    "itemId": "MLB7938712672",
-    "productKey": "d0747d37c319a421",
-    "titleHash": "5bc53b25ced2901c",
-    "category": "suplemento",
-    "sourceCategoryId": "MLB438178",
-    "reservedAt": "2026-11-20T05:46:48.253Z"
-  },
-  {
-    "itemId": "MLB5410852112",
-    "productKey": "68616dd501c539e3",
-    "titleHash": "f40968a9ec38373d",
-    "category": "som",
-    "sourceCategoryId": "MLB3835",
-    "reservedAt": "2026-11-20T06:16:42.104Z"
-  },
-  {
-    "itemId": "MLB7736493970",
-    "productKey": "4e0745be82026c1f",
-    "titleHash": "95ec9b254759a637",
-    "category": "streaming",
-    "sourceCategoryId": "MLB133950",
-    "reservedAt": "2026-11-20T06:16:42.104Z"
-  },
-  {
-    "itemId": "MLB4803658086",
-    "productKey": "10e676d7f3f50b79",
-    "titleHash": "5fcbeacd68177048",
-    "category": "barbearia",
-    "sourceCategoryId": "MLB264787",
-    "reservedAt": "2026-11-20T06:16:42.104Z"
-  },
-  {
     "itemId": "MLB5578266773",
     "productKey": "e1fa6b0d5edc06a7",
     "titleHash": "097fe77015697a11",
@@ -4798,5 +4766,37 @@
     "category": "outros:berco-portatil",
     "sourceCategoryId": "site",
     "reservedAt": "2026-11-28T20:00:48.021Z"
+  },
+  {
+    "itemId": "MLB63232381",
+    "productKey": "9c709fa6876a61db",
+    "titleHash": "1c0e27d01491060c",
+    "category": "tv",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-28T20:15:39.710Z"
+  },
+  {
+    "itemId": "MLB50045386",
+    "productKey": "2f538a44a8873943",
+    "titleHash": "63574dc2629c264d",
+    "category": "outros:cartao-de",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-28T20:15:39.710Z"
+  },
+  {
+    "itemId": "MLB-2794030545-kit-6-cuecas-boxer-lupo-sem-costura-box-microfibra-original-_JM",
+    "productKey": "084a3c2bd002764f",
+    "titleHash": "4b40c026c32465a1",
+    "category": "outros:6-cuecas",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-28T20:15:39.710Z"
+  },
+  {
+    "itemId": "MLB37790373",
+    "productKey": "830a3b067ab210d9",
+    "titleHash": "47337347a16d74ad",
+    "category": "computador",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-28T20:15:39.710Z"
   }
 ]
