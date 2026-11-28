@@ -1,37 +1,5 @@
 [
   {
-    "itemId": "MLB1774504462",
-    "productKey": "c79e9b30c660ea83",
-    "titleHash": "052984b30e7c5011",
-    "category": "eletrodoméstico",
-    "sourceCategoryId": "MLB9188",
-    "reservedAt": "2026-11-20T07:31:43.467Z"
-  },
-  {
-    "itemId": "MLB6487355942",
-    "productKey": "1b0c80b38e1cf265",
-    "titleHash": "e1ee4fe398d38bfe",
-    "category": "jogos de tabuleiro",
-    "sourceCategoryId": "MLB432988",
-    "reservedAt": "2026-11-20T07:31:43.468Z"
-  },
-  {
-    "itemId": "MLB6078965222",
-    "productKey": "5fe28540bf3f91b2",
-    "titleHash": "3b148e7c8dbd8e6f",
-    "category": "cozinha",
-    "sourceCategoryId": "MLB1618",
-    "reservedAt": "2026-11-20T07:46:41.274Z"
-  },
-  {
-    "itemId": "MLB5584710619",
-    "productKey": "cd056bd91698fc9b",
-    "titleHash": "9ecee43ac5c2a774",
-    "category": "smartwatch",
-    "sourceCategoryId": "MLB417704",
-    "reservedAt": "2026-11-20T08:01:44.947Z"
-  },
-  {
     "itemId": "MLB6499961726",
     "productKey": "2de706a58a8b82bb",
     "titleHash": "7de31561f0e34b0a",
@@ -4798,5 +4766,37 @@
     "category": "outros:camera-inteligente",
     "sourceCategoryId": "site",
     "reservedAt": "2026-11-28T20:30:37.919Z"
+  },
+  {
+    "itemId": "MLB65479539",
+    "productKey": "be4215add3985682",
+    "titleHash": "6ce6ea210aada47b",
+    "category": "esporte",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-28T20:45:38.037Z"
+  },
+  {
+    "itemId": "MLB-4039471005-capa-protetor-de-colcho-elastico-queen-impermeavel-matelado-_JM",
+    "productKey": "6d020d8d0ef136a7",
+    "titleHash": "b575c62528a50c72",
+    "category": "casa",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-28T20:45:38.037Z"
+  },
+  {
+    "itemId": "MLB80787825",
+    "productKey": "1c385a1e863446df",
+    "titleHash": "0acb1f04b145f75b",
+    "category": "outros:mini-drone",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-28T20:45:38.037Z"
+  },
+  {
+    "itemId": "MLB-5770473604-tnis-esportivo-masculino-confortavel-para-caminhada-_JM",
+    "productKey": "766a0fbdc9dc7886",
+    "titleHash": "e6ab53b8c1e8d701",
+    "category": "moda",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-28T20:45:38.037Z"
   }
 ]
