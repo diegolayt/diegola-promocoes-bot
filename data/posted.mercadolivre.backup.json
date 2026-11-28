@@ -1,37 +1,5 @@
 [
   {
-    "itemId": "MLB4604327726",
-    "productKey": "110c81276c079aea",
-    "titleHash": "b5237db00758c38a",
-    "category": "purificador",
-    "sourceCategoryId": "MLB21171",
-    "reservedAt": "2026-11-20T12:46:31.886Z"
-  },
-  {
-    "itemId": "MLB3251982185",
-    "productKey": "6e6b0a0afa3e4adb",
-    "titleHash": "b39d876cbd06ae10",
-    "category": "barbearia",
-    "sourceCategoryId": "MLB264787",
-    "reservedAt": "2026-11-20T13:01:44.639Z"
-  },
-  {
-    "itemId": "MLB6400344928",
-    "productKey": "d6cc0984381470cf",
-    "titleHash": "a33e46855fcff71c",
-    "category": "segurança",
-    "sourceCategoryId": "MLB7069",
-    "reservedAt": "2026-11-20T13:16:38.957Z"
-  },
-  {
-    "itemId": "MLB5520821997",
-    "productKey": "d024777c1c0be8fe",
-    "titleHash": "842345c7a771c0fe",
-    "category": "maquiagem",
-    "sourceCategoryId": "MLB1248",
-    "reservedAt": "2026-11-20T13:16:38.958Z"
-  },
-  {
     "itemId": "MLB5578006340",
     "productKey": "ce5fe0b01bc783b0",
     "titleHash": "4087a41761d5495e",
@@ -4798,5 +4766,37 @@
     "category": "outros:serum-capilar",
     "sourceCategoryId": "site",
     "reservedAt": "2026-11-28T21:45:35.586Z"
+  },
+  {
+    "itemId": "MLB70514701",
+    "productKey": "dfe56dacda4147b5",
+    "titleHash": "62bdfbd2f5dceaba",
+    "category": "celular",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-28T22:00:47.311Z"
+  },
+  {
+    "itemId": "MLB44417679",
+    "productKey": "de0beb17ba10a77b",
+    "titleHash": "c8fbd38a164c6298",
+    "category": "áudio",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-28T22:00:47.311Z"
+  },
+  {
+    "itemId": "MLB14660268",
+    "productKey": "083d62b0b552980d",
+    "titleHash": "d4b99d31a8632747",
+    "category": "outros:frigobar-philco",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-28T22:00:47.311Z"
+  },
+  {
+    "itemId": "MLB17360828",
+    "productKey": "cde69c80e43f1cba",
+    "titleHash": "8051bb4b7b4e118c",
+    "category": "outros:whisky-escoces",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-28T22:00:47.311Z"
   }
 ]
