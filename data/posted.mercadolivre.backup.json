@@ -1,37 +1,5 @@
 [
   {
-    "itemId": "MLB5217693736",
-    "productKey": "bd3aa3aa17d44d1a",
-    "titleHash": "bb0ac3e977c30917",
-    "category": "celular",
-    "sourceCategoryId": "MLB1055",
-    "reservedAt": "2026-11-22T22:46:40.385Z"
-  },
-  {
-    "itemId": "MLB4403114155",
-    "productKey": "c46d283d33986d75",
-    "titleHash": "87531ed1d9562ed5",
-    "category": "televisão",
-    "sourceCategoryId": "MLB1002",
-    "reservedAt": "2026-11-22T22:46:40.385Z"
-  },
-  {
-    "itemId": "MLB4445464355",
-    "productKey": "e100b1f005aaba1e",
-    "titleHash": "4d941d2484345991",
-    "category": "eletrodoméstico",
-    "sourceCategoryId": "MLB456045",
-    "reservedAt": "2026-11-22T23:01:43.846Z"
-  },
-  {
-    "itemId": "MLB7813090564",
-    "productKey": "bbbcab83b53caf8d",
-    "titleHash": "f424bc04999eb95b",
-    "category": "tablet",
-    "sourceCategoryId": "MLB99889",
-    "reservedAt": "2026-11-22T23:01:43.846Z"
-  },
-  {
     "itemId": "MLB5595690731",
     "productKey": "422afdd941c1d5d4",
     "titleHash": "ff0def2a538e714f",
@@ -4798,5 +4766,37 @@
     "category": "casa",
     "sourceCategoryId": "site",
     "reservedAt": "2026-11-29T23:30:36.220Z"
+  },
+  {
+    "itemId": "MLB78877802",
+    "productKey": "698e69da8766b393",
+    "titleHash": "e00bf88b571fde10",
+    "category": "outros:parafusadeira-e",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T23:45:34.595Z"
+  },
+  {
+    "itemId": "MLB55535070",
+    "productKey": "9a0b75cfdf075a27",
+    "titleHash": "86df55d765eed580",
+    "category": "outros:smartwatch-infantil",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T23:45:34.595Z"
+  },
+  {
+    "itemId": "MLB35479477",
+    "productKey": "28bb46e3fc8ba90e",
+    "titleHash": "d8caa1817eb1bc48",
+    "category": "outros:mini-system",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T23:45:34.595Z"
+  },
+  {
+    "itemId": "MLB2122514253",
+    "productKey": "676c1815017c5e24",
+    "titleHash": "77a0f232764010f6",
+    "category": "outros:memoria-ram",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T23:45:34.595Z"
   }
 ]
