@@ -1,37 +1,5 @@
 [
   {
-    "itemId": "MLB3771505959",
-    "productKey": "3e24012756b6950c",
-    "titleHash": "fd06cf3b916fc566",
-    "category": "ferramenta",
-    "sourceCategoryId": "MLB189007",
-    "reservedAt": "2026-11-21T16:01:52.336Z"
-  },
-  {
-    "itemId": "MLB6511064980",
-    "productKey": "e60e8b3a8b9faa13",
-    "titleHash": "869d36e890ccdc6b",
-    "category": "jogos",
-    "sourceCategoryId": "MLB186456",
-    "reservedAt": "2026-11-21T16:01:52.336Z"
-  },
-  {
-    "itemId": "MLB4925669305",
-    "productKey": "5bb08fbcedadf8ea",
-    "titleHash": "6f941d1098f301c6",
-    "category": "componente",
-    "sourceCategoryId": "MLB1712",
-    "reservedAt": "2026-11-21T16:16:42.151Z"
-  },
-  {
-    "itemId": "MLB5286538026",
-    "productKey": "7f3c1b8cd4190ea0",
-    "titleHash": "149aa2f27cc0d56b",
-    "category": "climatização",
-    "sourceCategoryId": "MLB252358",
-    "reservedAt": "2026-11-21T16:16:42.151Z"
-  },
-  {
     "itemId": "MLB3463647427",
     "productKey": "55165ae4e873b412",
     "titleHash": "e06ec53a634432a7",
@@ -4798,5 +4766,37 @@
     "category": "outros:relogio-inteligente",
     "sourceCategoryId": "site",
     "reservedAt": "2026-11-29T10:15:39.319Z"
+  },
+  {
+    "itemId": "MLB17003267",
+    "productKey": "dffe848960a3da5d",
+    "titleHash": "9d1f0834ce476971",
+    "category": "eletrodoméstico",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T10:30:35.049Z"
+  },
+  {
+    "itemId": "MLB27790011",
+    "productKey": "fd737aadf4381670",
+    "titleHash": "78730df97f88614d",
+    "category": "outros:relogio-feminino",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T10:30:35.049Z"
+  },
+  {
+    "itemId": "MLB65816408",
+    "productKey": "ff421bfc5b7494e9",
+    "titleHash": "99d616055bdb57e7",
+    "category": "outros:smartwatch-huawei",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T10:30:35.049Z"
+  },
+  {
+    "itemId": "MLB18995362",
+    "productKey": "8cc259aba70a5307",
+    "titleHash": "bc04da6c1829edc4",
+    "category": "outros:caixa-amplificada",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T10:30:35.049Z"
   }
 ]
