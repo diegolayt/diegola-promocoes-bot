@@ -1,37 +1,5 @@
 [
   {
-    "itemId": "MLB4018321871",
-    "productKey": "4e02753a0d159be6",
-    "titleHash": "30a9c6bb85a83841",
-    "category": "móveis",
-    "sourceCategoryId": "MLB436380",
-    "reservedAt": "2026-11-21T23:31:43.392Z"
-  },
-  {
-    "itemId": "MLB4208012055",
-    "productKey": "a6ddc6408e6a83c4",
-    "titleHash": "bde09e6268564097",
-    "category": "barbearia",
-    "sourceCategoryId": "MLB264787",
-    "reservedAt": "2026-11-21T23:46:38.649Z"
-  },
-  {
-    "itemId": "MLB7253496932",
-    "productKey": "8966f7090ac1116d",
-    "titleHash": "0257198e68c33f08",
-    "category": "streaming",
-    "sourceCategoryId": "MLB133950",
-    "reservedAt": "2026-11-21T23:46:38.649Z"
-  },
-  {
-    "itemId": "MLB4498628529",
-    "productKey": "8b22be28b8f4d3bd",
-    "titleHash": "7866188a6d14a530",
-    "category": "segurança",
-    "sourceCategoryId": "MLB7069",
-    "reservedAt": "2026-11-22T00:01:43.121Z"
-  },
-  {
     "itemId": "MLB7723793010",
     "productKey": "d39b1ecff1553030",
     "titleHash": "589e36cf1c58b931",
@@ -4798,5 +4766,37 @@
     "category": "outros:guarda-roupa",
     "sourceCategoryId": "site",
     "reservedAt": "2026-11-29T14:15:40.745Z"
+  },
+  {
+    "itemId": "MLB64882905",
+    "productKey": "cc5600bb81c559dc",
+    "titleHash": "347d6b578ce1f265",
+    "category": "eletrodoméstico",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T14:30:44.944Z"
+  },
+  {
+    "itemId": "MLB26215871",
+    "productKey": "1ec10ac0f29c9336",
+    "titleHash": "18cda2b80530d138",
+    "category": "casa",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T14:30:44.945Z"
+  },
+  {
+    "itemId": "MLB45840555",
+    "productKey": "30932cc13359934c",
+    "titleHash": "66df35dbaedb318e",
+    "category": "outros:controle-sem",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T14:30:44.945Z"
+  },
+  {
+    "itemId": "MLBU3501981910",
+    "productKey": "6b40b556001a1b57",
+    "titleHash": "0595c74831286442",
+    "category": "outros:suporte-organizador",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T14:30:44.945Z"
   }
 ]
