@@ -1,37 +1,5 @@
 [
   {
-    "itemId": "MLB7187016886",
-    "productKey": "3235a086bca26017",
-    "titleHash": "7a1c23c1bdf33031",
-    "category": "streaming",
-    "sourceCategoryId": "MLB133950",
-    "reservedAt": "2026-11-21T20:31:47.397Z"
-  },
-  {
-    "itemId": "MLB5046978251",
-    "productKey": "bc04daa8ab567d61",
-    "titleHash": "f8bb3ea79829b117",
-    "category": "impressão",
-    "sourceCategoryId": "MLB5875",
-    "reservedAt": "2026-11-21T20:46:40.030Z"
-  },
-  {
-    "itemId": "MLB7625574692",
-    "productKey": "d4f1c2d7935fb51a",
-    "titleHash": "c43f9a10d7dcc8fa",
-    "category": "segurança",
-    "sourceCategoryId": "MLB7069",
-    "reservedAt": "2026-11-21T20:46:40.030Z"
-  },
-  {
-    "itemId": "MLB7756809638",
-    "productKey": "11a4f260592fdacb",
-    "titleHash": "fdcb1618237101bd",
-    "category": "celular",
-    "sourceCategoryId": "MLB1055",
-    "reservedAt": "2026-11-21T21:16:38.353Z"
-  },
-  {
     "itemId": "MLB5511458795",
     "productKey": "bbc689030a50ec02",
     "titleHash": "fcc9074de14ea86a",
@@ -4798,5 +4766,37 @@
     "category": "outros:espumante-brasileiro",
     "sourceCategoryId": "site",
     "reservedAt": "2026-11-29T12:45:42.608Z"
+  },
+  {
+    "itemId": "MLB48692416",
+    "productKey": "fbc872cc19f2a582",
+    "titleHash": "7fba5a2b7c1657cf",
+    "category": "celular",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T13:00:48.465Z"
+  },
+  {
+    "itemId": "MLB53658747",
+    "productKey": "1302c0898d04dfc2",
+    "titleHash": "1753d25e0bf22cac",
+    "category": "áudio",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T13:00:48.465Z"
+  },
+  {
+    "itemId": "MLB19620491",
+    "productKey": "511fc15d93907ab0",
+    "titleHash": "29765379176ba821",
+    "category": "outros:gel-de",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T13:00:48.465Z"
+  },
+  {
+    "itemId": "MLB2057702965",
+    "productKey": "941d9e935bb9bfef",
+    "titleHash": "b26e67fdb1ea14ef",
+    "category": "outros:wella-invigo",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T13:00:48.465Z"
   }
 ]
