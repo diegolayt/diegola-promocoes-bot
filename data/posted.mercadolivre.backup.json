@@ -1,37 +1,5 @@
 [
   {
-    "itemId": "MLB6906622218",
-    "productKey": "8ebb5290fbd71181",
-    "titleHash": "acfce180f1eca87f",
-    "category": "computador",
-    "sourceCategoryId": "MLB430637",
-    "reservedAt": "2026-11-21T19:46:43.079Z"
-  },
-  {
-    "itemId": "MLB5872144816",
-    "productKey": "7b530b4b1ca8b409",
-    "titleHash": "16098ab31f1e5d10",
-    "category": "suplemento",
-    "sourceCategoryId": "MLB438178",
-    "reservedAt": "2026-11-21T19:46:43.079Z"
-  },
-  {
-    "itemId": "MLB5727997850",
-    "productKey": "0af3f0089d2da042",
-    "titleHash": "b229ab2bf8859545",
-    "category": "móveis",
-    "sourceCategoryId": "MLB436380",
-    "reservedAt": "2026-11-21T20:01:41.412Z"
-  },
-  {
-    "itemId": "MLB4488747069",
-    "productKey": "97607a710e2d5676",
-    "titleHash": "44a84ee097759ba7",
-    "category": "armazenamento",
-    "sourceCategoryId": "MLB430598",
-    "reservedAt": "2026-11-21T20:01:41.412Z"
-  },
-  {
     "itemId": "MLB4755857128",
     "productKey": "79d5c8260fac4419",
     "titleHash": "8d80c6d8b8751a60",
@@ -4798,5 +4766,37 @@
     "category": "outros:suporte-fixo",
     "sourceCategoryId": "site",
     "reservedAt": "2026-11-29T12:15:35.018Z"
+  },
+  {
+    "itemId": "MLB52868715",
+    "productKey": "30428afb79b31575",
+    "titleHash": "64c4bc9f4147c80a",
+    "category": "eletrodoméstico",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T12:30:46.151Z"
+  },
+  {
+    "itemId": "MLB66734754",
+    "productKey": "6228b6d2727454f7",
+    "titleHash": "60e262f4718dc32e",
+    "category": "casa",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T12:30:46.151Z"
+  },
+  {
+    "itemId": "MLBU3839656221",
+    "productKey": "7eac0c49fda4be5f",
+    "titleHash": "f7a3af1079e99d3f",
+    "category": "outros:camera-acao",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T12:30:46.151Z"
+  },
+  {
+    "itemId": "MLB57794144",
+    "productKey": "35f173b2e5417a13",
+    "titleHash": "2daf7282a09f2ec3",
+    "category": "outros:smartwatch-zw01",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T12:30:46.151Z"
   }
 ]
