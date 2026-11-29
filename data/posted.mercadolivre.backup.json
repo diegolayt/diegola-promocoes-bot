@@ -1,37 +1,5 @@
 [
   {
-    "itemId": "MLB4755857128",
-    "productKey": "79d5c8260fac4419",
-    "titleHash": "8d80c6d8b8751a60",
-    "category": "cabelo",
-    "sourceCategoryId": "MLB1263",
-    "reservedAt": "2026-11-21T20:01:41.412Z"
-  },
-  {
-    "itemId": "MLB8011853498",
-    "productKey": "b0259b115935ab02",
-    "titleHash": "ef9794cf1545ce29",
-    "category": "som",
-    "sourceCategoryId": "MLB3835",
-    "reservedAt": "2026-11-21T20:01:41.412Z"
-  },
-  {
-    "itemId": "MLB4104379865",
-    "productKey": "bcc383aebf7b4b19",
-    "titleHash": "7497e9df0d7cbdd8",
-    "category": "cuidado pessoal",
-    "sourceCategoryId": "MLB439347",
-    "reservedAt": "2026-11-21T20:16:38.396Z"
-  },
-  {
-    "itemId": "MLB3793793296",
-    "productKey": "511fc15d93907ab0",
-    "titleHash": "29765379176ba821",
-    "category": "pele",
-    "sourceCategoryId": "MLB199407",
-    "reservedAt": "2026-11-21T20:16:38.396Z"
-  },
-  {
     "itemId": "MLB7187016886",
     "productKey": "3235a086bca26017",
     "titleHash": "7a1c23c1bdf33031",
@@ -4798,5 +4766,37 @@
     "category": "outros:smartwatch-zw01",
     "sourceCategoryId": "site",
     "reservedAt": "2026-11-29T12:30:46.151Z"
+  },
+  {
+    "itemId": "MLB78083127",
+    "productKey": "fc97b04337f5dcb9",
+    "titleHash": "dad9112ed161e16d",
+    "category": "esporte",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T12:45:42.608Z"
+  },
+  {
+    "itemId": "MLBU4757035513",
+    "productKey": "57b7f0d058161c7b",
+    "titleHash": "db90dde2f072b1ee",
+    "category": "outros:tela-de",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T12:45:42.608Z"
+  },
+  {
+    "itemId": "MLBU5570752958",
+    "productKey": "3b0b568572a77fbb",
+    "titleHash": "5998f3b0ba30574c",
+    "category": "outros:refil-filamento",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T12:45:42.608Z"
+  },
+  {
+    "itemId": "MLB18308495",
+    "productKey": "22b57f7ea0eb8bec",
+    "titleHash": "a4799926f8d9a4cb",
+    "category": "outros:espumante-brasileiro",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T12:45:42.608Z"
   }
 ]
