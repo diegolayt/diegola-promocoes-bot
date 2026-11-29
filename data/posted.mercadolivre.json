@@ -1,37 +1,5 @@
 [
   {
-    "itemId": "MLB5587268741",
-    "productKey": "1f028055a5e8fcd7",
-    "titleHash": "0b04907b65ed95a5",
-    "category": "streaming",
-    "sourceCategoryId": "MLB133950",
-    "reservedAt": "2026-11-22T22:01:48.103Z"
-  },
-  {
-    "itemId": "MLB4475211167",
-    "productKey": "640f8d3c0cbc4c83",
-    "titleHash": "d30118097bc8aca5",
-    "category": "ferramenta elétrica",
-    "sourceCategoryId": "MLB2526",
-    "reservedAt": "2026-11-22T22:01:48.103Z"
-  },
-  {
-    "itemId": "MLB7840452010",
-    "productKey": "9cb47f553c7cb85e",
-    "titleHash": "62c54a9500e1296b",
-    "category": "streaming",
-    "sourceCategoryId": "MLB133950",
-    "reservedAt": "2026-11-22T22:16:36.207Z"
-  },
-  {
-    "itemId": "MLB4512909421",
-    "productKey": "2e453f95c6f33ca8",
-    "titleHash": "14a43f99ec759431",
-    "category": "livros",
-    "sourceCategoryId": "MLB437616",
-    "reservedAt": "2026-11-22T22:31:44.514Z"
-  },
-  {
     "itemId": "MLB5217693736",
     "productKey": "bd3aa3aa17d44d1a",
     "titleHash": "bb0ac3e977c30917",
@@ -4798,5 +4766,37 @@
     "category": "outros:smart-watch",
     "sourceCategoryId": "site",
     "reservedAt": "2026-11-29T23:15:36.122Z"
+  },
+  {
+    "itemId": "MLB18924188",
+    "productKey": "3d6de4354eb706d6",
+    "titleHash": "5597c38f87ecd3c0",
+    "category": "eletrodoméstico",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T23:30:36.220Z"
+  },
+  {
+    "itemId": "MLB63190657",
+    "productKey": "ab9d824d6eb4e58d",
+    "titleHash": "83e02c7a7ae1afa1",
+    "category": "computador",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T23:30:36.220Z"
+  },
+  {
+    "itemId": "MLB76321009",
+    "productKey": "c3cad07213566e76",
+    "titleHash": "4c907fc3234b47e4",
+    "category": "tv",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T23:30:36.220Z"
+  },
+  {
+    "itemId": "MLB41312679",
+    "productKey": "f522edff5b870068",
+    "titleHash": "35774166bf5bca60",
+    "category": "casa",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T23:30:36.220Z"
   }
 ]
