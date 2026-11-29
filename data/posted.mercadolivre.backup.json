@@ -1,37 +1,5 @@
 [
   {
-    "itemId": "MLB5264201738",
-    "productKey": "b72f2eddb0b93c92",
-    "titleHash": "bc2a8d2d741f15b1",
-    "category": "áudio",
-    "sourceCategoryId": "MLB3843",
-    "reservedAt": "2026-11-21T02:31:47.915Z"
-  },
-  {
-    "itemId": "MLB4755555056",
-    "productKey": "f170975c8b48cfc2",
-    "titleHash": "acc952b54c0303a3",
-    "category": "ferramenta",
-    "sourceCategoryId": "MLB189007",
-    "reservedAt": "2026-11-21T02:46:36.794Z"
-  },
-  {
-    "itemId": "MLB5569411025",
-    "productKey": "f437f44795d481d0",
-    "titleHash": "a8dc62326bfbf119",
-    "category": "smartwatch",
-    "sourceCategoryId": "MLB417704",
-    "reservedAt": "2026-11-21T03:01:48.795Z"
-  },
-  {
-    "itemId": "MLB4324797875",
-    "productKey": "0a5cc4226c46bc09",
-    "titleHash": "03b0c5869530dd67",
-    "category": "suplemento",
-    "sourceCategoryId": "MLB438178",
-    "reservedAt": "2026-11-21T03:16:41.885Z"
-  },
-  {
     "itemId": "MLB6676755756",
     "productKey": "9132e4c8f8f9ea53",
     "titleHash": "798e6332f7c74764",
@@ -4798,5 +4766,37 @@
     "category": "beleza",
     "sourceCategoryId": "site",
     "reservedAt": "2026-11-29T04:45:36.149Z"
+  },
+  {
+    "itemId": "MLB52053574",
+    "productKey": "4d8ffb1578de4a89",
+    "titleHash": "dd9ebb1b973badc0",
+    "category": "celular",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T05:00:47.901Z"
+  },
+  {
+    "itemId": "MLB38650498",
+    "productKey": "36b859aa0ab42293",
+    "titleHash": "f16b0c01f91efbd4",
+    "category": "áudio",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T05:00:47.901Z"
+  },
+  {
+    "itemId": "MLB18010993",
+    "productKey": "6ac647845bec4b2b",
+    "titleHash": "45ddf5dbe7ae4a3b",
+    "category": "games",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T05:00:47.901Z"
+  },
+  {
+    "itemId": "MLB-4038154811-relogios-inteligentes-masculina-smartwatch-original-esportes-_JM",
+    "productKey": "0ba471dc6dc38153",
+    "titleHash": "55d30494f558b53a",
+    "category": "outros:relogios-inteligentes",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T05:00:47.901Z"
   }
 ]
