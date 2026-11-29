@@ -1,37 +1,5 @@
 [
   {
-    "itemId": "MLB3456025603",
-    "productKey": "c9b5c82a0a206f5a",
-    "titleHash": "26b5424896b8e331",
-    "category": "segurança",
-    "sourceCategoryId": "MLB7069",
-    "reservedAt": "2026-11-21T05:01:38.533Z"
-  },
-  {
-    "itemId": "MLB7267425064",
-    "productKey": "d88aa48d0a267fbf",
-    "titleHash": "e1b11f56561d2fb3",
-    "category": "barbearia",
-    "sourceCategoryId": "MLB264787",
-    "reservedAt": "2026-11-21T05:01:38.533Z"
-  },
-  {
-    "itemId": "MLB5576782751",
-    "productKey": "b1d10ff79ce494e3",
-    "titleHash": "04de2d517dc85eb3",
-    "category": "televisão",
-    "sourceCategoryId": "MLB1002",
-    "reservedAt": "2026-11-21T05:16:37.199Z"
-  },
-  {
-    "itemId": "MLB5147635985",
-    "productKey": "e192924e8dfd60cb",
-    "titleHash": "df58680138676c48",
-    "category": "celular",
-    "sourceCategoryId": "MLB1055",
-    "reservedAt": "2026-11-21T05:16:37.199Z"
-  },
-  {
     "itemId": "MLB5146610670",
     "productKey": "b124c07810832875",
     "titleHash": "193e39a55d48c15a",
@@ -4798,5 +4766,37 @@
     "category": "outros:arvore-natal",
     "sourceCategoryId": "site",
     "reservedAt": "2026-11-29T05:30:36.977Z"
+  },
+  {
+    "itemId": "MLB18636583",
+    "productKey": "cfb0fc21ca46c956",
+    "titleHash": "f71e1225a864221d",
+    "category": "casa",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T05:45:33.737Z"
+  },
+  {
+    "itemId": "MLB63549012",
+    "productKey": "e783b3bc9462f0ef",
+    "titleHash": "df169728a5f7747a",
+    "category": "esporte",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T05:45:33.737Z"
+  },
+  {
+    "itemId": "MLBU5948090743",
+    "productKey": "40b897b233adf386",
+    "titleHash": "a59f38ce6cdc7331",
+    "category": "moda",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T05:45:33.737Z"
+  },
+  {
+    "itemId": "MLB19159879",
+    "productKey": "1f34f529677dd77f",
+    "titleHash": "c3c8668e3ea729da",
+    "category": "outros:processador-amd",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T05:45:33.737Z"
   }
 ]
