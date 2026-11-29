@@ -1,37 +1,5 @@
 [
   {
-    "itemId": "MLB5041589409",
-    "productKey": "b912948cf9b5e753",
-    "titleHash": "4f9c8fc996431b26",
-    "category": "ferramenta elétrica",
-    "sourceCategoryId": "MLB2526",
-    "reservedAt": "2026-11-21T07:46:38.711Z"
-  },
-  {
-    "itemId": "MLB5477402258",
-    "productKey": "aea2de8a7c5c3d52",
-    "titleHash": "fd8a49ba38884f61",
-    "category": "pele",
-    "sourceCategoryId": "MLB199407",
-    "reservedAt": "2026-11-21T08:01:47.747Z"
-  },
-  {
-    "itemId": "MLB3853894079",
-    "productKey": "e9dfb607a4680c9c",
-    "titleHash": "404369dcec53deb4",
-    "category": "livros",
-    "sourceCategoryId": "MLB437616",
-    "reservedAt": "2026-11-21T08:31:43.720Z"
-  },
-  {
-    "itemId": "MLB4554029271",
-    "productKey": "7665a9d6da616707",
-    "titleHash": "df6de7a9d2086862",
-    "category": "monitor",
-    "sourceCategoryId": "MLB99245",
-    "reservedAt": "2026-11-21T08:31:43.721Z"
-  },
-  {
     "itemId": "MLB7460059318",
     "productKey": "0483a914dabef6b5",
     "titleHash": "56745c96f96954f0",
@@ -4798,5 +4766,37 @@
     "category": "outros:starlink-mini",
     "sourceCategoryId": "site",
     "reservedAt": "2026-11-29T06:45:39.184Z"
+  },
+  {
+    "itemId": "MLB81041922",
+    "productKey": "7d53aa2db963393e",
+    "titleHash": "2928f0c82fdfef41",
+    "category": "celular",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T07:00:45.385Z"
+  },
+  {
+    "itemId": "MLBU4395605006",
+    "productKey": "9e7f753bea8bb3bf",
+    "titleHash": "0a755b0c3104ed08",
+    "category": "áudio",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T07:00:45.385Z"
+  },
+  {
+    "itemId": "MLBU4288436855",
+    "productKey": "744a87ee10214942",
+    "titleHash": "70716210e1e00f39",
+    "category": "games",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T07:00:45.385Z"
+  },
+  {
+    "itemId": "MLB26377245",
+    "productKey": "102c53ef34dedb67",
+    "titleHash": "2092a12aae0b27aa",
+    "category": "outros:mascara-kerastase",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T07:00:45.385Z"
   }
 ]
