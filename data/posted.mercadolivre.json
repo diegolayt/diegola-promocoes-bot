@@ -1,37 +1,5 @@
 [
   {
-    "itemId": "MLB6699389750",
-    "productKey": "45d1c0ae2cf7a360",
-    "titleHash": "c6ec13c943848777",
-    "category": "pele",
-    "sourceCategoryId": "MLB199407",
-    "reservedAt": "2026-11-21T11:16:35.527Z"
-  },
-  {
-    "itemId": "MLB3577643321",
-    "productKey": "8af7df7f67736088",
-    "titleHash": "424920e3dd208530",
-    "category": "segurança",
-    "sourceCategoryId": "MLB7069",
-    "reservedAt": "2026-11-21T11:16:35.527Z"
-  },
-  {
-    "itemId": "MLB5573116079",
-    "productKey": "c68a6a6ba05413cc",
-    "titleHash": "cda2c56a5a2de598",
-    "category": "celular",
-    "sourceCategoryId": "MLB1055",
-    "reservedAt": "2026-11-21T11:46:42.078Z"
-  },
-  {
-    "itemId": "MLB6194501592",
-    "productKey": "743b29089cd31a1b",
-    "titleHash": "fe715e49e4132e41",
-    "category": "eletrodoméstico",
-    "sourceCategoryId": "MLB456045",
-    "reservedAt": "2026-11-21T12:01:41.777Z"
-  },
-  {
     "itemId": "MLB5453716873",
     "productKey": "9badbfbd76dd1c0a",
     "titleHash": "7614318ba33bf7d4",
@@ -4798,5 +4766,37 @@
     "category": "outros:lencos-umedecidos",
     "sourceCategoryId": "site",
     "reservedAt": "2026-11-29T08:15:39.574Z"
+  },
+  {
+    "itemId": "MLB80583582",
+    "productKey": "c400d42728432e17",
+    "titleHash": "8edb8eda870ef1af",
+    "category": "outros:drone-dji",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T08:30:42.661Z"
+  },
+  {
+    "itemId": "MLB51334284",
+    "productKey": "5f4586458cc1e92a",
+    "titleHash": "2f68f6d5b20f2897",
+    "category": "eletrodoméstico",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T08:30:42.662Z"
+  },
+  {
+    "itemId": "MLB75742732",
+    "productKey": "2bfb4ab21065fe22",
+    "titleHash": "d8b55ab8519adee3",
+    "category": "outros:filamento-3d",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T08:30:42.662Z"
+  },
+  {
+    "itemId": "MLB66148330",
+    "productKey": "9dec9f1da50b36f5",
+    "titleHash": "dc7fa813ca03e997",
+    "category": "outros:relogio-inteligente",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T08:30:42.662Z"
   }
 ]
