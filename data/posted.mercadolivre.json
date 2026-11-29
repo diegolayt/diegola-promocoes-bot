@@ -1,37 +1,5 @@
 [
   {
-    "itemId": "MLB4856641083",
-    "productKey": "3f908b276a3c9062",
-    "titleHash": "f1d54a585183680d",
-    "category": "eletrodoméstico",
-    "sourceCategoryId": "MLB456045",
-    "reservedAt": "2026-11-20T20:01:45.653Z"
-  },
-  {
-    "itemId": "MLB5585126513",
-    "productKey": "a9dd8ff2b914849e",
-    "titleHash": "bf0fa0934c37b081",
-    "category": "console",
-    "sourceCategoryId": "MLB11172",
-    "reservedAt": "2026-11-20T20:01:45.653Z"
-  },
-  {
-    "itemId": "MLB6253229918",
-    "productKey": "0093a548dee7b78c",
-    "titleHash": "acc61814edc438ee",
-    "category": "periférico",
-    "sourceCategoryId": "MLB1714",
-    "reservedAt": "2026-11-20T20:01:45.653Z"
-  },
-  {
-    "itemId": "MLB7529392590",
-    "productKey": "fd83f25c3b8fcc66",
-    "titleHash": "7d923047dcc35c56",
-    "category": "ferramenta",
-    "sourceCategoryId": "MLB189007",
-    "reservedAt": "2026-11-20T20:16:37.920Z"
-  },
-  {
     "itemId": "MLB5079778020",
     "productKey": "6b27e44c099cbc82",
     "titleHash": "fce56bd7519e5d35",
@@ -4798,5 +4766,37 @@
     "category": "outros:smartwatch-amazfit",
     "sourceCategoryId": "site",
     "reservedAt": "2026-11-29T01:00:50.431Z"
+  },
+  {
+    "itemId": "MLBU5749283884",
+    "productKey": "fdadb3e995b97161",
+    "titleHash": "b64b4a910ae13e53",
+    "category": "outros:smartwatch-alexa",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T01:15:40.598Z"
+  },
+  {
+    "itemId": "MLB50911983",
+    "productKey": "778457449ae987eb",
+    "titleHash": "69fae956ab012198",
+    "category": "tv",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T01:15:40.598Z"
+  },
+  {
+    "itemId": "MLB27705742",
+    "productKey": "b73b0e01a90f36fb",
+    "titleHash": "0de207931e0339ce",
+    "category": "outros:camera-inteligente",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T01:15:40.598Z"
+  },
+  {
+    "itemId": "MLB67714385",
+    "productKey": "c684ae88c22c7866",
+    "titleHash": "f1c502a4d825ff40",
+    "category": "computador",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T01:15:40.598Z"
   }
 ]
