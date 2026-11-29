@@ -1,37 +1,5 @@
 [
   {
-    "itemId": "MLB3986700487",
-    "productKey": "a1d280e4c3ee7ae6",
-    "titleHash": "b635078cedd385e6",
-    "category": "casa",
-    "sourceCategoryId": "MLB107564",
-    "reservedAt": "2026-11-21T18:46:36.031Z"
-  },
-  {
-    "itemId": "MLB4793162315",
-    "productKey": "302af128e0f93e9d",
-    "titleHash": "0c238aed75c8a2bb",
-    "category": "ferramenta",
-    "sourceCategoryId": "MLB189007",
-    "reservedAt": "2026-11-21T18:46:36.031Z"
-  },
-  {
-    "itemId": "MLB7243240382",
-    "productKey": "778552fa92898be8",
-    "titleHash": "be2e33eea945a4a3",
-    "category": "jogos",
-    "sourceCategoryId": "MLB186456",
-    "reservedAt": "2026-11-21T18:46:36.031Z"
-  },
-  {
-    "itemId": "MLB4497907913",
-    "productKey": "dde57558599f0c7e",
-    "titleHash": "6826a8a21ad891be",
-    "category": "eletrodoméstico",
-    "sourceCategoryId": "MLB9188",
-    "reservedAt": "2026-11-21T19:01:57.307Z"
-  },
-  {
     "itemId": "MLB5166470939",
     "productKey": "f0ce6c3f19f94762",
     "titleHash": "2e4937b263ba3a23",
@@ -4798,5 +4766,37 @@
     "category": "outros:cabo-baseus",
     "sourceCategoryId": "site",
     "reservedAt": "2026-11-29T11:45:38.688Z"
+  },
+  {
+    "itemId": "MLB72197495",
+    "productKey": "760a3477bc3d8155",
+    "titleHash": "8fb8b6f97147dd27",
+    "category": "celular",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T12:00:51.555Z"
+  },
+  {
+    "itemId": "MLBU4971654346",
+    "productKey": "a7af4a5f86bac3dd",
+    "titleHash": "5eaf80671b6cde2d",
+    "category": "áudio",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T12:00:51.556Z"
+  },
+  {
+    "itemId": "MLBU1753030241",
+    "productKey": "ee5eabd5019cf373",
+    "titleHash": "08a914f88961850f",
+    "category": "games",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T12:00:51.556Z"
+  },
+  {
+    "itemId": "MLB36615852",
+    "productKey": "e0d92287192a1879",
+    "titleHash": "2d1f36350024ae2a",
+    "category": "outros:tp-link",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T12:00:51.556Z"
   }
 ]
