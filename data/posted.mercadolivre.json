@@ -1,37 +1,5 @@
 [
   {
-    "itemId": "MLB6190888068",
-    "productKey": "819054fbbea42c9a",
-    "titleHash": "dbbfa39f8921466e",
-    "category": "impressão",
-    "sourceCategoryId": "MLB5875",
-    "reservedAt": "2026-11-21T14:01:43.526Z"
-  },
-  {
-    "itemId": "MLB7606575730",
-    "productKey": "7ae62e631b538a5f",
-    "titleHash": "f50155dd95bff7b2",
-    "category": "projetor",
-    "sourceCategoryId": "MLB2830",
-    "reservedAt": "2026-11-21T14:16:45.085Z"
-  },
-  {
-    "itemId": "MLB8032389258",
-    "productKey": "142385f66dcdd104",
-    "titleHash": "4d563e7f677f169d",
-    "category": "purificador",
-    "sourceCategoryId": "MLB21171",
-    "reservedAt": "2026-11-21T14:16:45.085Z"
-  },
-  {
-    "itemId": "MLB6182336356",
-    "productKey": "e772e6fb3830f752",
-    "titleHash": "796851ab66948329",
-    "category": "iluminação",
-    "sourceCategoryId": "MLB1582",
-    "reservedAt": "2026-11-21T14:46:24.861Z"
-  },
-  {
     "itemId": "MLB7586569004",
     "productKey": "0ff33a7f933d771f",
     "titleHash": "1ac364f778f5f627",
@@ -4798,5 +4766,37 @@
     "category": "outros:antena-interna",
     "sourceCategoryId": "site",
     "reservedAt": "2026-11-29T09:00:47.649Z"
+  },
+  {
+    "itemId": "MLB47137238",
+    "productKey": "a9cae0a28560e7a3",
+    "titleHash": "d81a2f310b80cd21",
+    "category": "computador",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T09:15:35.538Z"
+  },
+  {
+    "itemId": "MLB19109935",
+    "productKey": "113d9604631d6b0d",
+    "titleHash": "02055506bdcf30fc",
+    "category": "outros:esmerilhadeira-bosch",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T09:15:35.538Z"
+  },
+  {
+    "itemId": "MLB81631115",
+    "productKey": "697a14876bf9dace",
+    "titleHash": "a46175b4670311fd",
+    "category": "outros:cabo-dc",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T09:15:35.538Z"
+  },
+  {
+    "itemId": "MLB69751621",
+    "productKey": "331dc2dcba6effb3",
+    "titleHash": "873c84e38e748010",
+    "category": "outros:panela-pressao",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T09:15:35.538Z"
   }
 ]
