@@ -1,37 +1,5 @@
 [
   {
-    "itemId": "MLB4320329461",
-    "productKey": "ec1a0f6646947a52",
-    "titleHash": "8194a721d6cd8807",
-    "category": "tablet",
-    "sourceCategoryId": "MLB99889",
-    "reservedAt": "2026-11-22T07:31:44.557Z"
-  },
-  {
-    "itemId": "MLB5593412129",
-    "productKey": "b8b821ebbc3d00cc",
-    "titleHash": "015f139068ee71d9",
-    "category": "celular",
-    "sourceCategoryId": "MLB1055",
-    "reservedAt": "2026-11-22T07:31:44.557Z"
-  },
-  {
-    "itemId": "MLB4506025355",
-    "productKey": "e35e63157073651e",
-    "titleHash": "5e8971eaf2160afc",
-    "category": "eletrodoméstico",
-    "sourceCategoryId": "MLB456045",
-    "reservedAt": "2026-11-22T07:46:40.748Z"
-  },
-  {
-    "itemId": "MLB4720523262",
-    "productKey": "bc8f50fe5cc29a3a",
-    "titleHash": "509f18b6468768ce",
-    "category": "eletrodoméstico",
-    "sourceCategoryId": "MLB31683",
-    "reservedAt": "2026-11-22T08:01:45.736Z"
-  },
-  {
     "itemId": "MLB5052087506",
     "productKey": "536062fd315b63f7",
     "titleHash": "563a02a9817e7c16",
@@ -4798,5 +4766,37 @@
     "category": "outros:panela-de",
     "sourceCategoryId": "site",
     "reservedAt": "2026-11-29T17:45:40.265Z"
+  },
+  {
+    "itemId": "MLB78889492",
+    "productKey": "c242c9fe7049c48c",
+    "titleHash": "1efedddf43453f18",
+    "category": "celular",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T18:00:42.999Z"
+  },
+  {
+    "itemId": "MLB56209495",
+    "productKey": "1ea08af6f2b5238a",
+    "titleHash": "9fd43c36f18fb6ea",
+    "category": "áudio",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T18:00:42.999Z"
+  },
+  {
+    "itemId": "MLB34191654",
+    "productKey": "c3394c5f85dd39ca",
+    "titleHash": "41e3c3a95adf755d",
+    "category": "esporte",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T18:00:42.999Z"
+  },
+  {
+    "itemId": "MLB2098425029",
+    "productKey": "84a7b6906cb23ced",
+    "titleHash": "6955d91fea54c1f7",
+    "category": "outros:conversor-starlink",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T18:00:42.999Z"
   }
 ]
