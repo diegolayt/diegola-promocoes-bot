@@ -1,37 +1,5 @@
 [
   {
-    "itemId": "MLB6676755756",
-    "productKey": "9132e4c8f8f9ea53",
-    "titleHash": "798e6332f7c74764",
-    "category": "lavadora",
-    "sourceCategoryId": "MLB438282",
-    "reservedAt": "2026-11-21T03:31:41.292Z"
-  },
-  {
-    "itemId": "MLB4800958277",
-    "productKey": "2f98261615449fda",
-    "titleHash": "282883ce1da376df",
-    "category": "armazenamento",
-    "sourceCategoryId": "MLB430598",
-    "reservedAt": "2026-11-21T03:31:41.292Z"
-  },
-  {
-    "itemId": "MLB4513056610",
-    "productKey": "a6c9a899dbe6cf71",
-    "titleHash": "6733c606fc453816",
-    "category": "cuidado pessoal",
-    "sourceCategoryId": "MLB439347",
-    "reservedAt": "2026-11-21T04:01:44.921Z"
-  },
-  {
-    "itemId": "MLB3905865811",
-    "productKey": "8ae06c9e3529616e",
-    "titleHash": "b4b28d593935fb86",
-    "category": "cabelo",
-    "sourceCategoryId": "MLB1263",
-    "reservedAt": "2026-11-21T04:16:42.536Z"
-  },
-  {
     "itemId": "MLB5344190550",
     "productKey": "c2379be6a1181cbb",
     "titleHash": "0b1e7d2c4b9152ac",
@@ -4798,5 +4766,37 @@
     "category": "outros:relogios-inteligentes",
     "sourceCategoryId": "site",
     "reservedAt": "2026-11-29T05:00:47.901Z"
+  },
+  {
+    "itemId": "MLB68823135",
+    "productKey": "f36f5432f8896a6c",
+    "titleHash": "eb71a3e58740f445",
+    "category": "computador",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T05:15:29.644Z"
+  },
+  {
+    "itemId": "MLB48954912",
+    "productKey": "c44a8dc752d5ec7b",
+    "titleHash": "2568f1b39895b8d9",
+    "category": "tv",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T05:15:29.644Z"
+  },
+  {
+    "itemId": "MLB62276296",
+    "productKey": "8350a737270409c5",
+    "titleHash": "a7587e8119335419",
+    "category": "outros:jogo-de",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T05:15:29.644Z"
+  },
+  {
+    "itemId": "MLB57802650",
+    "productKey": "a9445b7aab242009",
+    "titleHash": "886166050d532988",
+    "category": "outros:smartwatch-amazfit",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T05:15:29.644Z"
   }
 ]
