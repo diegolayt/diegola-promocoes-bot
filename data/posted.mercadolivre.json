@@ -1,37 +1,5 @@
 [
   {
-    "itemId": "MLB8004277860",
-    "productKey": "da58292d29d880a5",
-    "titleHash": "424447b14f32b968",
-    "category": "barbearia",
-    "sourceCategoryId": "MLB264787",
-    "reservedAt": "2026-11-22T16:01:48.777Z"
-  },
-  {
-    "itemId": "MLB3956146971",
-    "productKey": "b657492b7e761bf0",
-    "titleHash": "28f7e1efba05bb5f",
-    "category": "livros",
-    "sourceCategoryId": "MLB437616",
-    "reservedAt": "2026-11-22T16:16:31.715Z"
-  },
-  {
-    "itemId": "MLB7063243298",
-    "productKey": "72561843514ae323",
-    "titleHash": "9c44839cafa93dad",
-    "category": "segurança",
-    "sourceCategoryId": "MLB7069",
-    "reservedAt": "2026-11-22T16:16:31.715Z"
-  },
-  {
-    "itemId": "MLB5451861382",
-    "productKey": "587d20e08660bde7",
-    "titleHash": "990a1ea0e342ba85",
-    "category": "ciclismo",
-    "sourceCategoryId": "MLB1292",
-    "reservedAt": "2026-11-22T16:16:31.715Z"
-  },
-  {
     "itemId": "MLB5413776368",
     "productKey": "43ab81ed3d64cbfc",
     "titleHash": "847b82f5eeb65c22",
@@ -4798,5 +4766,37 @@
     "category": "outros:hidrabene-k",
     "sourceCategoryId": "site",
     "reservedAt": "2026-11-29T20:15:39.517Z"
+  },
+  {
+    "itemId": "MLB50232347",
+    "productKey": "4e37ed64bd2a5eee",
+    "titleHash": "3552cabf9cb42a2c",
+    "category": "eletrodoméstico",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T20:30:42.804Z"
+  },
+  {
+    "itemId": "MLB76436759",
+    "productKey": "b1d10ff79ce494e3",
+    "titleHash": "03eac647012d37d1",
+    "category": "tv",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T20:30:42.804Z"
+  },
+  {
+    "itemId": "MLB61653700",
+    "productKey": "537d5c719c71f310",
+    "titleHash": "bf00c4b3e572658a",
+    "category": "computador",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T20:30:42.804Z"
+  },
+  {
+    "itemId": "MLB-3642755497-moletom-liso-algodo-unissex-blusa-de-frio-canguru-premium--_JM",
+    "productKey": "d712fea1947b3daf",
+    "titleHash": "c807cd3379862cc8",
+    "category": "moda",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T20:30:42.804Z"
   }
 ]
