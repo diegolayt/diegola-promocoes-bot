@@ -1,37 +1,5 @@
 [
   {
-    "itemId": "MLB6556469456",
-    "productKey": "613bf0c5cb5cbee9",
-    "titleHash": "ff44a097255df998",
-    "category": "drone",
-    "sourceCategoryId": "MLB264065",
-    "reservedAt": "2026-11-21T01:46:45.052Z"
-  },
-  {
-    "itemId": "MLB5097723592",
-    "productKey": "0314016684b00af3",
-    "titleHash": "f150802ac716f3c0",
-    "category": "livros",
-    "sourceCategoryId": "MLB437616",
-    "reservedAt": "2026-11-21T01:46:45.052Z"
-  },
-  {
-    "itemId": "MLB5482406881",
-    "productKey": "9b61d7948d2ea31f",
-    "titleHash": "1dabb65e3b48032c",
-    "category": "ciclismo",
-    "sourceCategoryId": "MLB1292",
-    "reservedAt": "2026-11-21T01:46:45.052Z"
-  },
-  {
-    "itemId": "MLB3892846303",
-    "productKey": "ab95e285844c979e",
-    "titleHash": "1da1223a6945e333",
-    "category": "purificador",
-    "sourceCategoryId": "MLB21171",
-    "reservedAt": "2026-11-21T02:01:51.053Z"
-  },
-  {
     "itemId": "MLB4564236093",
     "productKey": "41888fb320739b37",
     "titleHash": "3fc1ad64a62d5f86",
@@ -4798,5 +4766,37 @@
     "category": "outros:edredom-casal",
     "sourceCategoryId": "site",
     "reservedAt": "2026-11-29T04:15:34.230Z"
+  },
+  {
+    "itemId": "MLB80525089",
+    "productKey": "f5982e0983ddc478",
+    "titleHash": "1685337e17146b93",
+    "category": "eletrodoméstico",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T04:30:41.907Z"
+  },
+  {
+    "itemId": "MLB52363091",
+    "productKey": "7c16ecc85931f27a",
+    "titleHash": "85ee5166025b545e",
+    "category": "outros:escova-progressiva",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T04:30:41.907Z"
+  },
+  {
+    "itemId": "MLB61365346",
+    "productKey": "76c832cddd0126e4",
+    "titleHash": "053f6ed5d5d644e1",
+    "category": "outros:carregador-portatil",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T04:30:41.907Z"
+  },
+  {
+    "itemId": "MLB51529100",
+    "productKey": "b0e16c3bd1c5a097",
+    "titleHash": "69399784497849b9",
+    "category": "outros:panela-de",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T04:30:41.907Z"
   }
 ]
