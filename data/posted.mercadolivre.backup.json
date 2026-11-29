@@ -1,37 +1,5 @@
 [
   {
-    "itemId": "MLB5052087506",
-    "productKey": "536062fd315b63f7",
-    "titleHash": "563a02a9817e7c16",
-    "category": "suplemento",
-    "sourceCategoryId": "MLB438178",
-    "reservedAt": "2026-11-22T08:31:49.855Z"
-  },
-  {
-    "itemId": "MLB4039752801",
-    "productKey": "39b3b032945eb7a1",
-    "titleHash": "ad51142e02d9d328",
-    "category": "lavadora",
-    "sourceCategoryId": "MLB438282",
-    "reservedAt": "2026-11-22T08:31:49.855Z"
-  },
-  {
-    "itemId": "MLB5593240237",
-    "productKey": "cd6908a1373b2654",
-    "titleHash": "08f953c8f96c4c54",
-    "category": "armazenamento",
-    "sourceCategoryId": "MLB430598",
-    "reservedAt": "2026-11-22T08:31:49.855Z"
-  },
-  {
-    "itemId": "MLB5219998762",
-    "productKey": "ab0f5abeb7d01b34",
-    "titleHash": "3dd9c056269296af",
-    "category": "computador",
-    "sourceCategoryId": "MLB430637",
-    "reservedAt": "2026-11-22T08:46:33.012Z"
-  },
-  {
     "itemId": "MLB3509861975",
     "productKey": "4e3f4c35024a7d4c",
     "titleHash": "c05ea3c2f80d0174",
@@ -4798,5 +4766,37 @@
     "category": "outros:conversor-starlink",
     "sourceCategoryId": "site",
     "reservedAt": "2026-11-29T18:00:42.999Z"
+  },
+  {
+    "itemId": "MLB54103769",
+    "productKey": "dc5a98df4c4ec672",
+    "titleHash": "ea6b994bd59dfbfe",
+    "category": "computador",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T18:15:39.047Z"
+  },
+  {
+    "itemId": "MLBU4211839859",
+    "productKey": "d73d2cd2c3bf2198",
+    "titleHash": "3a237a07b0dcde65",
+    "category": "outros:carregador-turbo",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T18:15:39.048Z"
+  },
+  {
+    "itemId": "MLB-5229114990-tnis-nike-gamma-force-feminino-_JM",
+    "productKey": "d293631b6423087d",
+    "titleHash": "a449be90afaa3bd9",
+    "category": "moda",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T18:15:39.048Z"
+  },
+  {
+    "itemId": "MLB35376421",
+    "productKey": "af9fd03de9e1e2ae",
+    "titleHash": "006940b091c053dc",
+    "category": "outros:kerastase-nutritive",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T18:15:39.048Z"
   }
 ]
