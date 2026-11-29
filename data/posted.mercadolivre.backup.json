@@ -1,37 +1,5 @@
 [
   {
-    "itemId": "MLB7808097512",
-    "productKey": "d4b61b68ddb2f8d0",
-    "titleHash": "1d327597d8aaca1c",
-    "category": "refrigeração",
-    "sourceCategoryId": "MLB1576",
-    "reservedAt": "2026-11-22T05:01:50.560Z"
-  },
-  {
-    "itemId": "MLB3556275459",
-    "productKey": "f8860107ce3c1512",
-    "titleHash": "62799891c9cef2b5",
-    "category": "cabelo",
-    "sourceCategoryId": "MLB1263",
-    "reservedAt": "2026-11-22T05:16:35.013Z"
-  },
-  {
-    "itemId": "MLB7779097188",
-    "productKey": "a984166e91e3c121",
-    "titleHash": "bbb3a2837d40bc3d",
-    "category": "cuidado pessoal",
-    "sourceCategoryId": "MLB439347",
-    "reservedAt": "2026-11-22T05:31:45.824Z"
-  },
-  {
-    "itemId": "MLB6427894920",
-    "productKey": "470a6f69c29f9087",
-    "titleHash": "128e67c8b561c343",
-    "category": "cuidado pessoal",
-    "sourceCategoryId": "MLB439347",
-    "reservedAt": "2026-11-22T05:46:42.049Z"
-  },
-  {
     "itemId": "MLB4755939250",
     "productKey": "5b2c7ec3dd086606",
     "titleHash": "09c567975070e98f",
@@ -4798,5 +4766,37 @@
     "category": "outros:compressor-de",
     "sourceCategoryId": "site",
     "reservedAt": "2026-11-29T16:45:41.192Z"
+  },
+  {
+    "itemId": "MLB56214303",
+    "productKey": "94b6584b14f73f86",
+    "titleHash": "32410fc57c6f7dc4",
+    "category": "áudio",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T17:00:47.141Z"
+  },
+  {
+    "itemId": "MLB47245501",
+    "productKey": "1d07b11a945328b6",
+    "titleHash": "ff18fddfa72ad4c4",
+    "category": "celular",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T17:00:47.142Z"
+  },
+  {
+    "itemId": "MLB57490795",
+    "productKey": "0973915fc8e76ad6",
+    "titleHash": "84f1e95b71cc67c2",
+    "category": "esporte",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T17:00:47.142Z"
+  },
+  {
+    "itemId": "MLB62252910",
+    "productKey": "0c903e4617534a82",
+    "titleHash": "8946d10c73b2b614",
+    "category": "outros:lixeira-inteligente",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T17:00:47.142Z"
   }
 ]
