@@ -1,37 +1,5 @@
 [
   {
-    "itemId": "MLB5079778020",
-    "productKey": "6b27e44c099cbc82",
-    "titleHash": "fce56bd7519e5d35",
-    "category": "perfume",
-    "sourceCategoryId": "MLB6284",
-    "reservedAt": "2026-11-20T20:16:37.921Z"
-  },
-  {
-    "itemId": "MLB4206531541",
-    "productKey": "f2ec400f7267583a",
-    "titleHash": "919881ee23b2a429",
-    "category": "jogos",
-    "sourceCategoryId": "MLB186456",
-    "reservedAt": "2026-11-20T20:46:29.745Z"
-  },
-  {
-    "itemId": "MLB6638081262",
-    "productKey": "f68a711c1d7c3bb7",
-    "titleHash": "9d2ecb424ee4a5b2",
-    "category": "casa",
-    "sourceCategoryId": "MLB107564",
-    "reservedAt": "2026-11-20T20:46:29.745Z"
-  },
-  {
-    "itemId": "MLB3903508275",
-    "productKey": "5c15702ed6d4f3bb",
-    "titleHash": "eab2d9165b0159cb",
-    "category": "relógio",
-    "sourceCategoryId": "MLB26426",
-    "reservedAt": "2026-11-20T21:01:39.356Z"
-  },
-  {
     "itemId": "MLB6187796554",
     "productKey": "c421c7dbedfa4af5",
     "titleHash": "d1f3d0e27d1791c6",
@@ -4798,5 +4766,37 @@
     "category": "computador",
     "sourceCategoryId": "site",
     "reservedAt": "2026-11-29T01:15:40.598Z"
+  },
+  {
+    "itemId": "MLB25879309",
+    "productKey": "970ba75f7bc03326",
+    "titleHash": "7dbeebbbf8f62df9",
+    "category": "eletrodoméstico",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T01:30:39.415Z"
+  },
+  {
+    "itemId": "MLB79642182",
+    "productKey": "ebc3fa646c872f8e",
+    "titleHash": "a26b3b2dc3c1e592",
+    "category": "outros:drone-controle",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T01:30:39.415Z"
+  },
+  {
+    "itemId": "MLB-5225236028-opk-relogio-masculino-original-prata-prova-dagua-6010-_JM",
+    "productKey": "cb92aeeee1211fcb",
+    "titleHash": "76fed09ba44b05d2",
+    "category": "outros:opk-relogio",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T01:30:39.415Z"
+  },
+  {
+    "itemId": "MLB20643664",
+    "productKey": "d94f346818f35612",
+    "titleHash": "cc3999857845052b",
+    "category": "outros:torradeira-arno",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T01:30:39.415Z"
   }
 ]
