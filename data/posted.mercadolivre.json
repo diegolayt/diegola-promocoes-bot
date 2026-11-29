@@ -1,37 +1,5 @@
 [
   {
-    "itemId": "MLB5319992481",
-    "productKey": "42ea93c673a53270",
-    "titleHash": "2b7ce61edf3215e7",
-    "category": "celular",
-    "sourceCategoryId": "MLB1055",
-    "reservedAt": "2026-11-20T23:01:47.063Z"
-  },
-  {
-    "itemId": "MLB6362401634",
-    "productKey": "54d8ded816bc0b69",
-    "titleHash": "bc329b0a74bc1a74",
-    "category": "maquiagem",
-    "sourceCategoryId": "MLB1248",
-    "reservedAt": "2026-11-20T23:01:47.063Z"
-  },
-  {
-    "itemId": "MLB5452462868",
-    "productKey": "9d501d04b619787b",
-    "titleHash": "60b43647216b307c",
-    "category": "periférico",
-    "sourceCategoryId": "MLB1714",
-    "reservedAt": "2026-11-20T23:16:32.906Z"
-  },
-  {
-    "itemId": "MLB7138654316",
-    "productKey": "d9f9ebef6ca08a2f",
-    "titleHash": "ffe4bcc70178fb4b",
-    "category": "áudio",
-    "sourceCategoryId": "MLB3843",
-    "reservedAt": "2026-11-20T23:16:32.907Z"
-  },
-  {
     "itemId": "MLB5249220707",
     "productKey": "9d751b711b454293",
     "titleHash": "836381a7863b8ad3",
@@ -4798,5 +4766,37 @@
     "category": "outros:whisky-johnnie",
     "sourceCategoryId": "site",
     "reservedAt": "2026-11-29T02:30:50.458Z"
+  },
+  {
+    "itemId": "MLB-3981079177-kit-5-camisetas-dry-all-black-alpha-_JM",
+    "productKey": "775e7b7696d17416",
+    "titleHash": "e94b0b7c77dd2efc",
+    "category": "moda",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T02:45:37.535Z"
+  },
+  {
+    "itemId": "MLB64968279",
+    "productKey": "de0f764844e8e9fc",
+    "titleHash": "5e47d6de058d4612",
+    "category": "casa",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T02:45:37.536Z"
+  },
+  {
+    "itemId": "MLB18724527",
+    "productKey": "ac69a3227f63fe48",
+    "titleHash": "7c9900bd10a29b41",
+    "category": "esporte",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T02:45:37.536Z"
+  },
+  {
+    "itemId": "MLB36249925",
+    "productKey": "27b07a994ec74300",
+    "titleHash": "3da6186ec2d43ed9",
+    "category": "outros:wella-invigo",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T02:45:37.536Z"
   }
 ]
