@@ -1,37 +1,5 @@
 [
   {
-    "itemId": "MLB4497607307",
-    "productKey": "b2fc93e96a24c86a",
-    "titleHash": "02b0280977de80cf",
-    "category": "refrigeração",
-    "sourceCategoryId": "MLB1576",
-    "reservedAt": "2026-11-20T17:46:42.054Z"
-  },
-  {
-    "itemId": "MLB6010837764",
-    "productKey": "d6c6d0c064ba9257",
-    "titleHash": "ecf42cc5b0622397",
-    "category": "smartwatch",
-    "sourceCategoryId": "MLB417704",
-    "reservedAt": "2026-11-20T18:01:41.691Z"
-  },
-  {
-    "itemId": "MLB4308237463",
-    "productKey": "1f34f529677dd77f",
-    "titleHash": "c3c8668e3ea729da",
-    "category": "componente",
-    "sourceCategoryId": "MLB1712",
-    "reservedAt": "2026-11-20T18:01:41.691Z"
-  },
-  {
-    "itemId": "MLB6234101476",
-    "productKey": "98c2fc5b284eead7",
-    "titleHash": "87e02b4ced3d3145",
-    "category": "lavadora",
-    "sourceCategoryId": "MLB438282",
-    "reservedAt": "2026-11-20T18:01:41.691Z"
-  },
-  {
     "itemId": "MLB5086498493",
     "productKey": "df46f21258a3c7a1",
     "titleHash": "1cbc1384378886f7",
@@ -4798,5 +4766,37 @@
     "category": "outros:arvore-de",
     "sourceCategoryId": "site",
     "reservedAt": "2026-11-29T00:15:36.372Z"
+  },
+  {
+    "itemId": "MLB58623345",
+    "productKey": "c96151579c983f74",
+    "titleHash": "f490cbe051ecc42d",
+    "category": "eletrodoméstico",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T00:30:39.463Z"
+  },
+  {
+    "itemId": "MLB-2608162557-tnis-nike-court-vision-low-next-nature-masculino-_JM",
+    "productKey": "eeb4858c58051822",
+    "titleHash": "5c5a192e72278f14",
+    "category": "moda",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T00:30:39.463Z"
+  },
+  {
+    "itemId": "MLB62309973",
+    "productKey": "f059e487e670bfef",
+    "titleHash": "01e96494ecf2c260",
+    "category": "games",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T00:30:39.463Z"
+  },
+  {
+    "itemId": "MLB44528036",
+    "productKey": "ae39b1dcbdd7e032",
+    "titleHash": "c95f45dc86e13658",
+    "category": "outros:gopro-hero13",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T00:30:39.463Z"
   }
 ]
