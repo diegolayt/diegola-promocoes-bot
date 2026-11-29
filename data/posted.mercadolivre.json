@@ -1,37 +1,5 @@
 [
   {
-    "itemId": "MLB5138994919",
-    "productKey": "15c7db5eb9334078",
-    "titleHash": "4c5d40e68166a654",
-    "category": "ferramenta",
-    "sourceCategoryId": "MLB189007",
-    "reservedAt": "2026-11-21T09:01:45.514Z"
-  },
-  {
-    "itemId": "MLB4008679825",
-    "productKey": "637df51459d0e797",
-    "titleHash": "46a4780cd1b5a6c7",
-    "category": "eletrodoméstico",
-    "sourceCategoryId": "MLB456045",
-    "reservedAt": "2026-11-21T09:01:45.515Z"
-  },
-  {
-    "itemId": "MLB6847613118",
-    "productKey": "6a0f874da4937eb3",
-    "titleHash": "994272fd0fa8ee25",
-    "category": "áudio",
-    "sourceCategoryId": "MLB3843",
-    "reservedAt": "2026-11-21T09:01:45.515Z"
-  },
-  {
-    "itemId": "MLB4597935647",
-    "productKey": "2546452a96d07059",
-    "titleHash": "6eea06c316952154",
-    "category": "cozinha",
-    "sourceCategoryId": "MLB1618",
-    "reservedAt": "2026-11-21T09:16:40.660Z"
-  },
-  {
     "itemId": "MLB5588977077",
     "productKey": "bc05e3f7f280662b",
     "titleHash": "e28019822bdbf1c0",
@@ -4798,5 +4766,37 @@
     "category": "outros:tp-link",
     "sourceCategoryId": "site",
     "reservedAt": "2026-11-29T07:15:31.277Z"
+  },
+  {
+    "itemId": "MLB64486812",
+    "productKey": "fbae83d137d56d93",
+    "titleHash": "49b0bbd4ccd73ff0",
+    "category": "eletrodoméstico",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T07:30:44.486Z"
+  },
+  {
+    "itemId": "MLB18925150",
+    "productKey": "fbf1b7f7e2fe7a2e",
+    "titleHash": "4d5269c883670a13",
+    "category": "outros:tanquinho-lavadora",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T07:30:44.487Z"
+  },
+  {
+    "itemId": "MLB24526733",
+    "productKey": "b0ce19bf6dbfd4e1",
+    "titleHash": "a1079a3ebb9e8427",
+    "category": "outros:esmerilhadeira-bosch",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T07:30:44.487Z"
+  },
+  {
+    "itemId": "MLB37439378",
+    "productKey": "11f1f6b2326641a9",
+    "titleHash": "cecd39608b39eece",
+    "category": "outros:carregador-portatil",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T07:30:44.487Z"
   }
 ]
