@@ -1,37 +1,5 @@
 [
   {
-    "itemId": "MLB5885455180",
-    "productKey": "c1bf359324948ad4",
-    "titleHash": "ae5ec06f6bf69271",
-    "category": "pele",
-    "sourceCategoryId": "MLB199407",
-    "reservedAt": "2026-11-20T19:01:45.598Z"
-  },
-  {
-    "itemId": "MLB5315663409",
-    "productKey": "5daa8738665d0228",
-    "titleHash": "e65fc7f7467e397e",
-    "category": "streaming",
-    "sourceCategoryId": "MLB133950",
-    "reservedAt": "2026-11-20T19:01:45.599Z"
-  },
-  {
-    "itemId": "MLB5299470374",
-    "productKey": "988c7f93704eb13a",
-    "titleHash": "4075fe10c419e294",
-    "category": "livros",
-    "sourceCategoryId": "MLB437616",
-    "reservedAt": "2026-11-20T19:31:45.857Z"
-  },
-  {
-    "itemId": "MLB4835188553",
-    "productKey": "beff4cef257732ed",
-    "titleHash": "11fa0ab13597eab7",
-    "category": "televisão",
-    "sourceCategoryId": "MLB1002",
-    "reservedAt": "2026-11-20T19:46:41.429Z"
-  },
-  {
     "itemId": "MLB4856641083",
     "productKey": "3f908b276a3c9062",
     "titleHash": "f1d54a585183680d",
@@ -4798,5 +4766,37 @@
     "category": "outros:jogo-de",
     "sourceCategoryId": "site",
     "reservedAt": "2026-11-29T00:45:40.268Z"
+  },
+  {
+    "itemId": "MLB79484488",
+    "productKey": "2e9d496363802a9b",
+    "titleHash": "1bb8cdc6e5b0f4c6",
+    "category": "celular",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T01:00:50.431Z"
+  },
+  {
+    "itemId": "MLBU5702420544",
+    "productKey": "2f068fe5d616d3b6",
+    "titleHash": "947d9596c2b1abf4",
+    "category": "áudio",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T01:00:50.431Z"
+  },
+  {
+    "itemId": "MLB27729352",
+    "productKey": "6f679b5c00fd9db2",
+    "titleHash": "7e197817a102a4e2",
+    "category": "casa",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T01:00:50.431Z"
+  },
+  {
+    "itemId": "MLB61540022",
+    "productKey": "a2c9bec0f44d3fed",
+    "titleHash": "15bcabcabe8e5453",
+    "category": "outros:smartwatch-amazfit",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T01:00:50.431Z"
   }
 ]
