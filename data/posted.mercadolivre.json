@@ -1,37 +1,5 @@
 [
   {
-    "itemId": "MLB7877034030",
-    "productKey": "81231682978a91c7",
-    "titleHash": "f963640783481006",
-    "category": "streaming",
-    "sourceCategoryId": "MLB133950",
-    "reservedAt": "2026-11-22T18:46:36.856Z"
-  },
-  {
-    "itemId": "MLB3956721899",
-    "productKey": "f8541b1120414240",
-    "titleHash": "6e7efcaaa8b039c0",
-    "category": "livros",
-    "sourceCategoryId": "MLB437616",
-    "reservedAt": "2026-11-22T19:31:47.620Z"
-  },
-  {
-    "itemId": "MLB7896354010",
-    "productKey": "450364a733737ee8",
-    "titleHash": "9578f91b8b84419e",
-    "category": "celular",
-    "sourceCategoryId": "MLB1055",
-    "reservedAt": "2026-11-22T19:31:47.620Z"
-  },
-  {
-    "itemId": "MLB4708820035",
-    "productKey": "9452ee0e479ad9ff",
-    "titleHash": "ca8268008cd70647",
-    "category": "iluminação",
-    "sourceCategoryId": "MLB1582",
-    "reservedAt": "2026-11-22T19:46:41.278Z"
-  },
-  {
     "itemId": "MLB5388292385",
     "productKey": "7e75d2a601040190",
     "titleHash": "add958a08d0eb737",
@@ -4798,5 +4766,37 @@
     "category": "outros:shampoo-e",
     "sourceCategoryId": "site",
     "reservedAt": "2026-11-29T21:45:34.821Z"
+  },
+  {
+    "itemId": "MLBU3866613347",
+    "productKey": "4fec697f10f8d69c",
+    "titleHash": "dee623cd4843d0c1",
+    "category": "celular",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T22:00:45.497Z"
+  },
+  {
+    "itemId": "MLBU4148204978",
+    "productKey": "e9b6d56a9cd9d5e5",
+    "titleHash": "2fb84bdb16a27ff4",
+    "category": "áudio",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T22:00:45.498Z"
+  },
+  {
+    "itemId": "MLB40367994",
+    "productKey": "9c7c482375cf6f6e",
+    "titleHash": "30ad7d8af8a5b43d",
+    "category": "esporte",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T22:00:45.498Z"
+  },
+  {
+    "itemId": "MLB-5341784160-kit-10-cuecas-mash-masculino-slip-algodo-cotton-original-_JM",
+    "productKey": "abab95aca2ffb81c",
+    "titleHash": "1f899c26218d96c5",
+    "category": "outros:10-cuecas",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T22:00:45.498Z"
   }
 ]
