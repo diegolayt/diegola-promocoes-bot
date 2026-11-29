@@ -1,37 +1,5 @@
 [
   {
-    "itemId": "MLB7266611472",
-    "productKey": "b567dc83f55f3e77",
-    "titleHash": "bc3b09f1927a398e",
-    "category": "maquiagem",
-    "sourceCategoryId": "MLB1248",
-    "reservedAt": "2026-11-21T18:01:44.565Z"
-  },
-  {
-    "itemId": "MLB7613923148",
-    "productKey": "87b2b96237b87dcd",
-    "titleHash": "d3adb22ed839f614",
-    "category": "monitor",
-    "sourceCategoryId": "MLB99245",
-    "reservedAt": "2026-11-21T18:16:33.261Z"
-  },
-  {
-    "itemId": "MLB5256099805",
-    "productKey": "b85496033fc72f54",
-    "titleHash": "1398a5ccbcc78493",
-    "category": "televisão",
-    "sourceCategoryId": "MLB1002",
-    "reservedAt": "2026-11-21T18:16:33.261Z"
-  },
-  {
-    "itemId": "MLB7916430436",
-    "productKey": "dd929be301bd7cf9",
-    "titleHash": "6c9ca49d8833bbda",
-    "category": "brinquedos",
-    "sourceCategoryId": "MLB1132",
-    "reservedAt": "2026-11-21T18:16:33.261Z"
-  },
-  {
     "itemId": "MLB8022525966",
     "productKey": "a69d636355916b46",
     "titleHash": "23b7e30efd25845a",
@@ -4798,5 +4766,37 @@
     "category": "tv",
     "sourceCategoryId": "site",
     "reservedAt": "2026-11-29T11:15:31.688Z"
+  },
+  {
+    "itemId": "MLB78857841",
+    "productKey": "ff9bc0d1f81d6b0e",
+    "titleHash": "5b208d6de7b8b829",
+    "category": "outros:cascata-natal",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T11:30:38.619Z"
+  },
+  {
+    "itemId": "MLB45873105",
+    "productKey": "3f092ab547e859e7",
+    "titleHash": "b0f01915f16acd76",
+    "category": "eletrodoméstico",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T11:30:38.619Z"
+  },
+  {
+    "itemId": "MLB69331466",
+    "productKey": "b2fa683b977ac002",
+    "titleHash": "67528dd50d6611ea",
+    "category": "outros:casa-de",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T11:30:38.619Z"
+  },
+  {
+    "itemId": "MLB19069354",
+    "productKey": "edbb51732c323251",
+    "titleHash": "7cba6a5b9720c6f0",
+    "category": "casa",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T11:30:38.619Z"
   }
 ]
