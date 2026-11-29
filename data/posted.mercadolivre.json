@@ -1,37 +1,5 @@
 [
   {
-    "itemId": "MLB5690651572",
-    "productKey": "586f1f38fea099c8",
-    "titleHash": "1e2890a0d74c84a0",
-    "category": "televisão",
-    "sourceCategoryId": "MLB1002",
-    "reservedAt": "2026-11-21T15:01:44.529Z"
-  },
-  {
-    "itemId": "MLB7753122326",
-    "productKey": "e390c28ff7b7a952",
-    "titleHash": "74e6f5ff74df0fbe",
-    "category": "celular",
-    "sourceCategoryId": "MLB1055",
-    "reservedAt": "2026-11-21T15:01:44.529Z"
-  },
-  {
-    "itemId": "MLB7927209536",
-    "productKey": "e79ca114583c86dc",
-    "titleHash": "63d1118a917a810e",
-    "category": "jogos de tabuleiro",
-    "sourceCategoryId": "MLB432988",
-    "reservedAt": "2026-11-21T15:01:44.530Z"
-  },
-  {
-    "itemId": "MLB3577839307",
-    "productKey": "e1f31ebb49ae051b",
-    "titleHash": "2391f060ab386ddb",
-    "category": "áudio",
-    "sourceCategoryId": "MLB3843",
-    "reservedAt": "2026-11-21T15:16:38.063Z"
-  },
-  {
     "itemId": "MLB5735055650",
     "productKey": "4e37ed64bd2a5eee",
     "titleHash": "3552cabf9cb42a2c",
@@ -4798,5 +4766,37 @@
     "category": "outros:principia-2",
     "sourceCategoryId": "site",
     "reservedAt": "2026-11-29T09:30:41.367Z"
+  },
+  {
+    "itemId": "MLB18995413",
+    "productKey": "6e2046460c276414",
+    "titleHash": "202a0343f3c52dd9",
+    "category": "esporte",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T09:45:39.978Z"
+  },
+  {
+    "itemId": "MLB27806842",
+    "productKey": "d11f460c33a16b84",
+    "titleHash": "9862bbac17afaf98",
+    "category": "casa",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T09:45:39.978Z"
+  },
+  {
+    "itemId": "MLB16033366",
+    "productKey": "a3bdc060022bfc40",
+    "titleHash": "886e233f835bb828",
+    "category": "outros:intelbras-xnb",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T09:45:39.978Z"
+  },
+  {
+    "itemId": "MLB74572765",
+    "productKey": "6f6f14500d070d5c",
+    "titleHash": "b29688bd233c9fbf",
+    "category": "outros:cartao-de",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T09:45:39.978Z"
   }
 ]
