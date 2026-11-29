@@ -1,37 +1,5 @@
 [
   {
-    "itemId": "MLB3509861975",
-    "productKey": "4e3f4c35024a7d4c",
-    "titleHash": "c05ea3c2f80d0174",
-    "category": "purificador",
-    "sourceCategoryId": "MLB21171",
-    "reservedAt": "2026-11-22T09:16:39.646Z"
-  },
-  {
-    "itemId": "MLB8027614112",
-    "productKey": "6e158df3dcbb96cd",
-    "titleHash": "f577ef36bfae79a7",
-    "category": "streaming",
-    "sourceCategoryId": "MLB133950",
-    "reservedAt": "2026-11-22T09:16:39.646Z"
-  },
-  {
-    "itemId": "MLB4035471677",
-    "productKey": "c6d850128e0d4647",
-    "titleHash": "0d363bda659ba892",
-    "category": "segurança",
-    "sourceCategoryId": "MLB7069",
-    "reservedAt": "2026-11-22T09:31:45.749Z"
-  },
-  {
-    "itemId": "MLB5762049098",
-    "productKey": "a1085792541f2e70",
-    "titleHash": "d8faca7aab92efc8",
-    "category": "barbearia",
-    "sourceCategoryId": "MLB264787",
-    "reservedAt": "2026-11-22T09:31:45.749Z"
-  },
-  {
     "itemId": "MLB3845254515",
     "productKey": "c51898934732d05c",
     "titleHash": "2f77857bd51fad93",
@@ -4798,5 +4766,37 @@
     "category": "outros:kerastase-nutritive",
     "sourceCategoryId": "site",
     "reservedAt": "2026-11-29T18:15:39.048Z"
+  },
+  {
+    "itemId": "MLB19063748",
+    "productKey": "1bf4bbd3aaba6886",
+    "titleHash": "b3ef83e862c209e8",
+    "category": "eletrodoméstico",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T18:30:45.800Z"
+  },
+  {
+    "itemId": "MLB21724864",
+    "productKey": "213ac91407ef2ea4",
+    "titleHash": "12cd4cd8a0932b91",
+    "category": "outros:senscience-inner",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T18:30:45.801Z"
+  },
+  {
+    "itemId": "MLB65654722",
+    "productKey": "90b405309cc51617",
+    "titleHash": "127103ea7bb9e700",
+    "category": "games",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T18:30:45.801Z"
+  },
+  {
+    "itemId": "MLB57790379",
+    "productKey": "ad7bbbb601ed5965",
+    "titleHash": "39953cc3a90ea54c",
+    "category": "tv",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T18:30:45.801Z"
   }
 ]
