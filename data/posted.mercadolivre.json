@@ -1,37 +1,5 @@
 [
   {
-    "itemId": "MLB4080129257",
-    "productKey": "af820b348134d83b",
-    "titleHash": "d493cf2c7041c857",
-    "category": "jogos",
-    "sourceCategoryId": "MLB186456",
-    "reservedAt": "2026-11-20T17:16:31.123Z"
-  },
-  {
-    "itemId": "MLB3465207361",
-    "productKey": "0bb97d013f7f6eb7",
-    "titleHash": "8a72855189f00c03",
-    "category": "eletrodoméstico",
-    "sourceCategoryId": "MLB31683",
-    "reservedAt": "2026-11-20T17:31:50.968Z"
-  },
-  {
-    "itemId": "MLB5849862690",
-    "productKey": "e93db4dd324e5388",
-    "titleHash": "f77e10024cba7000",
-    "category": "ferramenta",
-    "sourceCategoryId": "MLB189007",
-    "reservedAt": "2026-11-20T17:31:50.969Z"
-  },
-  {
-    "itemId": "MLB5039589091",
-    "productKey": "b833e549f6e4e215",
-    "titleHash": "7d2b931d4be725b3",
-    "category": "climatização",
-    "sourceCategoryId": "MLB252358",
-    "reservedAt": "2026-11-20T17:46:42.054Z"
-  },
-  {
     "itemId": "MLB4497607307",
     "productKey": "b2fc93e96a24c86a",
     "titleHash": "02b0280977de80cf",
@@ -4798,5 +4766,37 @@
     "category": "casa",
     "sourceCategoryId": "site",
     "reservedAt": "2026-11-29T00:00:48.130Z"
+  },
+  {
+    "itemId": "MLB66041319",
+    "productKey": "c690e3086dd3d6b4",
+    "titleHash": "d284e6661bfb2a21",
+    "category": "computador",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T00:15:36.372Z"
+  },
+  {
+    "itemId": "MLB57723340",
+    "productKey": "bed9824c15628b27",
+    "titleHash": "087ef1e47e318558",
+    "category": "tv",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T00:15:36.372Z"
+  },
+  {
+    "itemId": "MLB38062594",
+    "productKey": "3ba7c3535783463b",
+    "titleHash": "f0494bb974171f8f",
+    "category": "outros:tp-link",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T00:15:36.372Z"
+  },
+  {
+    "itemId": "MLB52362472",
+    "productKey": "c4e0ff101ec3301b",
+    "titleHash": "cb301063e04956ac",
+    "category": "outros:arvore-de",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T00:15:36.372Z"
   }
 ]
