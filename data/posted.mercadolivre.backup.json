@@ -1,37 +1,5 @@
 [
   {
-    "itemId": "MLB7723793010",
-    "productKey": "d39b1ecff1553030",
-    "titleHash": "589e36cf1c58b931",
-    "category": "fitness",
-    "sourceCategoryId": "MLB1338",
-    "reservedAt": "2026-11-22T00:16:42.447Z"
-  },
-  {
-    "itemId": "MLB3783973037",
-    "productKey": "79904641cb78c39e",
-    "titleHash": "c6c910964afbee15",
-    "category": "livros",
-    "sourceCategoryId": "MLB437616",
-    "reservedAt": "2026-11-22T00:16:42.447Z"
-  },
-  {
-    "itemId": "MLB5988123462",
-    "productKey": "3173ebec78e14208",
-    "titleHash": "4cef9d0770a61e63",
-    "category": "natal",
-    "sourceCategoryId": "MLB117798",
-    "reservedAt": "2026-11-22T00:16:42.447Z"
-  },
-  {
-    "itemId": "MLB4320340453",
-    "productKey": "e43b0bf189996c52",
-    "titleHash": "f0e4d8cb460162d1",
-    "category": "monitor",
-    "sourceCategoryId": "MLB99245",
-    "reservedAt": "2026-11-22T00:31:36.258Z"
-  },
-  {
     "itemId": "MLB4459673321",
     "productKey": "810f54caef449f8a",
     "titleHash": "91f8268a7fe15f7e",
@@ -4798,5 +4766,37 @@
     "category": "outros:suporte-organizador",
     "sourceCategoryId": "site",
     "reservedAt": "2026-11-29T14:30:44.945Z"
+  },
+  {
+    "itemId": "MLB47077755",
+    "productKey": "85ae0b3a276eed20",
+    "titleHash": "e41403e2737c1f28",
+    "category": "outros:whisky-johnnie",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T14:45:38.048Z"
+  },
+  {
+    "itemId": "MLB32820417",
+    "productKey": "5fb4295ec45dd9db",
+    "titleHash": "faa60041590a52a4",
+    "category": "outros:aparelho-de",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T14:45:38.049Z"
+  },
+  {
+    "itemId": "MLB76400136",
+    "productKey": "80fbf1c1fb0a98d7",
+    "titleHash": "6fcf8965a72b4a07",
+    "category": "outros:carregador-parede",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T14:45:38.049Z"
+  },
+  {
+    "itemId": "MLB18308946",
+    "productKey": "416fff1f36583dc7",
+    "titleHash": "865b6fd9e49970a4",
+    "category": "outros:campari-aperitivo",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T14:45:38.049Z"
   }
 ]
