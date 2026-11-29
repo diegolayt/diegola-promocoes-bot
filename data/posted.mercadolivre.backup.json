@@ -1,37 +1,5 @@
 [
   {
-    "itemId": "MLB8022525966",
-    "productKey": "a69d636355916b46",
-    "titleHash": "23b7e30efd25845a",
-    "category": "console",
-    "sourceCategoryId": "MLB11172",
-    "reservedAt": "2026-11-21T18:16:33.261Z"
-  },
-  {
-    "itemId": "MLB7726123138",
-    "productKey": "2608d6e35b3fc01c",
-    "titleHash": "88b7ace608d1c6d7",
-    "category": "eletrodoméstico",
-    "sourceCategoryId": "MLB9188",
-    "reservedAt": "2026-11-21T18:31:45.335Z"
-  },
-  {
-    "itemId": "MLB7029976874",
-    "productKey": "d6a6e9c334751e4a",
-    "titleHash": "7092ee9729654152",
-    "category": "áudio",
-    "sourceCategoryId": "MLB3843",
-    "reservedAt": "2026-11-21T18:31:45.335Z"
-  },
-  {
-    "itemId": "MLB1813858157",
-    "productKey": "cd49aae79bb3a2e2",
-    "titleHash": "acd7395731aedb0b",
-    "category": "periférico",
-    "sourceCategoryId": "MLB1714",
-    "reservedAt": "2026-11-21T18:46:36.031Z"
-  },
-  {
     "itemId": "MLB3986700487",
     "productKey": "a1d280e4c3ee7ae6",
     "titleHash": "b635078cedd385e6",
@@ -4798,5 +4766,37 @@
     "category": "casa",
     "sourceCategoryId": "site",
     "reservedAt": "2026-11-29T11:30:38.619Z"
+  },
+  {
+    "itemId": "MLB34219371",
+    "productKey": "2ba7a603046c32ab",
+    "titleHash": "e8ed37b66090adca",
+    "category": "esporte",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T11:45:38.688Z"
+  },
+  {
+    "itemId": "MLB69595570",
+    "productKey": "b9f79198f2c28db5",
+    "titleHash": "7603a7351a46504f",
+    "category": "outros:smartwatch-huawei",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T11:45:38.688Z"
+  },
+  {
+    "itemId": "MLB79642176",
+    "productKey": "2f3d28d3a74997c9",
+    "titleHash": "199e44897cf12ac0",
+    "category": "outros:tablet-zeeno",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T11:45:38.688Z"
+  },
+  {
+    "itemId": "MLB80793397",
+    "productKey": "62791042b5ebca24",
+    "titleHash": "c16a66a3b3db3ebb",
+    "category": "outros:cabo-baseus",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T11:45:38.688Z"
   }
 ]
