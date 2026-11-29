@@ -1,37 +1,5 @@
 [
   {
-    "itemId": "MLB6210751482",
-    "productKey": "f0aa6c4ebb950930",
-    "titleHash": "53db776e88590465",
-    "category": "eletrodoméstico",
-    "sourceCategoryId": "MLB456045",
-    "reservedAt": "2026-11-21T12:46:39.371Z"
-  },
-  {
-    "itemId": "MLB5410636044",
-    "productKey": "268fe1dcba87ee28",
-    "titleHash": "0b023d35ca0abbf6",
-    "category": "som",
-    "sourceCategoryId": "MLB3835",
-    "reservedAt": "2026-11-21T13:46:43.041Z"
-  },
-  {
-    "itemId": "MLB7938921574",
-    "productKey": "e5a83b7016817575",
-    "titleHash": "959cf01c83f2589c",
-    "category": "cuidado pessoal",
-    "sourceCategoryId": "MLB439347",
-    "reservedAt": "2026-11-21T13:46:43.041Z"
-  },
-  {
-    "itemId": "MLB6224367728",
-    "productKey": "113d9604631d6b0d",
-    "titleHash": "02055506bdcf30fc",
-    "category": "ferramenta elétrica",
-    "sourceCategoryId": "MLB2526",
-    "reservedAt": "2026-11-21T14:01:43.525Z"
-  },
-  {
     "itemId": "MLB6190888068",
     "productKey": "819054fbbea42c9a",
     "titleHash": "dbbfa39f8921466e",
@@ -4798,5 +4766,37 @@
     "category": "outros:shampoo-antiqueda",
     "sourceCategoryId": "site",
     "reservedAt": "2026-11-29T08:45:33.743Z"
+  },
+  {
+    "itemId": "MLB65952157",
+    "productKey": "e2e9a43093739747",
+    "titleHash": "ca7a30da0487340d",
+    "category": "celular",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T09:00:47.648Z"
+  },
+  {
+    "itemId": "MLB47714127",
+    "productKey": "28a8c3368b1a6193",
+    "titleHash": "956d58b74f69c6f0",
+    "category": "áudio",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T09:00:47.648Z"
+  },
+  {
+    "itemId": "MLB68186564",
+    "productKey": "63b5fdb78c943922",
+    "titleHash": "843be4c08457e021",
+    "category": "games",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T09:00:47.648Z"
+  },
+  {
+    "itemId": "MLBU3790638272",
+    "productKey": "b4941ee459a6a37e",
+    "titleHash": "38117eb2528d21af",
+    "category": "outros:antena-interna",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T09:00:47.649Z"
   }
 ]
