@@ -1,37 +1,5 @@
 [
   {
-    "itemId": "MLB5972837798",
-    "productKey": "c45a40bf0889759e",
-    "titleHash": "7fb3749c5110ec68",
-    "category": "áudio",
-    "sourceCategoryId": "MLB3843",
-    "reservedAt": "2026-11-22T16:46:28.509Z"
-  },
-  {
-    "itemId": "MLB5425842147",
-    "productKey": "0244a17bb18c0ec7",
-    "titleHash": "6b2c5c91cc8a97ee",
-    "category": "eletrodoméstico",
-    "sourceCategoryId": "MLB456045",
-    "reservedAt": "2026-11-22T16:46:28.509Z"
-  },
-  {
-    "itemId": "MLB6031519290",
-    "productKey": "2532e31a0aaf52da",
-    "titleHash": "4acde22d1ceae8f4",
-    "category": "brinquedos",
-    "sourceCategoryId": "MLB1132",
-    "reservedAt": "2026-11-22T16:46:28.509Z"
-  },
-  {
-    "itemId": "MLB5187340939",
-    "productKey": "698e69da8766b393",
-    "titleHash": "e00bf88b571fde10",
-    "category": "ferramenta",
-    "sourceCategoryId": "MLB189007",
-    "reservedAt": "2026-11-22T17:01:42.578Z"
-  },
-  {
     "itemId": "MLB7791936566",
     "productKey": "2f868339db1e586d",
     "titleHash": "89a9c74f588cbf1b",
@@ -4798,5 +4766,37 @@
     "category": "outros:regata-insider",
     "sourceCategoryId": "site",
     "reservedAt": "2026-11-29T20:45:39.974Z"
+  },
+  {
+    "itemId": "MLB47889235",
+    "productKey": "e5eedf59a43fb930",
+    "titleHash": "1746f36471e0c7f1",
+    "category": "celular",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T21:00:46.616Z"
+  },
+  {
+    "itemId": "MLB59708554",
+    "productKey": "b1427e4f18234153",
+    "titleHash": "96c42b2ca52f9805",
+    "category": "áudio",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T21:00:46.616Z"
+  },
+  {
+    "itemId": "MLB22463592",
+    "productKey": "9dad2ce7cca041cb",
+    "titleHash": "0ff90dcb0566f3e2",
+    "category": "esporte",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T21:00:46.616Z"
+  },
+  {
+    "itemId": "MLBU5978179036",
+    "productKey": "0a1b7207eb5a2e48",
+    "titleHash": "f1ad0450731d4fb3",
+    "category": "outros:tablet-infantil",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T21:00:46.616Z"
   }
 ]
