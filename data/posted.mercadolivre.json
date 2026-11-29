@@ -1,37 +1,5 @@
 [
   {
-    "itemId": "MLB1663761914",
-    "productKey": "de77083a4e6c4dab",
-    "titleHash": "adf49853a15a232f",
-    "category": "climatização",
-    "sourceCategoryId": "MLB252358",
-    "reservedAt": "2026-11-22T20:46:41.315Z"
-  },
-  {
-    "itemId": "MLB2735052332",
-    "productKey": "bc671c6efd514d42",
-    "titleHash": "c7204587a86680fc",
-    "category": "climatização",
-    "sourceCategoryId": "MLB252358",
-    "reservedAt": "2026-11-22T21:01:50.413Z"
-  },
-  {
-    "itemId": "MLB1885277032",
-    "productKey": "5c78f047a053872c",
-    "titleHash": "3647367e90cacb45",
-    "category": "fogão",
-    "sourceCategoryId": "MLB1580",
-    "reservedAt": "2026-11-22T21:16:40.177Z"
-  },
-  {
-    "itemId": "MLB6666191918",
-    "productKey": "234eb23fabd5e309",
-    "titleHash": "97ece075e5b54bac",
-    "category": "computador",
-    "sourceCategoryId": "MLB430637",
-    "reservedAt": "2026-11-22T21:16:40.177Z"
-  },
-  {
     "itemId": "MLB6629642306",
     "productKey": "daec8d0881c8d7d6",
     "titleHash": "38709b9f79583c28",
@@ -4798,5 +4766,37 @@
     "category": "outros:headphones-havit",
     "sourceCategoryId": "site",
     "reservedAt": "2026-11-29T22:45:39.083Z"
+  },
+  {
+    "itemId": "MLBU4304892439",
+    "productKey": "8ef037c65e0113d5",
+    "titleHash": "60be6451c3e94d09",
+    "category": "celular",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T23:00:50.431Z"
+  },
+  {
+    "itemId": "MLB64957008",
+    "productKey": "93283e42e5426b6e",
+    "titleHash": "e709961126f67b26",
+    "category": "áudio",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T23:00:50.431Z"
+  },
+  {
+    "itemId": "MLB40182325",
+    "productKey": "536062fd315b63f7",
+    "titleHash": "563a02a9817e7c16",
+    "category": "esporte",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T23:00:50.431Z"
+  },
+  {
+    "itemId": "MLB26194700",
+    "productKey": "063e2ba638da339f",
+    "titleHash": "cba495d34705f9e2",
+    "category": "outros:gel-de",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T23:00:50.431Z"
   }
 ]
