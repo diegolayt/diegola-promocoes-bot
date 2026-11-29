@@ -1,37 +1,5 @@
 [
   {
-    "itemId": "MLB7791936566",
-    "productKey": "2f868339db1e586d",
-    "titleHash": "89a9c74f588cbf1b",
-    "category": "periférico",
-    "sourceCategoryId": "MLB1714",
-    "reservedAt": "2026-11-22T17:01:42.579Z"
-  },
-  {
-    "itemId": "MLB4457896537",
-    "productKey": "168be902fe1cd973",
-    "titleHash": "338136e26add6b14",
-    "category": "perfume",
-    "sourceCategoryId": "MLB6284",
-    "reservedAt": "2026-11-22T17:16:35.569Z"
-  },
-  {
-    "itemId": "MLB6706535682",
-    "productKey": "00b14ae85745311e",
-    "titleHash": "4332a25ca14ae522",
-    "category": "casa",
-    "sourceCategoryId": "MLB107564",
-    "reservedAt": "2026-11-22T17:16:35.569Z"
-  },
-  {
-    "itemId": "MLB8028630750",
-    "productKey": "acd74204f05c5df2",
-    "titleHash": "2397d2b8c6997cdf",
-    "category": "jogos",
-    "sourceCategoryId": "MLB186456",
-    "reservedAt": "2026-11-22T17:16:35.569Z"
-  },
-  {
     "itemId": "MLB7731898396",
     "productKey": "5562cc1dfd5626e2",
     "titleHash": "414d7c57051ef1cd",
@@ -4798,5 +4766,37 @@
     "category": "outros:tablet-infantil",
     "sourceCategoryId": "site",
     "reservedAt": "2026-11-29T21:00:46.616Z"
+  },
+  {
+    "itemId": "MLB64983340",
+    "productKey": "010a85fdc6c78986",
+    "titleHash": "d3ecd60d06eab0cd",
+    "category": "outros:smartwatch-feminino",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T21:15:40.107Z"
+  },
+  {
+    "itemId": "MLB19723843",
+    "productKey": "189d29ad99048bcb",
+    "titleHash": "9a127bcbcbd0e979",
+    "category": "outros:ferro-de",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T21:15:40.107Z"
+  },
+  {
+    "itemId": "MLBU4875786422",
+    "productKey": "b67ace5418cd8d09",
+    "titleHash": "5529137af4e7c1d9",
+    "category": "outros:relogio-smartwatch",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T21:15:40.107Z"
+  },
+  {
+    "itemId": "MLB32164937",
+    "productKey": "5f838e9add9f1e4f",
+    "titleHash": "3974900a42aa9497",
+    "category": "outros:multiprocessador-britania",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T21:15:40.107Z"
   }
 ]
