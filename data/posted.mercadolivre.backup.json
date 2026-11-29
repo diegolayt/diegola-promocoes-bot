@@ -1,37 +1,5 @@
 [
   {
-    "itemId": "MLB3616725881",
-    "productKey": "2b88dc516422dcc0",
-    "titleHash": "d6b5f6fe6c4f8314",
-    "category": "ferramenta",
-    "sourceCategoryId": "MLB189007",
-    "reservedAt": "2026-11-21T21:46:29.736Z"
-  },
-  {
-    "itemId": "MLB7778291452",
-    "productKey": "97281c3aa1bd995e",
-    "titleHash": "14d3bd03b87fed59",
-    "category": "eletrodoméstico",
-    "sourceCategoryId": "MLB456045",
-    "reservedAt": "2026-11-21T21:46:29.736Z"
-  },
-  {
-    "itemId": "MLB4434428164",
-    "productKey": "5b5dbe709902e2fc",
-    "titleHash": "5310defd20b8b0a1",
-    "category": "periférico",
-    "sourceCategoryId": "MLB1714",
-    "reservedAt": "2026-11-21T21:46:29.736Z"
-  },
-  {
-    "itemId": "MLB7176223992",
-    "productKey": "1c1a1b874a30de47",
-    "titleHash": "5cc0254ef98a4654",
-    "category": "console",
-    "sourceCategoryId": "MLB11172",
-    "reservedAt": "2026-11-21T21:46:29.736Z"
-  },
-  {
     "itemId": "MLB3797364569",
     "productKey": "96983e4185e3eef7",
     "titleHash": "f469ce3c49a26e01",
@@ -4798,5 +4766,37 @@
     "category": "outros:maquina-de",
     "sourceCategoryId": "site",
     "reservedAt": "2026-11-29T13:15:30.209Z"
+  },
+  {
+    "itemId": "MLB66128451",
+    "productKey": "2c05ad29d963968c",
+    "titleHash": "26447a25bca334e9",
+    "category": "eletrodoméstico",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T13:30:43.803Z"
+  },
+  {
+    "itemId": "MLB52429969",
+    "productKey": "9e375add62a12428",
+    "titleHash": "c7e8a9321b1a39f8",
+    "category": "casa",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T13:30:43.803Z"
+  },
+  {
+    "itemId": "MLB23903360",
+    "productKey": "338013aa4e3dc64d",
+    "titleHash": "553807c986564ce8",
+    "category": "outros:climatizador-de",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T13:30:43.803Z"
+  },
+  {
+    "itemId": "MLB68929109",
+    "productKey": "e851c3d391f60871",
+    "titleHash": "2e97642c4ef4d134",
+    "category": "outros:camera-de",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T13:30:43.803Z"
   }
 ]
