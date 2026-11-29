@@ -1,37 +1,5 @@
 [
   {
-    "itemId": "MLB5388292385",
-    "productKey": "7e75d2a601040190",
-    "titleHash": "add958a08d0eb737",
-    "category": "tablet",
-    "sourceCategoryId": "MLB99889",
-    "reservedAt": "2026-11-22T19:46:41.279Z"
-  },
-  {
-    "itemId": "MLB4849437799",
-    "productKey": "1835b96f8c31b1b3",
-    "titleHash": "fe3ce120921d1f3b",
-    "category": "televisão",
-    "sourceCategoryId": "MLB1002",
-    "reservedAt": "2026-11-22T19:46:41.279Z"
-  },
-  {
-    "itemId": "MLB5409107333",
-    "productKey": "d870155de0c9bf57",
-    "titleHash": "02b5ac17f4b207bc",
-    "category": "áudio",
-    "sourceCategoryId": "MLB3843",
-    "reservedAt": "2026-11-22T19:46:41.279Z"
-  },
-  {
-    "itemId": "MLB6972417112",
-    "productKey": "8028bcd48f2747c0",
-    "titleHash": "911c90f13675ebcb",
-    "category": "eletrodoméstico",
-    "sourceCategoryId": "MLB456045",
-    "reservedAt": "2026-11-22T20:01:46.837Z"
-  },
-  {
     "itemId": "MLB7784031574",
     "productKey": "ee8b6ac69fd4d365",
     "titleHash": "e1ae2e1473c1c173",
@@ -4798,5 +4766,37 @@
     "category": "outros:10-cuecas",
     "sourceCategoryId": "site",
     "reservedAt": "2026-11-29T22:00:45.498Z"
+  },
+  {
+    "itemId": "MLB68359483",
+    "productKey": "7a113da5213e8260",
+    "titleHash": "fb7bb70f2ba4e656",
+    "category": "outros:inversor-de",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T22:15:30.981Z"
+  },
+  {
+    "itemId": "MLB69013543",
+    "productKey": "7a03fd9ace273628",
+    "titleHash": "bf19b3cdd79d0b15",
+    "category": "outros:relogio-smartwatch",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T22:15:30.981Z"
+  },
+  {
+    "itemId": "MLB40284924",
+    "productKey": "1c1a759ed83c38cd",
+    "titleHash": "e3d2bf7f6bd2f504",
+    "category": "outros:protetor-solar",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T22:15:30.981Z"
+  },
+  {
+    "itemId": "MLB41171477",
+    "productKey": "e7ec3c84d2955acf",
+    "titleHash": "f165394f79fdf734",
+    "category": "outros:smartwatch-esportivo",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T22:15:30.981Z"
   }
 ]
