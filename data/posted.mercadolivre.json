@@ -1,37 +1,5 @@
 [
   {
-    "itemId": "MLB5093875177",
-    "productKey": "850428c0b2482d7b",
-    "titleHash": "603f3448e14406b5",
-    "category": "fogão",
-    "sourceCategoryId": "MLB1580",
-    "reservedAt": "2026-11-21T00:46:39.727Z"
-  },
-  {
-    "itemId": "MLB7025264262",
-    "productKey": "f46488f5ce61c7a7",
-    "titleHash": "6859ef10fd3f7ec6",
-    "category": "som",
-    "sourceCategoryId": "MLB3835",
-    "reservedAt": "2026-11-21T00:46:39.727Z"
-  },
-  {
-    "itemId": "MLB4205581723",
-    "productKey": "659686bb25e5327b",
-    "titleHash": "d62f8aa6f5902055",
-    "category": "cuidado pessoal",
-    "sourceCategoryId": "MLB439347",
-    "reservedAt": "2026-11-21T01:01:53.164Z"
-  },
-  {
-    "itemId": "MLB4481550329",
-    "productKey": "71927494c0ed2e73",
-    "titleHash": "47a12332b8ee7968",
-    "category": "armazenamento",
-    "sourceCategoryId": "MLB430598",
-    "reservedAt": "2026-11-21T01:01:53.164Z"
-  },
-  {
     "itemId": "MLB5582883743",
     "productKey": "cddbf545af237f6f",
     "titleHash": "3bbe4ed40543e0e7",
@@ -4798,5 +4766,37 @@
     "category": "outros:relogio-bluetooth",
     "sourceCategoryId": "site",
     "reservedAt": "2026-11-29T03:45:40.767Z"
+  },
+  {
+    "itemId": "MLB78270054",
+    "productKey": "2e677cb290cc3d44",
+    "titleHash": "1f2cd054d49087d4",
+    "category": "celular",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T04:00:48.625Z"
+  },
+  {
+    "itemId": "MLBU3278926817",
+    "productKey": "77bb4971eea352e9",
+    "titleHash": "38fd73838aa70a44",
+    "category": "áudio",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T04:00:48.626Z"
+  },
+  {
+    "itemId": "MLBU5528722925",
+    "productKey": "f9fa316218147c93",
+    "titleHash": "54ef0ebf057d940c",
+    "category": "games",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T04:00:48.626Z"
+  },
+  {
+    "itemId": "MLBU4355124894",
+    "productKey": "0e3d5496c709c5ac",
+    "titleHash": "21806cf4f8af1601",
+    "category": "outros:oura-ring",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T04:00:48.626Z"
   }
 ]
