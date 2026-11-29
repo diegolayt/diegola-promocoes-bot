@@ -1,37 +1,5 @@
 [
   {
-    "itemId": "MLB7640119536",
-    "productKey": "40821c73f39974e2",
-    "titleHash": "400d008b3de62193",
-    "category": "projetor",
-    "sourceCategoryId": "MLB2830",
-    "reservedAt": "2026-11-21T17:31:45.489Z"
-  },
-  {
-    "itemId": "MLB7412778898",
-    "productKey": "ff9bc0d1f81d6b0e",
-    "titleHash": "5b208d6de7b8b829",
-    "category": "natal",
-    "sourceCategoryId": "MLB117798",
-    "reservedAt": "2026-11-21T17:46:39.795Z"
-  },
-  {
-    "itemId": "MLB4311848782",
-    "productKey": "c6ffc2bdedffd41c",
-    "titleHash": "7660bd2cc9a981c5",
-    "category": "barbearia",
-    "sourceCategoryId": "MLB264787",
-    "reservedAt": "2026-11-21T17:46:39.795Z"
-  },
-  {
-    "itemId": "MLB4027229133",
-    "productKey": "1d07b11a945328b6",
-    "titleHash": "ff18fddfa72ad4c4",
-    "category": "celular",
-    "sourceCategoryId": "MLB1055",
-    "reservedAt": "2026-11-21T18:01:44.565Z"
-  },
-  {
     "itemId": "MLB7266611472",
     "productKey": "b567dc83f55f3e77",
     "titleHash": "bc3b09f1927a398e",
@@ -4798,5 +4766,37 @@
     "category": "outros:capa-capinha",
     "sourceCategoryId": "site",
     "reservedAt": "2026-11-29T11:00:47.038Z"
+  },
+  {
+    "itemId": "MLB42164745",
+    "productKey": "14eebcc92b2f2131",
+    "titleHash": "9e0ab8a463f5f9e1",
+    "category": "computador",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T11:15:31.687Z"
+  },
+  {
+    "itemId": "MLBU5921794055",
+    "productKey": "7910a67fc09a7508",
+    "titleHash": "7754af0a6da02d5d",
+    "category": "outros:tablet-infantil",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T11:15:31.688Z"
+  },
+  {
+    "itemId": "MLB79208335",
+    "productKey": "5132aa3362d1b9ed",
+    "titleHash": "9395477e0030884a",
+    "category": "outros:strobo-pisca",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T11:15:31.688Z"
+  },
+  {
+    "itemId": "MLB66785410",
+    "productKey": "43c481c8ca2e2efb",
+    "titleHash": "179e3cb13a63ca5b",
+    "category": "tv",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T11:15:31.688Z"
   }
 ]
