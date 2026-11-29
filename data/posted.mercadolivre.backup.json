@@ -1,37 +1,5 @@
 [
   {
-    "itemId": "MLB7508683580",
-    "productKey": "b53bd8ca384bc1aa",
-    "titleHash": "8a0f057fb34fb5fe",
-    "category": "masculino",
-    "sourceCategoryId": "MLB23332",
-    "reservedAt": "2026-11-20T23:31:37.884Z"
-  },
-  {
-    "itemId": "MLB4204276525",
-    "productKey": "56e953d72225b9db",
-    "titleHash": "a52b2817a8ca9972",
-    "category": "perfume",
-    "sourceCategoryId": "MLB6284",
-    "reservedAt": "2026-11-20T23:31:37.884Z"
-  },
-  {
-    "itemId": "MLB4201389169",
-    "productKey": "29792390958b21d3",
-    "titleHash": "3984b433cca799c4",
-    "category": "jogos",
-    "sourceCategoryId": "MLB186456",
-    "reservedAt": "2026-11-20T23:46:39.867Z"
-  },
-  {
-    "itemId": "MLB7974266466",
-    "productKey": "d91a46db3bbd17c5",
-    "titleHash": "1b724452cc313448",
-    "category": "casa",
-    "sourceCategoryId": "MLB107564",
-    "reservedAt": "2026-11-20T23:46:39.867Z"
-  },
-  {
     "itemId": "MLB3326463445",
     "productKey": "4da20096241f83a1",
     "titleHash": "122b2943937f1218",
@@ -4798,5 +4766,37 @@
     "category": "games",
     "sourceCategoryId": "site",
     "reservedAt": "2026-11-29T03:00:49.394Z"
+  },
+  {
+    "itemId": "MLB45160657",
+    "productKey": "9d501d04b619787b",
+    "titleHash": "60b43647216b307c",
+    "category": "computador",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T03:15:40.304Z"
+  },
+  {
+    "itemId": "MLB78188467",
+    "productKey": "5949ed26175f4027",
+    "titleHash": "220f3cde9b345983",
+    "category": "tv",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T03:15:40.304Z"
+  },
+  {
+    "itemId": "count",
+    "productKey": "6c35493a2b937829",
+    "titleHash": "bdb5447df8669053",
+    "category": "outros:tinta-4",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T03:15:40.304Z"
+  },
+  {
+    "itemId": "MLB51065768",
+    "productKey": "04c623a312bf643f",
+    "titleHash": "7dda6612c1953be0",
+    "category": "outros:depilador-philips",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T03:15:40.304Z"
   }
 ]
