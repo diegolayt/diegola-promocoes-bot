@@ -1,37 +1,5 @@
 [
   {
-    "itemId": "MLB7460059318",
-    "productKey": "0483a914dabef6b5",
-    "titleHash": "56745c96f96954f0",
-    "category": "drone",
-    "sourceCategoryId": "MLB264065",
-    "reservedAt": "2026-11-21T08:31:43.721Z"
-  },
-  {
-    "itemId": "MLB4576693657",
-    "productKey": "ebfca99113baae99",
-    "titleHash": "af8ecbf6a7506bdc",
-    "category": "tablet",
-    "sourceCategoryId": "MLB99889",
-    "reservedAt": "2026-11-21T08:46:32.700Z"
-  },
-  {
-    "itemId": "MLB4586947077",
-    "productKey": "820a7bf3129a48cf",
-    "titleHash": "82c17092d0642575",
-    "category": "celular",
-    "sourceCategoryId": "MLB1055",
-    "reservedAt": "2026-11-21T08:46:32.701Z"
-  },
-  {
-    "itemId": "MLB5579954621",
-    "productKey": "739c2022a55ab99e",
-    "titleHash": "244b2beae8f269ca",
-    "category": "televisão",
-    "sourceCategoryId": "MLB1002",
-    "reservedAt": "2026-11-21T08:46:32.701Z"
-  },
-  {
     "itemId": "MLB5138994919",
     "productKey": "15c7db5eb9334078",
     "titleHash": "4c5d40e68166a654",
@@ -4798,5 +4766,37 @@
     "category": "outros:mascara-kerastase",
     "sourceCategoryId": "site",
     "reservedAt": "2026-11-29T07:00:45.385Z"
+  },
+  {
+    "itemId": "MLB18446928",
+    "productKey": "d9ef4a29fdbb1a3a",
+    "titleHash": "c8f8c2711b445e40",
+    "category": "computador",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T07:15:31.277Z"
+  },
+  {
+    "itemId": "MLB41081742",
+    "productKey": "c8caf8fed2257330",
+    "titleHash": "8b921b4c90074a7a",
+    "category": "tv",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T07:15:31.277Z"
+  },
+  {
+    "itemId": "MLB18103733",
+    "productKey": "db65993fd539b32f",
+    "titleHash": "da3c01d4a9745d7d",
+    "category": "beleza",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T07:15:31.277Z"
+  },
+  {
+    "itemId": "MLB52106020",
+    "productKey": "d05677f3f13ec4ba",
+    "titleHash": "e36af9b1c3e2ca7c",
+    "category": "outros:tp-link",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T07:15:31.277Z"
   }
 ]
