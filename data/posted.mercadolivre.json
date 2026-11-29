@@ -1,37 +1,5 @@
 [
   {
-    "itemId": "MLB5082820907",
-    "productKey": "52e8973cc70fcc11",
-    "titleHash": "8d39b7cca9eea60b",
-    "category": "suplemento",
-    "sourceCategoryId": "MLB438178",
-    "reservedAt": "2026-11-21T06:31:44.558Z"
-  },
-  {
-    "itemId": "MLB7992205564",
-    "productKey": "ab7a06687d5141b6",
-    "titleHash": "90a8b50e660fc297",
-    "category": "smartwatch",
-    "sourceCategoryId": "MLB417704",
-    "reservedAt": "2026-11-21T06:31:44.559Z"
-  },
-  {
-    "itemId": "MLB5383758300",
-    "productKey": "07f1520aa80ab712",
-    "titleHash": "bc8ac8efca670c74",
-    "category": "lavadora",
-    "sourceCategoryId": "MLB438282",
-    "reservedAt": "2026-11-21T07:01:48.149Z"
-  },
-  {
-    "itemId": "MLB4712531609",
-    "productKey": "bf7e00fa51c47b92",
-    "titleHash": "2b36c4d2d2387bd1",
-    "category": "cuidado pessoal",
-    "sourceCategoryId": "MLB439347",
-    "reservedAt": "2026-11-21T07:16:40.159Z"
-  },
-  {
     "itemId": "MLB5547087963",
     "productKey": "e7466642d6b5d025",
     "titleHash": "325029870601ba85",
@@ -4798,5 +4766,37 @@
     "category": "outros:camera-digital",
     "sourceCategoryId": "site",
     "reservedAt": "2026-11-29T06:15:39.352Z"
+  },
+  {
+    "itemId": "MLB52052995",
+    "productKey": "7372f11b6723cc4e",
+    "titleHash": "0f363db278ffc304",
+    "category": "eletrodoméstico",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T06:30:43.034Z"
+  },
+  {
+    "itemId": "MLBU5743560293",
+    "productKey": "ddeb8f628786e3f5",
+    "titleHash": "0ac2d2f4640df271",
+    "category": "outros:esteira-eletrica",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T06:30:43.034Z"
+  },
+  {
+    "itemId": "MLB25238701",
+    "productKey": "1cdf7a88b835f85f",
+    "titleHash": "cde611fc82301b09",
+    "category": "outros:torre-de",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T06:30:43.034Z"
+  },
+  {
+    "itemId": "MLB24264822",
+    "productKey": "8310112227df8250",
+    "titleHash": "9c3ffa07f0b0398b",
+    "category": "outros:electrolux-jogo",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T06:30:43.034Z"
   }
 ]
