@@ -1,37 +1,5 @@
 [
   {
-    "itemId": "MLB4020673619",
-    "productKey": "c9df3c56099bd37b",
-    "titleHash": "34f9448e848ee070",
-    "category": "eletrodoméstico",
-    "sourceCategoryId": "MLB9188",
-    "reservedAt": "2026-11-22T10:31:35.685Z"
-  },
-  {
-    "itemId": "MLB5739411488",
-    "productKey": "b099216f74c971ee",
-    "titleHash": "a6fb1259c2474fe2",
-    "category": "cozinha",
-    "sourceCategoryId": "MLB1618",
-    "reservedAt": "2026-11-22T10:46:41.945Z"
-  },
-  {
-    "itemId": "MLB5574063335",
-    "productKey": "f59ad2d75ea00ed2",
-    "titleHash": "a00abe0e235bc251",
-    "category": "jogos",
-    "sourceCategoryId": "MLB186456",
-    "reservedAt": "2026-11-22T10:46:41.945Z"
-  },
-  {
-    "itemId": "MLB7896343976",
-    "productKey": "4c39c54175dbde91",
-    "titleHash": "3b8d07d05440f04b",
-    "category": "eletrodoméstico",
-    "sourceCategoryId": "MLB9188",
-    "reservedAt": "2026-11-22T11:01:55.155Z"
-  },
-  {
     "itemId": "MLB5472506643",
     "productKey": "8d694ae9d917b1ce",
     "titleHash": "d5bb36d4c670bfb2",
@@ -4798,5 +4766,37 @@
     "category": "outros:20-50",
     "sourceCategoryId": "site",
     "reservedAt": "2026-11-29T18:45:35.181Z"
+  },
+  {
+    "itemId": "MLB1027172673",
+    "productKey": "eb3843efcd69a90b",
+    "titleHash": "b54a6c426c290581",
+    "category": "celular",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T19:00:46.290Z"
+  },
+  {
+    "itemId": "MLB53924359",
+    "productKey": "85d041b839360d1e",
+    "titleHash": "5cd59db29710943a",
+    "category": "áudio",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T19:00:46.290Z"
+  },
+  {
+    "itemId": "MLB62816576",
+    "productKey": "dad41733aedac4c7",
+    "titleHash": "8123c728ecf26a14",
+    "category": "esporte",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T19:00:46.290Z"
+  },
+  {
+    "itemId": "MLB61340085",
+    "productKey": "f74e5ddd9971f401",
+    "titleHash": "dbbc2c2bafb50229",
+    "category": "outros:smartwatch-peje",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T19:00:46.290Z"
   }
 ]
