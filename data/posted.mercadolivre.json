@@ -1,37 +1,5 @@
 [
   {
-    "itemId": "MLB4514233797",
-    "productKey": "b80aa50f4c572f73",
-    "titleHash": "554791d76d1ac8c8",
-    "category": "ferramenta",
-    "sourceCategoryId": "MLB189007",
-    "reservedAt": "2026-11-21T05:46:44.055Z"
-  },
-  {
-    "itemId": "MLB7724214528",
-    "productKey": "b7371e77d704b462",
-    "titleHash": "cc44c47e60e54f0b",
-    "category": "console",
-    "sourceCategoryId": "MLB11172",
-    "reservedAt": "2026-11-21T05:46:44.055Z"
-  },
-  {
-    "itemId": "MLB5589297331",
-    "productKey": "0c50fbe1ab1492a5",
-    "titleHash": "08c42f6b7de828d4",
-    "category": "relógio",
-    "sourceCategoryId": "MLB26426",
-    "reservedAt": "2026-11-21T06:01:45.998Z"
-  },
-  {
-    "itemId": "MLB4372904099",
-    "productKey": "67f52b5fb7cb0c3c",
-    "titleHash": "8b7fcc23802a9cb0",
-    "category": "cozinha",
-    "sourceCategoryId": "MLB1618",
-    "reservedAt": "2026-11-21T06:16:39.095Z"
-  },
-  {
     "itemId": "MLB5082820907",
     "productKey": "52e8973cc70fcc11",
     "titleHash": "8d39b7cca9eea60b",
@@ -4798,5 +4766,37 @@
     "category": "outros:gin-london",
     "sourceCategoryId": "site",
     "reservedAt": "2026-11-29T06:00:41.532Z"
+  },
+  {
+    "itemId": "MLB64162738",
+    "productKey": "403b323a3aa9cfae",
+    "titleHash": "ded26f615fb4dd99",
+    "category": "computador",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T06:15:39.352Z"
+  },
+  {
+    "itemId": "MLB67136040",
+    "productKey": "beff4cef257732ed",
+    "titleHash": "11fa0ab13597eab7",
+    "category": "tv",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T06:15:39.352Z"
+  },
+  {
+    "itemId": "MLB-4014895501-liquidz-eletrolitos-em-po-zero-acucar-cx-14-doses-_JM",
+    "productKey": "9e6f45de80b8a0eb",
+    "titleHash": "8906365be0248097",
+    "category": "outros:liquidz-eletrolitos",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T06:15:39.352Z"
+  },
+  {
+    "itemId": "MLBU3707418323",
+    "productKey": "c6388554c8cb8169",
+    "titleHash": "1149089a632f4f24",
+    "category": "outros:camera-digital",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T06:15:39.352Z"
   }
 ]
