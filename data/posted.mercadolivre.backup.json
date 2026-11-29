@@ -1,37 +1,5 @@
 [
   {
-    "itemId": "MLB3845254515",
-    "productKey": "c51898934732d05c",
-    "titleHash": "2f77857bd51fad93",
-    "category": "livros",
-    "sourceCategoryId": "MLB437616",
-    "reservedAt": "2026-11-22T10:01:46.855Z"
-  },
-  {
-    "itemId": "MLB7945125948",
-    "productKey": "45808aef9e36af2b",
-    "titleHash": "0fed13623550fa42",
-    "category": "televisão",
-    "sourceCategoryId": "MLB1002",
-    "reservedAt": "2026-11-22T10:01:46.855Z"
-  },
-  {
-    "itemId": "MLB3986439067",
-    "productKey": "12c33843ea3ba516",
-    "titleHash": "f5092e1b3b45ec90",
-    "category": "celular",
-    "sourceCategoryId": "MLB1055",
-    "reservedAt": "2026-11-22T10:16:44.218Z"
-  },
-  {
-    "itemId": "MLB7612044056",
-    "productKey": "1551bf9f32c05b23",
-    "titleHash": "41a02a3933f5017f",
-    "category": "monitor",
-    "sourceCategoryId": "MLB99245",
-    "reservedAt": "2026-11-22T10:16:44.219Z"
-  },
-  {
     "itemId": "MLB4020673619",
     "productKey": "c9df3c56099bd37b",
     "titleHash": "34f9448e848ee070",
@@ -4798,5 +4766,37 @@
     "category": "tv",
     "sourceCategoryId": "site",
     "reservedAt": "2026-11-29T18:30:45.801Z"
+  },
+  {
+    "itemId": "MLB35413857",
+    "productKey": "88c0030dbf780f57",
+    "titleHash": "a107a2496c7d2c76",
+    "category": "beleza",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T18:45:35.180Z"
+  },
+  {
+    "itemId": "MLB25933233",
+    "productKey": "97e6aa09c1867790",
+    "titleHash": "80ce5595229e0391",
+    "category": "outros:condicionador-kerastase",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T18:45:35.181Z"
+  },
+  {
+    "itemId": "MLB47126979",
+    "productKey": "a1304dd578a0740c",
+    "titleHash": "a25439a3bccb8e54",
+    "category": "outros:cooktop-4",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T18:45:35.181Z"
+  },
+  {
+    "itemId": "MLBU4745439391",
+    "productKey": "b1829a856d9439ab",
+    "titleHash": "1f2ed2be5e53bcd3",
+    "category": "outros:20-50",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T18:45:35.181Z"
   }
 ]
