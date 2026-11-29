@@ -1,37 +1,5 @@
 [
   {
-    "itemId": "MLB7586569004",
-    "productKey": "0ff33a7f933d771f",
-    "titleHash": "1ac364f778f5f627",
-    "category": "natal",
-    "sourceCategoryId": "MLB117798",
-    "reservedAt": "2026-11-21T14:46:24.861Z"
-  },
-  {
-    "itemId": "MLB4811259715",
-    "productKey": "7abc3c7eceaff66c",
-    "titleHash": "0770fcd7bab16021",
-    "category": "livros",
-    "sourceCategoryId": "MLB437616",
-    "reservedAt": "2026-11-21T14:46:24.861Z"
-  },
-  {
-    "itemId": "MLB8012086230",
-    "productKey": "10d83ae90f0fb762",
-    "titleHash": "5467f88d296880b9",
-    "category": "brinquedos",
-    "sourceCategoryId": "MLB1132",
-    "reservedAt": "2026-11-21T14:46:24.861Z"
-  },
-  {
-    "itemId": "MLB5350127318",
-    "productKey": "ec3b73f24f9af257",
-    "titleHash": "802e07e18ad37e9b",
-    "category": "monitor",
-    "sourceCategoryId": "MLB99245",
-    "reservedAt": "2026-11-21T15:01:44.529Z"
-  },
-  {
     "itemId": "MLB5690651572",
     "productKey": "586f1f38fea099c8",
     "titleHash": "1e2890a0d74c84a0",
@@ -4798,5 +4766,37 @@
     "category": "outros:panela-pressao",
     "sourceCategoryId": "site",
     "reservedAt": "2026-11-29T09:15:35.538Z"
+  },
+  {
+    "itemId": "MLB51032488",
+    "productKey": "12ba1e7daad2e455",
+    "titleHash": "308ca2a85e1b8a8a",
+    "category": "eletrodoméstico",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T09:30:41.367Z"
+  },
+  {
+    "itemId": "MLB24526996",
+    "productKey": "911962bfb47f4879",
+    "titleHash": "e7988e9ea23c90fa",
+    "category": "outros:mascara-tratamento",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T09:30:41.367Z"
+  },
+  {
+    "itemId": "MLBU1462047601",
+    "productKey": "5aa1374285777e98",
+    "titleHash": "9affa2488b46e2a4",
+    "category": "outros:suporte-para",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T09:30:41.367Z"
+  },
+  {
+    "itemId": "MLB65867205",
+    "productKey": "256094c512073a6f",
+    "titleHash": "a3d37c6fd31fb2f2",
+    "category": "outros:principia-2",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T09:30:41.367Z"
   }
 ]
