@@ -1,37 +1,5 @@
 [
   {
-    "itemId": "MLB5344190550",
-    "productKey": "c2379be6a1181cbb",
-    "titleHash": "0b1e7d2c4b9152ac",
-    "category": "móveis",
-    "sourceCategoryId": "MLB436380",
-    "reservedAt": "2026-11-21T04:16:42.536Z"
-  },
-  {
-    "itemId": "MLB3393222713",
-    "productKey": "d3c8122c66a236de",
-    "titleHash": "c2cab72db0e55f21",
-    "category": "ferramenta elétrica",
-    "sourceCategoryId": "MLB2526",
-    "reservedAt": "2026-11-21T04:31:40.026Z"
-  },
-  {
-    "itemId": "MLB7738915264",
-    "productKey": "578087a6350e382a",
-    "titleHash": "4e478014ed8af7a9",
-    "category": "purificador",
-    "sourceCategoryId": "MLB21171",
-    "reservedAt": "2026-11-21T04:46:36.748Z"
-  },
-  {
-    "itemId": "MLB8004284010",
-    "productKey": "eff4ebbdec2c8425",
-    "titleHash": "ed957b2ce03ff7f5",
-    "category": "redes",
-    "sourceCategoryId": "MLB1700",
-    "reservedAt": "2026-11-21T04:46:36.748Z"
-  },
-  {
     "itemId": "MLB3456025603",
     "productKey": "c9b5c82a0a206f5a",
     "titleHash": "26b5424896b8e331",
@@ -4798,5 +4766,37 @@
     "category": "outros:smartwatch-amazfit",
     "sourceCategoryId": "site",
     "reservedAt": "2026-11-29T05:15:29.644Z"
+  },
+  {
+    "itemId": "MLBU5950299484",
+    "productKey": "db360aa89c6e0b43",
+    "titleHash": "e32a539a072238b3",
+    "category": "eletrodoméstico",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T05:30:36.977Z"
+  },
+  {
+    "itemId": "MLB31039594",
+    "productKey": "3a18f332b49bbc7d",
+    "titleHash": "3301261177229f23",
+    "category": "outros:carregador-portatil",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T05:30:36.977Z"
+  },
+  {
+    "itemId": "MLB42050783",
+    "productKey": "e1482fa41cc6d205",
+    "titleHash": "933b07dce9c5f255",
+    "category": "outros:caixa-som",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T05:30:36.977Z"
+  },
+  {
+    "itemId": "MLB79485810",
+    "productKey": "b22d1abaa47ec09f",
+    "titleHash": "3724b04061102e54",
+    "category": "outros:arvore-natal",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T05:30:36.977Z"
   }
 ]
