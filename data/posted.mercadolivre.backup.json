@@ -1,37 +1,5 @@
 [
   {
-    "itemId": "MLB4010199342",
-    "productKey": "db1a4254f93598b2",
-    "titleHash": "b53da4116ee2f14b",
-    "category": "som",
-    "sourceCategoryId": "MLB3835",
-    "reservedAt": "2026-11-22T15:16:43.734Z"
-  },
-  {
-    "itemId": "MLB4039445285",
-    "productKey": "99e7af203807e481",
-    "titleHash": "725a0ad2111c45fd",
-    "category": "cuidado pessoal",
-    "sourceCategoryId": "MLB439347",
-    "reservedAt": "2026-11-22T15:16:43.734Z"
-  },
-  {
-    "itemId": "MLB4590134133",
-    "productKey": "9799e9bec4555200",
-    "titleHash": "4d3a923249454231",
-    "category": "som",
-    "sourceCategoryId": "MLB3835",
-    "reservedAt": "2026-11-22T15:31:52.837Z"
-  },
-  {
-    "itemId": "MLB7126628750",
-    "productKey": "eea683571c517b56",
-    "titleHash": "b54e87e5e9f2a184",
-    "category": "purificador",
-    "sourceCategoryId": "MLB21171",
-    "reservedAt": "2026-11-22T16:01:48.777Z"
-  },
-  {
     "itemId": "MLB8004277860",
     "productKey": "da58292d29d880a5",
     "titleHash": "424447b14f32b968",
@@ -4798,5 +4766,37 @@
     "category": "outros:purificador-de",
     "sourceCategoryId": "site",
     "reservedAt": "2026-11-29T20:00:45.517Z"
+  },
+  {
+    "itemId": "MLB66795656",
+    "productKey": "0fde9e9cfc241986",
+    "titleHash": "92b0b423411c17c3",
+    "category": "outros:smartwatch-novante",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T20:15:39.516Z"
+  },
+  {
+    "itemId": "MLB22492221",
+    "productKey": "5bb08fbcedadf8ea",
+    "titleHash": "6f941d1098f301c6",
+    "category": "outros:placa-mae",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T20:15:39.517Z"
+  },
+  {
+    "itemId": "MLB18596028",
+    "productKey": "8af7df7f67736088",
+    "titleHash": "424920e3dd208530",
+    "category": "outros:camera-de",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T20:15:39.517Z"
+  },
+  {
+    "itemId": "MLB2124293289",
+    "productKey": "25066c51d1726075",
+    "titleHash": "129a9f15565d1510",
+    "category": "outros:hidrabene-k",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T20:15:39.517Z"
   }
 ]
