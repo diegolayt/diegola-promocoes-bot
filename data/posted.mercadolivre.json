@@ -1,37 +1,5 @@
 [
   {
-    "itemId": "MLB5075783573",
-    "productKey": "93b0581f10d51661",
-    "titleHash": "f1bca9745f7146b2",
-    "category": "ferramenta",
-    "sourceCategoryId": "MLB189007",
-    "reservedAt": "2026-11-22T13:46:37.959Z"
-  },
-  {
-    "itemId": "MLB8029439818",
-    "productKey": "8020b2695e5c92d7",
-    "titleHash": "917f3be7a1686bc9",
-    "category": "perfume",
-    "sourceCategoryId": "MLB6284",
-    "reservedAt": "2026-11-22T13:46:37.959Z"
-  },
-  {
-    "itemId": "MLB6149857516",
-    "productKey": "398190200de201c1",
-    "titleHash": "2f5a00c8a92decec",
-    "category": "casa",
-    "sourceCategoryId": "MLB107564",
-    "reservedAt": "2026-11-22T14:01:41.085Z"
-  },
-  {
-    "itemId": "MLB8034172988",
-    "productKey": "c441f5f8b907c35b",
-    "titleHash": "07b5dc5df417e750",
-    "category": "jogos",
-    "sourceCategoryId": "MLB186456",
-    "reservedAt": "2026-11-22T14:16:39.279Z"
-  },
-  {
     "itemId": "MLB4264380029",
     "productKey": "6c7a65620b689012",
     "titleHash": "d52f03028cc2f4a9",
@@ -4798,5 +4766,37 @@
     "category": "outros:kerastase-resistance",
     "sourceCategoryId": "site",
     "reservedAt": "2026-11-29T19:30:42.982Z"
+  },
+  {
+    "itemId": "MLB66895528",
+    "productKey": "160d02b5f9db4919",
+    "titleHash": "feef48a3dc7459e8",
+    "category": "games",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T19:45:40.326Z"
+  },
+  {
+    "itemId": "MLBU5664156761",
+    "productKey": "817792c1fd556ef8",
+    "titleHash": "2a99dd67afd1344b",
+    "category": "outros:carregador-tipo",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T19:45:40.326Z"
+  },
+  {
+    "itemId": "MLBU5145064196",
+    "productKey": "b09e2d2d9ac89c45",
+    "titleHash": "13f547d9132e8218",
+    "category": "outros:inversor-veicular",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T19:45:40.326Z"
+  },
+  {
+    "itemId": "MLBU1095978120",
+    "productKey": "16d97bd253bbff14",
+    "titleHash": "9c3fda806769f59c",
+    "category": "outros:travesseiro-50x70cm",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T19:45:40.326Z"
   }
 ]
