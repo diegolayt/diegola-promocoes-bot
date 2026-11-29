@@ -1,37 +1,5 @@
 [
   {
-    "itemId": "MLB5588052903",
-    "productKey": "4c2b7f809c982c78",
-    "titleHash": "d3c71357a2e1af80",
-    "category": "redes",
-    "sourceCategoryId": "MLB1700",
-    "reservedAt": "2026-11-20T21:46:47.534Z"
-  },
-  {
-    "itemId": "MLB8025243944",
-    "productKey": "7c16ecc85931f27a",
-    "titleHash": "85ee5166025b545e",
-    "category": "cabelo",
-    "sourceCategoryId": "MLB1263",
-    "reservedAt": "2026-11-20T22:01:39.402Z"
-  },
-  {
-    "itemId": "MLB5428168238",
-    "productKey": "4b16d27e9826dfdf",
-    "titleHash": "58fef0b9cc61ea0a",
-    "category": "ferramenta elétrica",
-    "sourceCategoryId": "MLB2526",
-    "reservedAt": "2026-11-20T22:16:25.967Z"
-  },
-  {
-    "itemId": "MLB4199575191",
-    "productKey": "2a67fdf7ac254633",
-    "titleHash": "09a3093f00c4d9c2",
-    "category": "pele",
-    "sourceCategoryId": "MLB199407",
-    "reservedAt": "2026-11-20T22:16:25.967Z"
-  },
-  {
     "itemId": "MLB6074879184",
     "productKey": "f1255b142391a03a",
     "titleHash": "7d49c45a00f35da1",
@@ -4798,5 +4766,37 @@
     "category": "outros:maquina-de",
     "sourceCategoryId": "site",
     "reservedAt": "2026-11-29T02:00:45.667Z"
+  },
+  {
+    "itemId": "MLB31541424",
+    "productKey": "8c6368c4182d052e",
+    "titleHash": "076b7b730e1e7886",
+    "category": "computador",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T02:15:39.553Z"
+  },
+  {
+    "itemId": "MLB76490088",
+    "productKey": "240415c566a46aa9",
+    "titleHash": "810631560332cf11",
+    "category": "tv",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T02:15:39.554Z"
+  },
+  {
+    "itemId": "MLB6165848",
+    "productKey": "001ce114e65122c7",
+    "titleHash": "83464d4777df008c",
+    "category": "beleza",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T02:15:39.554Z"
+  },
+  {
+    "itemId": "MLB51763291",
+    "productKey": "89d54373f0fdcb80",
+    "titleHash": "b9a8249c5bb913fa",
+    "category": "outros:arvore-de",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T02:15:39.554Z"
   }
 ]
