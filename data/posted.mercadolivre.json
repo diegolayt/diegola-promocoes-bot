@@ -1,37 +1,5 @@
 [
   {
-    "itemId": "MLB5146610670",
-    "productKey": "b124c07810832875",
-    "titleHash": "193e39a55d48c15a",
-    "category": "monitor",
-    "sourceCategoryId": "MLB99245",
-    "reservedAt": "2026-11-21T05:31:42.719Z"
-  },
-  {
-    "itemId": "MLB5506372141",
-    "productKey": "43c08332345f26f4",
-    "titleHash": "b7f47836bc187d0f",
-    "category": "tablet",
-    "sourceCategoryId": "MLB99889",
-    "reservedAt": "2026-11-21T05:31:42.719Z"
-  },
-  {
-    "itemId": "MLB5691370762",
-    "productKey": "12075010278a8522",
-    "titleHash": "f5dff857644650ef",
-    "category": "áudio",
-    "sourceCategoryId": "MLB3843",
-    "reservedAt": "2026-11-21T05:31:42.719Z"
-  },
-  {
-    "itemId": "MLB5524906692",
-    "productKey": "7372f11b6723cc4e",
-    "titleHash": "0f363db278ffc304",
-    "category": "eletrodoméstico",
-    "sourceCategoryId": "MLB456045",
-    "reservedAt": "2026-11-21T05:46:44.055Z"
-  },
-  {
     "itemId": "MLB4514233797",
     "productKey": "b80aa50f4c572f73",
     "titleHash": "554791d76d1ac8c8",
@@ -4798,5 +4766,37 @@
     "category": "outros:processador-amd",
     "sourceCategoryId": "site",
     "reservedAt": "2026-11-29T05:45:33.737Z"
+  },
+  {
+    "itemId": "MLB50567982",
+    "productKey": "b206743831eceab7",
+    "titleHash": "d020e125b68b3075",
+    "category": "celular",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T06:00:41.531Z"
+  },
+  {
+    "itemId": "MLB61990794",
+    "productKey": "6125ab4a215a6736",
+    "titleHash": "27a8bdf9ac51190e",
+    "category": "áudio",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T06:00:41.532Z"
+  },
+  {
+    "itemId": "MLB33997846",
+    "productKey": "156d7ef7542dbc79",
+    "titleHash": "c22fce82cb66886f",
+    "category": "games",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T06:00:41.532Z"
+  },
+  {
+    "itemId": "MLB16133534",
+    "productKey": "f0e98853bf7b382d",
+    "titleHash": "1c03bc116b5ea491",
+    "category": "outros:gin-london",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T06:00:41.532Z"
   }
 ]
