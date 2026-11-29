@@ -1,37 +1,5 @@
 [
   {
-    "itemId": "MLB5447220018",
-    "productKey": "9f620b521d231202",
-    "titleHash": "8ebbebef839099e6",
-    "category": "monitor",
-    "sourceCategoryId": "MLB99245",
-    "reservedAt": "2026-11-22T07:01:39.206Z"
-  },
-  {
-    "itemId": "MLB5446793961",
-    "productKey": "ae11f27802361e7f",
-    "titleHash": "fd53318c6e50c543",
-    "category": "tablet",
-    "sourceCategoryId": "MLB99889",
-    "reservedAt": "2026-11-22T07:01:39.206Z"
-  },
-  {
-    "itemId": "MLB5150635055",
-    "productKey": "8938272775959f1b",
-    "titleHash": "fb74347e4aa7dcb6",
-    "category": "eletrodoméstico",
-    "sourceCategoryId": "MLB456045",
-    "reservedAt": "2026-11-22T07:16:41.169Z"
-  },
-  {
-    "itemId": "MLB4459491605",
-    "productKey": "1bf4bbd3aaba6886",
-    "titleHash": "b3ef83e862c209e8",
-    "category": "eletrodoméstico",
-    "sourceCategoryId": "MLB9188",
-    "reservedAt": "2026-11-22T07:31:44.556Z"
-  },
-  {
     "itemId": "MLB4320329461",
     "productKey": "ec1a0f6646947a52",
     "titleHash": "8194a721d6cd8807",
@@ -4798,5 +4766,37 @@
     "category": "tv",
     "sourceCategoryId": "site",
     "reservedAt": "2026-11-29T17:30:41.023Z"
+  },
+  {
+    "itemId": "MLB76400137",
+    "productKey": "e9d49303644888d1",
+    "titleHash": "1c3f7f04083a6312",
+    "category": "outros:carregador-parede",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T17:45:40.264Z"
+  },
+  {
+    "itemId": "MLB66922319",
+    "productKey": "9561421879e6f57c",
+    "titleHash": "34e76779e79ddcea",
+    "category": "outros:principia-antiqueda",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T17:45:40.265Z"
+  },
+  {
+    "itemId": "MLB36190759",
+    "productKey": "cb75690b1dfcb4cd",
+    "titleHash": "03c04b0fb309dc30",
+    "category": "beleza",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T17:45:40.265Z"
+  },
+  {
+    "itemId": "MLB16141679",
+    "productKey": "1549426fd3b212ec",
+    "titleHash": "8ab993b89d93c1f7",
+    "category": "outros:panela-de",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T17:45:40.265Z"
   }
 ]
