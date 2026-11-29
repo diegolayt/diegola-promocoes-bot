@@ -1,37 +1,5 @@
 [
   {
-    "itemId": "MLB5561159635",
-    "productKey": "490cecdfbaa48fb2",
-    "titleHash": "2d4e78b24cd92766",
-    "category": "celular",
-    "sourceCategoryId": "MLB1055",
-    "reservedAt": "2026-11-22T03:46:40.593Z"
-  },
-  {
-    "itemId": "MLB5577636901",
-    "productKey": "66c7b386fec7fb85",
-    "titleHash": "07d3743c349b4b43",
-    "category": "console",
-    "sourceCategoryId": "MLB11172",
-    "reservedAt": "2026-11-22T04:01:42.620Z"
-  },
-  {
-    "itemId": "MLB4132725271",
-    "productKey": "b70bcf8b75607f51",
-    "titleHash": "c01ccd1bd728f32c",
-    "category": "eletrodoméstico",
-    "sourceCategoryId": "MLB456045",
-    "reservedAt": "2026-11-22T04:16:36.700Z"
-  },
-  {
-    "itemId": "MLB5556449299",
-    "productKey": "74d0d86470c7c8e1",
-    "titleHash": "22297a8c0e14de72",
-    "category": "jogos",
-    "sourceCategoryId": "MLB186456",
-    "reservedAt": "2026-11-22T04:16:36.700Z"
-  },
-  {
     "itemId": "MLB5534337351",
     "productKey": "56f0f6fb5de28aa1",
     "titleHash": "bb0018a3ebb15338",
@@ -4798,5 +4766,37 @@
     "category": "outros:esteira-ergometrica",
     "sourceCategoryId": "site",
     "reservedAt": "2026-11-29T16:15:35.944Z"
+  },
+  {
+    "itemId": "MLB15295245",
+    "productKey": "c79e9b30c660ea83",
+    "titleHash": "052984b30e7c5011",
+    "category": "eletrodoméstico",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T16:30:48.842Z"
+  },
+  {
+    "itemId": "MLB39201871",
+    "productKey": "1f336dc2d7fd96fc",
+    "titleHash": "ab3cc4ecec2850f5",
+    "category": "outros:tablet-positivo",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T16:30:48.842Z"
+  },
+  {
+    "itemId": "MLB53812710",
+    "productKey": "dac8672f8819cad8",
+    "titleHash": "c931ea6b8e04fbf9",
+    "category": "outros:base-cooler",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T16:30:48.842Z"
+  },
+  {
+    "itemId": "MLB68340345",
+    "productKey": "674d81b00d9b7361",
+    "titleHash": "8509e092cecbb554",
+    "category": "casa",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T16:30:48.842Z"
   }
 ]
