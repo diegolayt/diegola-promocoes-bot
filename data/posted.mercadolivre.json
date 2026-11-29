@@ -1,37 +1,5 @@
 [
   {
-    "itemId": "MLB7907853460",
-    "productKey": "459bbea6fe06d062",
-    "titleHash": "bac41a6e174e5dfd",
-    "category": "casa",
-    "sourceCategoryId": "MLB107564",
-    "reservedAt": "2026-11-22T01:16:41.958Z"
-  },
-  {
-    "itemId": "MLB7930200504",
-    "productKey": "01b83afad55f31c1",
-    "titleHash": "84ad45755322ea1e",
-    "category": "climatização",
-    "sourceCategoryId": "MLB252358",
-    "reservedAt": "2026-11-22T01:31:43.910Z"
-  },
-  {
-    "itemId": "MLB4083441037",
-    "productKey": "19f894e9b99512b0",
-    "titleHash": "8cfef630b18b2465",
-    "category": "smartwatch",
-    "sourceCategoryId": "MLB417704",
-    "reservedAt": "2026-11-22T01:46:38.614Z"
-  },
-  {
-    "itemId": "MLB5172978253",
-    "productKey": "ef37a237b4aea772",
-    "titleHash": "0826b70c987fa868",
-    "category": "refrigeração",
-    "sourceCategoryId": "MLB1576",
-    "reservedAt": "2026-11-22T01:46:38.614Z"
-  },
-  {
     "itemId": "MLB7161299314",
     "productKey": "0f0fdb96cb6446aa",
     "titleHash": "1670416b92bd28cb",
@@ -4798,5 +4766,37 @@
     "category": "outros:cooktop-dako",
     "sourceCategoryId": "site",
     "reservedAt": "2026-11-29T15:15:40.832Z"
+  },
+  {
+    "itemId": "MLB18640231",
+    "productKey": "d6c8e1aa32e96526",
+    "titleHash": "69bed049773ad09f",
+    "category": "eletrodoméstico",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T15:30:39.526Z"
+  },
+  {
+    "itemId": "MLB57673381",
+    "productKey": "fb6b95e72da72791",
+    "titleHash": "234ef3a38cfd342b",
+    "category": "casa",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T15:30:39.526Z"
+  },
+  {
+    "itemId": "MLB2078433940",
+    "productKey": "d7ea34a565046ed1",
+    "titleHash": "9d8046d181fc1aa5",
+    "category": "outros:3-uni",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T15:30:39.526Z"
+  },
+  {
+    "itemId": "MLBU5943205830",
+    "productKey": "6caa632f45fce391",
+    "titleHash": "3da97eccf439c286",
+    "category": "moda",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T15:30:39.526Z"
   }
 ]
