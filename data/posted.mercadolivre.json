@@ -1,37 +1,5 @@
 [
   {
-    "itemId": "MLB7640283008",
-    "productKey": "7f07ce0b4993cace",
-    "titleHash": "bdfe8c72bf6ec63a",
-    "category": "streaming",
-    "sourceCategoryId": "MLB133950",
-    "reservedAt": "2026-11-22T12:31:47.925Z"
-  },
-  {
-    "itemId": "MLB5462013472",
-    "productKey": "1317d74e4994bd84",
-    "titleHash": "4542ae1c80109eb7",
-    "category": "celular",
-    "sourceCategoryId": "MLB1055",
-    "reservedAt": "2026-11-22T13:16:42.005Z"
-  },
-  {
-    "itemId": "MLB8033912248",
-    "productKey": "d60f40144ad87174",
-    "titleHash": "673a514c6de388e3",
-    "category": "televisão",
-    "sourceCategoryId": "MLB1002",
-    "reservedAt": "2026-11-22T13:16:42.005Z"
-  },
-  {
-    "itemId": "MLB7813033302",
-    "productKey": "d3b21ecf67f9ebf0",
-    "titleHash": "5623184114c32fd2",
-    "category": "eletrodoméstico",
-    "sourceCategoryId": "MLB9188",
-    "reservedAt": "2026-11-22T13:31:47.252Z"
-  },
-  {
     "itemId": "MLB5075783573",
     "productKey": "93b0581f10d51661",
     "titleHash": "f1bca9745f7146b2",
@@ -4798,5 +4766,37 @@
     "category": "outros:conector-emenda",
     "sourceCategoryId": "site",
     "reservedAt": "2026-11-29T19:15:43.587Z"
+  },
+  {
+    "itemId": "MLB65201702",
+    "productKey": "441ad366e4e0ce92",
+    "titleHash": "8275ede3e25507cc",
+    "category": "eletrodoméstico",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T19:30:42.982Z"
+  },
+  {
+    "itemId": "MLBU3916195305",
+    "productKey": "d0bd0e9e1a5e5433",
+    "titleHash": "a6a526134a4c83a3",
+    "category": "outros:tela-lcd",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T19:30:42.982Z"
+  },
+  {
+    "itemId": "MLB75681241",
+    "productKey": "ecfdb06de711d220",
+    "titleHash": "33608fd64f11d206",
+    "category": "tv",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T19:30:42.982Z"
+  },
+  {
+    "itemId": "MLB19704164",
+    "productKey": "f07e1ff47c51d86e",
+    "titleHash": "11e92e9496f667cc",
+    "category": "outros:kerastase-resistance",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T19:30:42.982Z"
   }
 ]
