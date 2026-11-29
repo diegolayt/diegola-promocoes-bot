@@ -1,37 +1,5 @@
 [
   {
-    "itemId": "MLB5086498493",
-    "productKey": "df46f21258a3c7a1",
-    "titleHash": "1cbc1384378886f7",
-    "category": "componente",
-    "sourceCategoryId": "MLB1712",
-    "reservedAt": "2026-11-20T18:16:44.574Z"
-  },
-  {
-    "itemId": "MLB6794412954",
-    "productKey": "fed2045d9a53918d",
-    "titleHash": "f1b338c8126e3619",
-    "category": "refrigeração",
-    "sourceCategoryId": "MLB1576",
-    "reservedAt": "2026-11-20T18:16:44.574Z"
-  },
-  {
-    "itemId": "MLB7500659226",
-    "productKey": "85d041b839360d1e",
-    "titleHash": "5cd59db29710943a",
-    "category": "som",
-    "sourceCategoryId": "MLB3835",
-    "reservedAt": "2026-11-20T18:31:44.302Z"
-  },
-  {
-    "itemId": "MLB7999974598",
-    "productKey": "c54e839f3f026968",
-    "titleHash": "5c2c1146e3a7b981",
-    "category": "cabelo",
-    "sourceCategoryId": "MLB1263",
-    "reservedAt": "2026-11-20T18:31:44.303Z"
-  },
-  {
     "itemId": "MLB5885455180",
     "productKey": "c1bf359324948ad4",
     "titleHash": "ae5ec06f6bf69271",
@@ -4798,5 +4766,37 @@
     "category": "outros:gopro-hero13",
     "sourceCategoryId": "site",
     "reservedAt": "2026-11-29T00:30:39.463Z"
+  },
+  {
+    "itemId": "MLBU2773158265",
+    "productKey": "7440ee4a9a463a27",
+    "titleHash": "5b149423d87940b0",
+    "category": "esporte",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T00:45:40.267Z"
+  },
+  {
+    "itemId": "MLB75469599",
+    "productKey": "c0f5a00be8ec6120",
+    "titleHash": "1e21f9298bdf1eb8",
+    "category": "beleza",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T00:45:40.268Z"
+  },
+  {
+    "itemId": "MLB21458473",
+    "productKey": "1a43484b79bf5543",
+    "titleHash": "b1c184a1bda1d83f",
+    "category": "outros:escova-progressiva",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T00:45:40.268Z"
+  },
+  {
+    "itemId": "MLB70004700",
+    "productKey": "9fbe083ddb6385d8",
+    "titleHash": "d9345de1c8e78c68",
+    "category": "outros:jogo-de",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T00:45:40.268Z"
   }
 ]
