@@ -1,37 +1,5 @@
 [
   {
-    "itemId": "MLB5413776368",
-    "productKey": "43ab81ed3d64cbfc",
-    "titleHash": "847b82f5eeb65c22",
-    "category": "maquiagem",
-    "sourceCategoryId": "MLB1248",
-    "reservedAt": "2026-11-22T16:31:36.995Z"
-  },
-  {
-    "itemId": "MLB6233971228",
-    "productKey": "a5159ad3bb7f346b",
-    "titleHash": "b3a008af85b3061b",
-    "category": "monitor",
-    "sourceCategoryId": "MLB99245",
-    "reservedAt": "2026-11-22T16:31:36.995Z"
-  },
-  {
-    "itemId": "MLB7851757470",
-    "productKey": "178d710c4c4a12da",
-    "titleHash": "591d03a1746cca9c",
-    "category": "celular",
-    "sourceCategoryId": "MLB1055",
-    "reservedAt": "2026-11-22T16:31:36.995Z"
-  },
-  {
-    "itemId": "MLB4631516257",
-    "productKey": "b9b09d11846bf67d",
-    "titleHash": "65f1cda77c78cc4f",
-    "category": "tablet",
-    "sourceCategoryId": "MLB99889",
-    "reservedAt": "2026-11-22T16:46:28.508Z"
-  },
-  {
     "itemId": "MLB5972837798",
     "productKey": "c45a40bf0889759e",
     "titleHash": "7fb3749c5110ec68",
@@ -4798,5 +4766,37 @@
     "category": "moda",
     "sourceCategoryId": "site",
     "reservedAt": "2026-11-29T20:30:42.804Z"
+  },
+  {
+    "itemId": "MLB64214429",
+    "productKey": "333bbc03c8921760",
+    "titleHash": "063561e73f40a12d",
+    "category": "games",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T20:45:39.974Z"
+  },
+  {
+    "itemId": "MLB56337155",
+    "productKey": "30f0b6ad9dbbd084",
+    "titleHash": "17fa83a16cc2d70c",
+    "category": "outros:roteador-mercusys",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T20:45:39.974Z"
+  },
+  {
+    "itemId": "MLBU5779618121",
+    "productKey": "9e641edd6138209e",
+    "titleHash": "35b19c3b42ffe564",
+    "category": "outros:suporte-base",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T20:45:39.974Z"
+  },
+  {
+    "itemId": "MLBU5290714370",
+    "productKey": "38dc6e47f5670b78",
+    "titleHash": "55bf7ae0c938045e",
+    "category": "outros:regata-insider",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T20:45:39.974Z"
   }
 ]
