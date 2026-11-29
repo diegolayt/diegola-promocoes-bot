@@ -1,37 +1,5 @@
 [
   {
-    "itemId": "MLB5261097875",
-    "productKey": "a04a75b9fb4e31ed",
-    "titleHash": "f6dd9b7437ccaa6c",
-    "category": "suplemento",
-    "sourceCategoryId": "MLB438178",
-    "reservedAt": "2026-11-21T00:16:41.286Z"
-  },
-  {
-    "itemId": "MLB5505848409",
-    "productKey": "7553a221ebd439ad",
-    "titleHash": "bbf4157e2e7d1e0f",
-    "category": "smartwatch",
-    "sourceCategoryId": "MLB417704",
-    "reservedAt": "2026-11-21T00:16:41.286Z"
-  },
-  {
-    "itemId": "MLB5286186004",
-    "productKey": "b9ee45f2c4136d0e",
-    "titleHash": "ae8d97b0516bc2b5",
-    "category": "componente",
-    "sourceCategoryId": "MLB1712",
-    "reservedAt": "2026-11-21T00:31:43.418Z"
-  },
-  {
-    "itemId": "MLB6385784946",
-    "productKey": "7b4040ad32005e88",
-    "titleHash": "312975b47aae0337",
-    "category": "lavadora",
-    "sourceCategoryId": "MLB438282",
-    "reservedAt": "2026-11-21T00:31:43.418Z"
-  },
-  {
     "itemId": "MLB5093875177",
     "productKey": "850428c0b2482d7b",
     "titleHash": "603f3448e14406b5",
@@ -4798,5 +4766,37 @@
     "category": "outros:smartwatch-relogios",
     "sourceCategoryId": "site",
     "reservedAt": "2026-11-29T03:30:48.708Z"
+  },
+  {
+    "itemId": "MLB65719614",
+    "productKey": "0638625ecb1d4f30",
+    "titleHash": "8dc070294722bcd2",
+    "category": "moda",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T03:45:40.767Z"
+  },
+  {
+    "itemId": "MLB46220740",
+    "productKey": "549b84a996815459",
+    "titleHash": "86feca71767baaa7",
+    "category": "casa",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T03:45:40.767Z"
+  },
+  {
+    "itemId": "MLB81598008",
+    "productKey": "b542de3c90a88219",
+    "titleHash": "cb3b8fcfca2cbb1f",
+    "category": "esporte",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T03:45:40.767Z"
+  },
+  {
+    "itemId": "MLBU3187181485",
+    "productKey": "449d9c3b19f78fce",
+    "titleHash": "e420f9ef3425cb48",
+    "category": "outros:relogio-bluetooth",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T03:45:40.767Z"
   }
 ]
