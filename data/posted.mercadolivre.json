@@ -1,37 +1,5 @@
 [
   {
-    "itemId": "MLB5007579259",
-    "productKey": "b5cbd04220fcf0a0",
-    "titleHash": "be0511f838779454",
-    "category": "periférico",
-    "sourceCategoryId": "MLB1714",
-    "reservedAt": "2026-11-21T15:31:46.671Z"
-  },
-  {
-    "itemId": "MLB8022276218",
-    "productKey": "918a1fdb9042d7ef",
-    "titleHash": "331e94f6bfc4aa33",
-    "category": "jogos",
-    "sourceCategoryId": "MLB186456",
-    "reservedAt": "2026-11-21T15:46:42.802Z"
-  },
-  {
-    "itemId": "MLB7952252088",
-    "productKey": "78e15032506bdded",
-    "titleHash": "123f021418727ed0",
-    "category": "console",
-    "sourceCategoryId": "MLB11172",
-    "reservedAt": "2026-11-21T15:46:42.802Z"
-  },
-  {
-    "itemId": "MLB4150270587",
-    "productKey": "30428afb79b31575",
-    "titleHash": "64c4bc9f4147c80a",
-    "category": "eletrodoméstico",
-    "sourceCategoryId": "MLB456045",
-    "reservedAt": "2026-11-21T16:01:52.335Z"
-  },
-  {
     "itemId": "MLB3771505959",
     "productKey": "3e24012756b6950c",
     "titleHash": "fd06cf3b916fc566",
@@ -4798,5 +4766,37 @@
     "category": "outros:mega-man",
     "sourceCategoryId": "site",
     "reservedAt": "2026-11-29T10:00:41.710Z"
+  },
+  {
+    "itemId": "MLB67497060",
+    "productKey": "5bdb8f932e09018c",
+    "titleHash": "7c06836664a41c32",
+    "category": "computador",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T10:15:39.319Z"
+  },
+  {
+    "itemId": "MLB47561256",
+    "productKey": "68f1e90e6a043e35",
+    "titleHash": "e6026e1a3529f6c4",
+    "category": "outros:huawei-matepad",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T10:15:39.319Z"
+  },
+  {
+    "itemId": "MLB81504518",
+    "productKey": "49f572f5054b49ec",
+    "titleHash": "efe2d16180d736c3",
+    "category": "tv",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T10:15:39.319Z"
+  },
+  {
+    "itemId": "MLBU4082651995",
+    "productKey": "d78c77ca5a1fae7a",
+    "titleHash": "6cd28147ae53d4b0",
+    "category": "outros:relogio-inteligente",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T10:15:39.319Z"
   }
 ]
