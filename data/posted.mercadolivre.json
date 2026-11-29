@@ -1,37 +1,5 @@
 [
   {
-    "itemId": "MLB5166470939",
-    "productKey": "f0ce6c3f19f94762",
-    "titleHash": "2e4937b263ba3a23",
-    "category": "jogos",
-    "sourceCategoryId": "MLB186456",
-    "reservedAt": "2026-11-21T19:01:57.307Z"
-  },
-  {
-    "itemId": "MLB7965053870",
-    "productKey": "195addb9e0cb3945",
-    "titleHash": "0cb54f54b1ae9faf",
-    "category": "áudio",
-    "sourceCategoryId": "MLB3843",
-    "reservedAt": "2026-11-21T19:01:57.307Z"
-  },
-  {
-    "itemId": "MLB4477390423",
-    "productKey": "2fbf4e278f428da4",
-    "titleHash": "60e6c7fff123c448",
-    "category": "refrigeração",
-    "sourceCategoryId": "MLB1576",
-    "reservedAt": "2026-11-21T19:16:40.439Z"
-  },
-  {
-    "itemId": "MLB5240213772",
-    "productKey": "4a4e4d305a849405",
-    "titleHash": "4d721e26d87f59c2",
-    "category": "componente",
-    "sourceCategoryId": "MLB1712",
-    "reservedAt": "2026-11-21T19:31:44.698Z"
-  },
-  {
     "itemId": "MLB6906622218",
     "productKey": "8ebb5290fbd71181",
     "titleHash": "acfce180f1eca87f",
@@ -4798,5 +4766,37 @@
     "category": "outros:tp-link",
     "sourceCategoryId": "site",
     "reservedAt": "2026-11-29T12:00:51.556Z"
+  },
+  {
+    "itemId": "MLBU3427208932",
+    "productKey": "cd141a3defe2672a",
+    "titleHash": "c28cd4da341d9379",
+    "category": "computador",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T12:15:35.018Z"
+  },
+  {
+    "itemId": "MLB75001430",
+    "productKey": "dadc1ee16bdd2767",
+    "titleHash": "07a7799fec781912",
+    "category": "tv",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T12:15:35.018Z"
+  },
+  {
+    "itemId": "MLB29099771",
+    "productKey": "0d87c230c559c4f5",
+    "titleHash": "52caf112158cd87d",
+    "category": "beleza",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T12:15:35.018Z"
+  },
+  {
+    "itemId": "MLBU3485980305",
+    "productKey": "20523770ec2e3aa3",
+    "titleHash": "c7bbc0e2e9618973",
+    "category": "outros:suporte-fixo",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T12:15:35.018Z"
   }
 ]
