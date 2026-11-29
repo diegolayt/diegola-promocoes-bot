@@ -1,37 +1,5 @@
 [
   {
-    "itemId": "MLB6629642306",
-    "productKey": "daec8d0881c8d7d6",
-    "titleHash": "38709b9f79583c28",
-    "category": "cuidado pessoal",
-    "sourceCategoryId": "MLB439347",
-    "reservedAt": "2026-11-22T21:31:45.361Z"
-  },
-  {
-    "itemId": "MLB6984694256",
-    "productKey": "9aaaf7db99c08c54",
-    "titleHash": "c67c9574f5cf9d5f",
-    "category": "impressão",
-    "sourceCategoryId": "MLB5875",
-    "reservedAt": "2026-11-22T21:46:43.848Z"
-  },
-  {
-    "itemId": "MLB7513885612",
-    "productKey": "69878d2d21f252a1",
-    "titleHash": "25419699bc99025e",
-    "category": "armazenamento",
-    "sourceCategoryId": "MLB430598",
-    "reservedAt": "2026-11-22T21:46:43.849Z"
-  },
-  {
-    "itemId": "MLB3949790433",
-    "productKey": "0b12e3121e49b10b",
-    "titleHash": "4f6b62c7ac5fa1cb",
-    "category": "pele",
-    "sourceCategoryId": "MLB199407",
-    "reservedAt": "2026-11-22T22:01:48.102Z"
-  },
-  {
     "itemId": "MLB5587268741",
     "productKey": "1f028055a5e8fcd7",
     "titleHash": "0b04907b65ed95a5",
@@ -4798,5 +4766,37 @@
     "category": "outros:gel-de",
     "sourceCategoryId": "site",
     "reservedAt": "2026-11-29T23:00:50.431Z"
+  },
+  {
+    "itemId": "MLBU5590626775",
+    "productKey": "06db1d694842d9c1",
+    "titleHash": "5d40c900f7991f36",
+    "category": "outros:tablet-s13",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T23:15:36.122Z"
+  },
+  {
+    "itemId": "MLB61060284",
+    "productKey": "d965a988540aeccc",
+    "titleHash": "ebc07ca9da507d41",
+    "category": "outros:mala-de",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T23:15:36.122Z"
+  },
+  {
+    "itemId": "MLB36700033",
+    "productKey": "196111ffacbbd89e",
+    "titleHash": "6584cbac695959ac",
+    "category": "outros:placa-de",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T23:15:36.122Z"
+  },
+  {
+    "itemId": "MLB78730759",
+    "productKey": "a05a64bd66eaf5ef",
+    "titleHash": "2a0223ac7a66c08a",
+    "category": "outros:smart-watch",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T23:15:36.122Z"
   }
 ]
