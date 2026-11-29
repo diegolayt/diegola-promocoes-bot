@@ -1,37 +1,5 @@
 [
   {
-    "itemId": "MLB5472506643",
-    "productKey": "8d694ae9d917b1ce",
-    "titleHash": "d5bb36d4c670bfb2",
-    "category": "eletrodoméstico",
-    "sourceCategoryId": "MLB31683",
-    "reservedAt": "2026-11-22T11:16:43.347Z"
-  },
-  {
-    "itemId": "MLB7358531924",
-    "productKey": "1f2208dd21863a0e",
-    "titleHash": "8dd77967e28e1211",
-    "category": "armazenamento",
-    "sourceCategoryId": "MLB430598",
-    "reservedAt": "2026-11-22T11:31:35.082Z"
-  },
-  {
-    "itemId": "MLB4091456221",
-    "productKey": "40f3ce023dcaf098",
-    "titleHash": "43b0e8b2f3e2ee28",
-    "category": "fogão",
-    "sourceCategoryId": "MLB1580",
-    "reservedAt": "2026-11-22T11:46:39.385Z"
-  },
-  {
-    "itemId": "MLB7110417186",
-    "productKey": "0c719e2b6f08c62f",
-    "titleHash": "b98e10c788d858aa",
-    "category": "som",
-    "sourceCategoryId": "MLB3835",
-    "reservedAt": "2026-11-22T12:16:30.772Z"
-  },
-  {
     "itemId": "MLB7640283008",
     "productKey": "7f07ce0b4993cace",
     "titleHash": "bdfe8c72bf6ec63a",
@@ -4798,5 +4766,37 @@
     "category": "outros:smartwatch-peje",
     "sourceCategoryId": "site",
     "reservedAt": "2026-11-29T19:00:46.290Z"
+  },
+  {
+    "itemId": "MLBU3870343790",
+    "productKey": "9642ca96bdcef5bf",
+    "titleHash": "5f30a9fdeb2dc0ac",
+    "category": "computador",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T19:15:43.587Z"
+  },
+  {
+    "itemId": "MLBU6013489760",
+    "productKey": "f7aaf63555731f82",
+    "titleHash": "400190cd5f2392ee",
+    "category": "outros:carregador-turbo",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T19:15:43.587Z"
+  },
+  {
+    "itemId": "MLB-4278208793-kit-5-camiseta-termica-premium-segunda-pele-proteco-uv-dry-_JM",
+    "productKey": "afb8e3a0008ea395",
+    "titleHash": "8fd9c2d00094cbc3",
+    "category": "moda",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T19:15:43.587Z"
+  },
+  {
+    "itemId": "MLBU5282125181",
+    "productKey": "931c34907874ac6f",
+    "titleHash": "78385e180535f9ef",
+    "category": "outros:conector-emenda",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T19:15:43.587Z"
   }
 ]
