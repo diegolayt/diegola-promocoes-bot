@@ -1,37 +1,5 @@
 [
   {
-    "itemId": "MLB6601069680",
-    "productKey": "cdfac698b36343c4",
-    "titleHash": "27c229d79efc3431",
-    "category": "cuidado pessoal",
-    "sourceCategoryId": "MLB439347",
-    "reservedAt": "2026-11-21T23:16:40.856Z"
-  },
-  {
-    "itemId": "MLB8023408134",
-    "productKey": "d76bba99e09b3844",
-    "titleHash": "321d8c2ae24df17a",
-    "category": "som",
-    "sourceCategoryId": "MLB3835",
-    "reservedAt": "2026-11-21T23:16:40.856Z"
-  },
-  {
-    "itemId": "MLB5125610427",
-    "productKey": "8b67768aeac7e9b2",
-    "titleHash": "ba46e87672d491d0",
-    "category": "redes",
-    "sourceCategoryId": "MLB1700",
-    "reservedAt": "2026-11-21T23:16:40.856Z"
-  },
-  {
-    "itemId": "MLB5336649228",
-    "productKey": "034c0311c27c11c2",
-    "titleHash": "8d8e5852a15971ed",
-    "category": "pele",
-    "sourceCategoryId": "MLB199407",
-    "reservedAt": "2026-11-21T23:31:43.392Z"
-  },
-  {
     "itemId": "MLB4018321871",
     "productKey": "4e02753a0d159be6",
     "titleHash": "30a9c6bb85a83841",
@@ -4798,5 +4766,37 @@
     "category": "outros:luz-de",
     "sourceCategoryId": "site",
     "reservedAt": "2026-11-29T14:00:46.383Z"
+  },
+  {
+    "itemId": "MLB77599088",
+    "productKey": "b3fb7c36f6562892",
+    "titleHash": "af3c57ab69af82a2",
+    "category": "computador",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T14:15:40.745Z"
+  },
+  {
+    "itemId": "MLB46402332",
+    "productKey": "6dac64da8fd8b374",
+    "titleHash": "98a34ce2a5b75ef0",
+    "category": "tv",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T14:15:40.745Z"
+  },
+  {
+    "itemId": "MLBU5492104309",
+    "productKey": "003af2db0fd9774a",
+    "titleHash": "39ea01fd47f34a3e",
+    "category": "games",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T14:15:40.745Z"
+  },
+  {
+    "itemId": "MLB19493942",
+    "productKey": "dbe27012b33dd9b5",
+    "titleHash": "94488a8b46a32f8b",
+    "category": "outros:guarda-roupa",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T14:15:40.745Z"
   }
 ]
