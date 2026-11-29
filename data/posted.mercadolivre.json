@@ -1,37 +1,5 @@
 [
   {
-    "itemId": "MLB4755939250",
-    "productKey": "5b2c7ec3dd086606",
-    "titleHash": "09c567975070e98f",
-    "category": "pele",
-    "sourceCategoryId": "MLB199407",
-    "reservedAt": "2026-11-22T06:01:48.048Z"
-  },
-  {
-    "itemId": "MLB3852607213",
-    "productKey": "fee0803db3fdd4f9",
-    "titleHash": "036294730bf79c55",
-    "category": "streaming",
-    "sourceCategoryId": "MLB133950",
-    "reservedAt": "2026-11-22T06:01:48.048Z"
-  },
-  {
-    "itemId": "MLB4319861067",
-    "productKey": "59501ad5f70ecb50",
-    "titleHash": "fc3584eec1660efb",
-    "category": "impressão",
-    "sourceCategoryId": "MLB5875",
-    "reservedAt": "2026-11-22T06:16:40.722Z"
-  },
-  {
-    "itemId": "MLB3917376669",
-    "productKey": "bb0210ae17eea6d0",
-    "titleHash": "323bf31f9fa959bb",
-    "category": "purificador",
-    "sourceCategoryId": "MLB21171",
-    "reservedAt": "2026-11-22T06:16:40.722Z"
-  },
-  {
     "itemId": "MLB5558946417",
     "productKey": "ef60b543f7ca8673",
     "titleHash": "4ca12211160412ec",
@@ -4798,5 +4766,37 @@
     "category": "outros:lixeira-inteligente",
     "sourceCategoryId": "site",
     "reservedAt": "2026-11-29T17:00:47.142Z"
+  },
+  {
+    "itemId": "MLBU5077183127",
+    "productKey": "af4a4f0cc7595f54",
+    "titleHash": "49fdc127d43bdc80",
+    "category": "computador",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T17:15:35.363Z"
+  },
+  {
+    "itemId": "MLBU5941349430",
+    "productKey": "d70872364ab7eb3c",
+    "titleHash": "e623a5d18eab1399",
+    "category": "moda",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T17:15:35.363Z"
+  },
+  {
+    "itemId": "MLB41539969",
+    "productKey": "07c8fafa5ced776a",
+    "titleHash": "851a950aaa73a7b4",
+    "category": "games",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T17:15:35.363Z"
+  },
+  {
+    "itemId": "MLBU5956344621",
+    "productKey": "dc94f40131fcd733",
+    "titleHash": "6071147b93d29e7f",
+    "category": "outros:carregador-turbo",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T17:15:35.363Z"
   }
 ]
