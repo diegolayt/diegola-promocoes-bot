@@ -1,37 +1,5 @@
 [
   {
-    "itemId": "MLB6074879184",
-    "productKey": "f1255b142391a03a",
-    "titleHash": "7d49c45a00f35da1",
-    "category": "projetor",
-    "sourceCategoryId": "MLB2830",
-    "reservedAt": "2026-11-20T22:16:25.967Z"
-  },
-  {
-    "itemId": "MLB7651221464",
-    "productKey": "4cf8a10639a94805",
-    "titleHash": "d4d810df2ada9c99",
-    "category": "streaming",
-    "sourceCategoryId": "MLB133950",
-    "reservedAt": "2026-11-20T22:16:25.967Z"
-  },
-  {
-    "itemId": "MLB7618422432",
-    "productKey": "8391a7ae62302cad",
-    "titleHash": "1f20a51ee45cd080",
-    "category": "segurança",
-    "sourceCategoryId": "MLB7069",
-    "reservedAt": "2026-11-20T22:31:43.824Z"
-  },
-  {
-    "itemId": "MLB4367472775",
-    "productKey": "fa34295fd787e18c",
-    "titleHash": "190b71ddac76b50c",
-    "category": "televisão",
-    "sourceCategoryId": "MLB1002",
-    "reservedAt": "2026-11-20T23:01:47.063Z"
-  },
-  {
     "itemId": "MLB5319992481",
     "productKey": "42ea93c673a53270",
     "titleHash": "2b7ce61edf3215e7",
@@ -4798,5 +4766,37 @@
     "category": "outros:arvore-de",
     "sourceCategoryId": "site",
     "reservedAt": "2026-11-29T02:15:39.554Z"
+  },
+  {
+    "itemId": "MLB81261382",
+    "productKey": "ae0d3dd009e5dd70",
+    "titleHash": "33c1d6eb9e8b345b",
+    "category": "eletrodoméstico",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T02:30:50.458Z"
+  },
+  {
+    "itemId": "MLBU3417006416",
+    "productKey": "0aaa86d2631a51a0",
+    "titleHash": "c3824f80ff981f25",
+    "category": "outros:relogio-smartwatch",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T02:30:50.458Z"
+  },
+  {
+    "itemId": "MLB65352564",
+    "productKey": "8e365f8d187af37a",
+    "titleHash": "db336de8cac39ed5",
+    "category": "outros:mercusys-mc210",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T02:30:50.458Z"
+  },
+  {
+    "itemId": "MLB20896408",
+    "productKey": "9b53000439430a2d",
+    "titleHash": "eccb221aef043f13",
+    "category": "outros:whisky-johnnie",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T02:30:50.458Z"
   }
 ]
