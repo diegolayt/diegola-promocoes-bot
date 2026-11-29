@@ -1,37 +1,5 @@
 [
   {
-    "itemId": "MLB5534337351",
-    "productKey": "56f0f6fb5de28aa1",
-    "titleHash": "bb0018a3ebb15338",
-    "category": "eletrodoméstico",
-    "sourceCategoryId": "MLB9188",
-    "reservedAt": "2026-11-22T04:31:44.071Z"
-  },
-  {
-    "itemId": "MLB6451356910",
-    "productKey": "0fde9e9cfc241986",
-    "titleHash": "92b0b423411c17c3",
-    "category": "smartwatch",
-    "sourceCategoryId": "MLB417704",
-    "reservedAt": "2026-11-22T04:46:38.584Z"
-  },
-  {
-    "itemId": "MLB7658224068",
-    "productKey": "cf31f194e5125ea5",
-    "titleHash": "53f465883ca4f30e",
-    "category": "componente",
-    "sourceCategoryId": "MLB1712",
-    "reservedAt": "2026-11-22T04:46:38.584Z"
-  },
-  {
-    "itemId": "MLB5054393641",
-    "productKey": "f2921cc7fb9fa9b5",
-    "titleHash": "148896325a6008ad",
-    "category": "climatização",
-    "sourceCategoryId": "MLB252358",
-    "reservedAt": "2026-11-22T05:01:50.560Z"
-  },
-  {
     "itemId": "MLB7808097512",
     "productKey": "d4b61b68ddb2f8d0",
     "titleHash": "1d327597d8aaca1c",
@@ -4798,5 +4766,37 @@
     "category": "casa",
     "sourceCategoryId": "site",
     "reservedAt": "2026-11-29T16:30:48.842Z"
+  },
+  {
+    "itemId": "MLB63279922",
+    "productKey": "d6cc0984381470cf",
+    "titleHash": "a33e46855fcff71c",
+    "category": "outros:fechadura-digital",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T16:45:41.191Z"
+  },
+  {
+    "itemId": "MLB40692702",
+    "productKey": "c5cfe519cd48d137",
+    "titleHash": "3f613ad295e16743",
+    "category": "outros:furadeira-de",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T16:45:41.192Z"
+  },
+  {
+    "itemId": "MLB60239158",
+    "productKey": "b0de32ed8ee6b79d",
+    "titleHash": "1ce9463693a0e860",
+    "category": "outros:refil-para",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T16:45:41.192Z"
+  },
+  {
+    "itemId": "MLBU4840983666",
+    "productKey": "faa1225d020142f4",
+    "titleHash": "78adcb9a8c4b3047",
+    "category": "outros:compressor-de",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T16:45:41.192Z"
   }
 ]
