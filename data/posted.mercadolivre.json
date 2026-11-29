@@ -1,37 +1,5 @@
 [
   {
-    "itemId": "MLB5586608839",
-    "productKey": "e45e7ce2520ec55f",
-    "titleHash": "58d4fc2df4ea9377",
-    "category": "barbearia",
-    "sourceCategoryId": "MLB264787",
-    "reservedAt": "2026-11-22T03:16:41.366Z"
-  },
-  {
-    "itemId": "MLB4935566078",
-    "productKey": "7262ef56ea36d241",
-    "titleHash": "3d0acc5ed8d2644f",
-    "category": "streaming",
-    "sourceCategoryId": "MLB133950",
-    "reservedAt": "2026-11-22T03:31:48.865Z"
-  },
-  {
-    "itemId": "MLB3969638313",
-    "productKey": "1f336dc2d7fd96fc",
-    "titleHash": "ab3cc4ecec2850f5",
-    "category": "tablet",
-    "sourceCategoryId": "MLB99889",
-    "reservedAt": "2026-11-22T03:46:40.593Z"
-  },
-  {
-    "itemId": "MLB4080316631",
-    "productKey": "f404f4d48a375164",
-    "titleHash": "4ecc5e6577f6dfe7",
-    "category": "monitor",
-    "sourceCategoryId": "MLB99245",
-    "reservedAt": "2026-11-22T03:46:40.593Z"
-  },
-  {
     "itemId": "MLB5561159635",
     "productKey": "490cecdfbaa48fb2",
     "titleHash": "2d4e78b24cd92766",
@@ -4798,5 +4766,37 @@
     "category": "outros:som-automotivo",
     "sourceCategoryId": "site",
     "reservedAt": "2026-11-29T16:00:47.324Z"
+  },
+  {
+    "itemId": "MLB74493690",
+    "productKey": "8d46caca55653ac8",
+    "titleHash": "aee8ce406af8a854",
+    "category": "computador",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T16:15:35.943Z"
+  },
+  {
+    "itemId": "MLBU3263144483",
+    "productKey": "aef4b34892814b35",
+    "titleHash": "874a5c6572b85dd6",
+    "category": "outros:smartwatch-relogio",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T16:15:35.943Z"
+  },
+  {
+    "itemId": "MLB66055148",
+    "productKey": "bbc689030a50ec02",
+    "titleHash": "fcc9074de14ea86a",
+    "category": "tv",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T16:15:35.943Z"
+  },
+  {
+    "itemId": "MLBU4760101286",
+    "productKey": "278a5b780df15a18",
+    "titleHash": "21175d5d51a27555",
+    "category": "outros:esteira-ergometrica",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T16:15:35.944Z"
   }
 ]
