@@ -1,37 +1,5 @@
 [
   {
-    "itemId": "MLB3746267799",
-    "productKey": "a9fb3a707be80b00",
-    "titleHash": "2ba8275c8423409e",
-    "category": "notebook",
-    "sourceCategoryId": "MLB430687",
-    "reservedAt": "2026-11-22T18:01:42.154Z"
-  },
-  {
-    "itemId": "MLB6740242566",
-    "productKey": "fad801ba53bbc8de",
-    "titleHash": "6859c19609c4f4eb",
-    "category": "fogão",
-    "sourceCategoryId": "MLB1580",
-    "reservedAt": "2026-11-22T18:16:42.248Z"
-  },
-  {
-    "itemId": "MLB7124261450",
-    "productKey": "9c762775786a2c63",
-    "titleHash": "4d8b88ad92cbf3b8",
-    "category": "pele",
-    "sourceCategoryId": "MLB199407",
-    "reservedAt": "2026-11-22T18:31:39.369Z"
-  },
-  {
-    "itemId": "MLB8030456036",
-    "productKey": "af6fd456573a6c22",
-    "titleHash": "1a0f1b9fd4ebb53e",
-    "category": "purificador",
-    "sourceCategoryId": "MLB21171",
-    "reservedAt": "2026-11-22T18:46:36.855Z"
-  },
-  {
     "itemId": "MLB7877034030",
     "productKey": "81231682978a91c7",
     "titleHash": "f963640783481006",
@@ -4798,5 +4766,37 @@
     "category": "outros:relogios-inteligentes",
     "sourceCategoryId": "site",
     "reservedAt": "2026-11-29T21:30:45.803Z"
+  },
+  {
+    "itemId": "MLB69328828",
+    "productKey": "7f07ce0b4993cace",
+    "titleHash": "bdfe8c72bf6ec63a",
+    "category": "outros:fire-tv",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T21:45:34.821Z"
+  },
+  {
+    "itemId": "MLBU4191793275",
+    "productKey": "3071c923baea6650",
+    "titleHash": "223f69655a07c791",
+    "category": "outros:controle-sem",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T21:45:34.821Z"
+  },
+  {
+    "itemId": "MLBU3408096601",
+    "productKey": "263ab3dd05798434",
+    "titleHash": "9d53345dd63881b0",
+    "category": "games",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T21:45:34.821Z"
+  },
+  {
+    "itemId": "MLB22343821",
+    "productKey": "5f3273a49f7413b7",
+    "titleHash": "fb314466a17517c8",
+    "category": "outros:shampoo-e",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T21:45:34.821Z"
   }
 ]
