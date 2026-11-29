@@ -1,37 +1,5 @@
 [
   {
-    "itemId": "MLB5249220707",
-    "productKey": "9d751b711b454293",
-    "titleHash": "836381a7863b8ad3",
-    "category": "eletrodoméstico",
-    "sourceCategoryId": "MLB456045",
-    "reservedAt": "2026-11-20T23:16:32.907Z"
-  },
-  {
-    "itemId": "MLB8025205622",
-    "productKey": "17bd1e9ebc7e00ed",
-    "titleHash": "70a2d54552142b9b",
-    "category": "tablet",
-    "sourceCategoryId": "MLB99889",
-    "reservedAt": "2026-11-20T23:16:32.907Z"
-  },
-  {
-    "itemId": "MLB8028731772",
-    "productKey": "23c4410a26b6c187",
-    "titleHash": "a4502ea76973e897",
-    "category": "relógio",
-    "sourceCategoryId": "MLB26426",
-    "reservedAt": "2026-11-20T23:31:37.884Z"
-  },
-  {
-    "itemId": "MLB3371578831",
-    "productKey": "10b192510125e400",
-    "titleHash": "199e80e775bd5fd7",
-    "category": "ferramenta",
-    "sourceCategoryId": "MLB189007",
-    "reservedAt": "2026-11-20T23:31:37.884Z"
-  },
-  {
     "itemId": "MLB7508683580",
     "productKey": "b53bd8ca384bc1aa",
     "titleHash": "8a0f057fb34fb5fe",
@@ -4798,5 +4766,37 @@
     "category": "outros:wella-invigo",
     "sourceCategoryId": "site",
     "reservedAt": "2026-11-29T02:45:37.536Z"
+  },
+  {
+    "itemId": "MLB1027172677",
+    "productKey": "b8e3462064ba397f",
+    "titleHash": "a8ab57f8bd173310",
+    "category": "celular",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T03:00:49.393Z"
+  },
+  {
+    "itemId": "MLB61060326",
+    "productKey": "7b0a716ecc684efc",
+    "titleHash": "da4271e414b27043",
+    "category": "áudio",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T03:00:49.394Z"
+  },
+  {
+    "itemId": "MLB29018262",
+    "productKey": "9aa17d0f27848fee",
+    "titleHash": "3a1294b44eda9c92",
+    "category": "outros:maquina-de",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T03:00:49.394Z"
+  },
+  {
+    "itemId": "MLB44894728",
+    "productKey": "b24a6f489fe24fde",
+    "titleHash": "2b9a66af3702ed1f",
+    "category": "games",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T03:00:49.394Z"
   }
 ]
