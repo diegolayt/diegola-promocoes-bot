@@ -1,37 +1,5 @@
 [
   {
-    "itemId": "MLB4190456415",
-    "productKey": "6a0f3de508245dc1",
-    "titleHash": "ae7ee8f191bd670b",
-    "category": "fogão",
-    "sourceCategoryId": "MLB1580",
-    "reservedAt": "2026-11-21T10:46:37.726Z"
-  },
-  {
-    "itemId": "MLB4115638623",
-    "productKey": "9681761c11f42242",
-    "titleHash": "c506f453654b8575",
-    "category": "ferramenta elétrica",
-    "sourceCategoryId": "MLB2526",
-    "reservedAt": "2026-11-21T11:01:40.262Z"
-  },
-  {
-    "itemId": "MLB7937784868",
-    "productKey": "46cec00d9e0b5a50",
-    "titleHash": "4f85cab96929a066",
-    "category": "redes",
-    "sourceCategoryId": "MLB1700",
-    "reservedAt": "2026-11-21T11:01:40.262Z"
-  },
-  {
-    "itemId": "MLB7856574844",
-    "productKey": "c400d42728432e17",
-    "titleHash": "8edb8eda870ef1af",
-    "category": "drone",
-    "sourceCategoryId": "MLB264065",
-    "reservedAt": "2026-11-21T11:16:35.527Z"
-  },
-  {
     "itemId": "MLB6699389750",
     "productKey": "45d1c0ae2cf7a360",
     "titleHash": "c6ec13c943848777",
@@ -4798,5 +4766,37 @@
     "category": "outros:controles-sem",
     "sourceCategoryId": "site",
     "reservedAt": "2026-11-29T08:00:43.573Z"
+  },
+  {
+    "itemId": "MLB45248118",
+    "productKey": "2c34400cb33de8ee",
+    "titleHash": "757fb2623bb03983",
+    "category": "computador",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T08:15:39.574Z"
+  },
+  {
+    "itemId": "MLB17460955",
+    "productKey": "950174ad0f3b76df",
+    "titleHash": "ddbe587e67ac7908",
+    "category": "beleza",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T08:15:39.574Z"
+  },
+  {
+    "itemId": "MLB47069513",
+    "productKey": "62d99c408d163785",
+    "titleHash": "b96e3bd612532102",
+    "category": "tv",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T08:15:39.574Z"
+  },
+  {
+    "itemId": "MLB18392841",
+    "productKey": "fd0940b8589c9c2a",
+    "titleHash": "eaf55595831a9187",
+    "category": "outros:lencos-umedecidos",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T08:15:39.574Z"
   }
 ]
