@@ -1,37 +1,5 @@
 [
   {
-    "itemId": "MLB5558946417",
-    "productKey": "ef60b543f7ca8673",
-    "titleHash": "4ca12211160412ec",
-    "category": "streaming",
-    "sourceCategoryId": "MLB133950",
-    "reservedAt": "2026-11-22T06:32:02.716Z"
-  },
-  {
-    "itemId": "MLB7317384822",
-    "productKey": "b8935fb8944c490f",
-    "titleHash": "285cbfea11f2ea3e",
-    "category": "celular",
-    "sourceCategoryId": "MLB1055",
-    "reservedAt": "2026-11-22T06:46:34.808Z"
-  },
-  {
-    "itemId": "MLB6464229446",
-    "productKey": "f8ed6f2d8a7633f9",
-    "titleHash": "f1a7aef76cd783ec",
-    "category": "brinquedos",
-    "sourceCategoryId": "MLB1132",
-    "reservedAt": "2026-11-22T07:01:39.206Z"
-  },
-  {
-    "itemId": "MLB7664829292",
-    "productKey": "65f76d4d80610600",
-    "titleHash": "787286b66b0c9eed",
-    "category": "televisão",
-    "sourceCategoryId": "MLB1002",
-    "reservedAt": "2026-11-22T07:01:39.206Z"
-  },
-  {
     "itemId": "MLB5447220018",
     "productKey": "9f620b521d231202",
     "titleHash": "8ebbebef839099e6",
@@ -4798,5 +4766,37 @@
     "category": "outros:carregador-turbo",
     "sourceCategoryId": "site",
     "reservedAt": "2026-11-29T17:15:35.363Z"
+  },
+  {
+    "itemId": "MLB62957152",
+    "productKey": "b28620fd4dcb4c36",
+    "titleHash": "84ad45755322ea1e",
+    "category": "eletrodoméstico",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T17:30:41.023Z"
+  },
+  {
+    "itemId": "MLB35505202",
+    "productKey": "5b2c7ec3dd086606",
+    "titleHash": "09c567975070e98f",
+    "category": "outros:refil-locao",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T17:30:41.023Z"
+  },
+  {
+    "itemId": "MLB78820839",
+    "productKey": "064161fb588e8707",
+    "titleHash": "3e9ce444de5b9406",
+    "category": "outros:mini-drone",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T17:30:41.023Z"
+  },
+  {
+    "itemId": "MLB44355428",
+    "productKey": "927cabc95f1e0959",
+    "titleHash": "22d76e083ff530ca",
+    "category": "tv",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-29T17:30:41.023Z"
   }
 ]
