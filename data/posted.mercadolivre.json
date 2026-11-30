@@ -1,37 +1,5 @@
 [
   {
-    "itemId": "MLB5326725229",
-    "productKey": "bae1653716216553",
-    "titleHash": "53a63b533fde190b",
-    "category": "fitness",
-    "sourceCategoryId": "MLB1338",
-    "reservedAt": "2026-11-23T01:46:35.189Z"
-  },
-  {
-    "itemId": "MLB4652819173",
-    "productKey": "0a78d5595a81cc3e",
-    "titleHash": "60c69a8f7144b791",
-    "category": "drone",
-    "sourceCategoryId": "MLB264065",
-    "reservedAt": "2026-11-23T01:46:35.189Z"
-  },
-  {
-    "itemId": "MLB5299585130",
-    "productKey": "2e0f83b5b330f2e1",
-    "titleHash": "b8969612fd2dbc15",
-    "category": "monitor",
-    "sourceCategoryId": "MLB99245",
-    "reservedAt": "2026-11-23T02:01:46.693Z"
-  },
-  {
-    "itemId": "MLB7501055654",
-    "productKey": "496a44c0154a0bf4",
-    "titleHash": "b0961859353c7014",
-    "category": "televisão",
-    "sourceCategoryId": "MLB1002",
-    "reservedAt": "2026-11-23T02:01:46.693Z"
-  },
-  {
     "itemId": "MLB7851766374",
     "productKey": "6da45092ee3d78e0",
     "titleHash": "da5532a1ce14d15f",
@@ -4798,5 +4766,37 @@
     "category": "outros:relogio-inteligente",
     "sourceCategoryId": "site",
     "reservedAt": "2026-11-30T00:30:45.498Z"
+  },
+  {
+    "itemId": "MLB55534587",
+    "productKey": "fbaad2f66e9695a7",
+    "titleHash": "e8e35c7197bbf0ca",
+    "category": "outros:smartwatch-infantil",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-30T00:45:37.169Z"
+  },
+  {
+    "itemId": "MLBU2275133709",
+    "productKey": "18de700a3dfb7331",
+    "titleHash": "3a20ce59b12bd322",
+    "category": "outros:fonte-adaptador",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-30T00:45:37.169Z"
+  },
+  {
+    "itemId": "MLB-4020676149-camiseta-basica-masculina-algodo-lisa-malha-peruana-premium-_JM",
+    "productKey": "5cde0969fdbccbb8",
+    "titleHash": "e975db0acccb81f6",
+    "category": "moda",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-30T00:45:37.169Z"
+  },
+  {
+    "itemId": "MLB23463576",
+    "productKey": "9df63c5c74f0032b",
+    "titleHash": "92bd599ba4cf03b1",
+    "category": "outros:purificador-de",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-30T00:45:37.169Z"
   }
 ]
