@@ -1,37 +1,5 @@
 [
   {
-    "itemId": "MLB5476261731",
-    "productKey": "1861a7d35946c200",
-    "titleHash": "d4b77ad11bb7a27b",
-    "category": "suplemento",
-    "sourceCategoryId": "MLB438178",
-    "reservedAt": "2026-11-23T03:31:40.436Z"
-  },
-  {
-    "itemId": "MLB3374640095",
-    "productKey": "ccb6a091dd86456b",
-    "titleHash": "34034148276df6c7",
-    "category": "fogão",
-    "sourceCategoryId": "MLB1580",
-    "reservedAt": "2026-11-23T03:46:44.856Z"
-  },
-  {
-    "itemId": "MLB2760684440",
-    "productKey": "4ae6c04be37129cb",
-    "titleHash": "4b5a0e421d4a8abf",
-    "category": "refrigeração",
-    "sourceCategoryId": "MLB1576",
-    "reservedAt": "2026-11-23T04:01:50.117Z"
-  },
-  {
-    "itemId": "MLB5575052912",
-    "productKey": "22a14d6998675ae9",
-    "titleHash": "1b1909ed1ab40901",
-    "category": "cuidado pessoal",
-    "sourceCategoryId": "MLB439347",
-    "reservedAt": "2026-11-23T04:01:50.117Z"
-  },
-  {
     "itemId": "MLB7356442704",
     "productKey": "616ffd0126afd04e",
     "titleHash": "abd7d1945eb31e8a",
@@ -4798,5 +4766,37 @@
     "category": "outros:controle-sem",
     "sourceCategoryId": "site",
     "reservedAt": "2026-11-30T01:15:31.146Z"
+  },
+  {
+    "itemId": "MLB76467388",
+    "productKey": "c966b7df8eeff820",
+    "titleHash": "03e490a32a85aa8d",
+    "category": "tv",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-30T01:30:43.109Z"
+  },
+  {
+    "itemId": "MLB37886166",
+    "productKey": "b4508501ac5dd655",
+    "titleHash": "326f04b6f7f65c79",
+    "category": "eletrodoméstico",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-30T01:30:43.110Z"
+  },
+  {
+    "itemId": "MLBU3228796835",
+    "productKey": "0cade97b7900542d",
+    "titleHash": "f683a79b7a2f9f6f",
+    "category": "computador",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-30T01:30:43.110Z"
+  },
+  {
+    "itemId": "MLBU4035988057",
+    "productKey": "cda14137090eef74",
+    "titleHash": "dcd9e9e8ac76a9a3",
+    "category": "outros:relogio-inteligente",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-30T01:30:43.110Z"
   }
 ]
