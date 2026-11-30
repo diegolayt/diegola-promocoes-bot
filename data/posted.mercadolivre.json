@@ -1,37 +1,5 @@
 [
   {
-    "itemId": "MLB4671001438",
-    "productKey": "3993210f7cd0113c",
-    "titleHash": "ee59843d9f1c91fc",
-    "category": "eletrodoméstico",
-    "sourceCategoryId": "MLB456045",
-    "reservedAt": "2026-11-23T02:31:41.544Z"
-  },
-  {
-    "itemId": "MLB6782160304",
-    "productKey": "c79a91e67f80532d",
-    "titleHash": "fc7a8fa296b767b7",
-    "category": "eletrodoméstico",
-    "sourceCategoryId": "MLB456045",
-    "reservedAt": "2026-11-23T02:46:49.507Z"
-  },
-  {
-    "itemId": "MLB3600544593",
-    "productKey": "c52e36fc9898a93c",
-    "titleHash": "0980e9b00d7d2072",
-    "category": "climatização",
-    "sourceCategoryId": "MLB252358",
-    "reservedAt": "2026-11-23T03:01:42.517Z"
-  },
-  {
-    "itemId": "MLB7222321932",
-    "productKey": "da6e47d6f5b6a37a",
-    "titleHash": "da2698cd8324fb9f",
-    "category": "smartwatch",
-    "sourceCategoryId": "MLB417704",
-    "reservedAt": "2026-11-23T03:16:39.288Z"
-  },
-  {
     "itemId": "MLB5476261731",
     "productKey": "1861a7d35946c200",
     "titleHash": "d4b77ad11bb7a27b",
@@ -4798,5 +4766,37 @@
     "category": "games",
     "sourceCategoryId": "site",
     "reservedAt": "2026-11-30T01:00:45.705Z"
+  },
+  {
+    "itemId": "MLB78878036",
+    "productKey": "bae1653716216553",
+    "titleHash": "53a63b533fde190b",
+    "category": "esporte",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-30T01:15:31.145Z"
+  },
+  {
+    "itemId": "MLB6141503",
+    "productKey": "a335730d969fc9f3",
+    "titleHash": "335275c598396b60",
+    "category": "beleza",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-30T01:15:31.146Z"
+  },
+  {
+    "itemId": "MLBU1424329501",
+    "productKey": "255a978cddb244ad",
+    "titleHash": "b42560aeb0bbcabc",
+    "category": "outros:barra-fixa",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-30T01:15:31.146Z"
+  },
+  {
+    "itemId": "MLB2025753791",
+    "productKey": "f3808fb80fdbd199",
+    "titleHash": "ba388a91ebfbeeaa",
+    "category": "outros:controle-sem",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-30T01:15:31.146Z"
   }
 ]
