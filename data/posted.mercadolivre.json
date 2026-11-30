@@ -1,37 +1,5 @@
 [
   {
-    "itemId": "MLB5595690731",
-    "productKey": "422afdd941c1d5d4",
-    "titleHash": "ff0def2a538e714f",
-    "category": "console",
-    "sourceCategoryId": "MLB11172",
-    "reservedAt": "2026-11-22T23:01:43.846Z"
-  },
-  {
-    "itemId": "MLB5303947207",
-    "productKey": "219469581eecf899",
-    "titleHash": "4178ffdb3a0a1b40",
-    "category": "eletrodoméstico",
-    "sourceCategoryId": "MLB9188",
-    "reservedAt": "2026-11-22T23:16:46.407Z"
-  },
-  {
-    "itemId": "MLB5425647723",
-    "productKey": "97ae2ef6f831804d",
-    "titleHash": "1da2ceac8c4459f9",
-    "category": "celular",
-    "sourceCategoryId": "MLB1055",
-    "reservedAt": "2026-11-22T23:16:46.407Z"
-  },
-  {
-    "itemId": "MLB7900705384",
-    "productKey": "9f4407667839a78a",
-    "titleHash": "1710e1df8314a730",
-    "category": "periférico",
-    "sourceCategoryId": "MLB1714",
-    "reservedAt": "2026-11-22T23:31:50.467Z"
-  },
-  {
     "itemId": "MLB7890512246",
     "productKey": "ff6193f654d13314",
     "titleHash": "16949f7d71632500",
@@ -4798,5 +4766,37 @@
     "category": "outros:memoria-ram",
     "sourceCategoryId": "site",
     "reservedAt": "2026-11-29T23:45:34.595Z"
+  },
+  {
+    "itemId": "MLB78181057",
+    "productKey": "3e480fb78d9c9df1",
+    "titleHash": "106a0938717b48ae",
+    "category": "celular",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-30T00:00:48.726Z"
+  },
+  {
+    "itemId": "MLB66734549",
+    "productKey": "e0aa95756ae5bc29",
+    "titleHash": "45fd019599efb030",
+    "category": "áudio",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-30T00:00:48.726Z"
+  },
+  {
+    "itemId": "MLB24831692",
+    "productKey": "f33da1c960459297",
+    "titleHash": "ec30d1b09095031b",
+    "category": "outros:copo-long",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-30T00:00:48.726Z"
+  },
+  {
+    "itemId": "MLB80841453",
+    "productKey": "a8a8606fd3c8261a",
+    "titleHash": "41ce06e61491f20a",
+    "category": "outros:smartwatch-hancdon",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-30T00:00:48.726Z"
   }
 ]
