@@ -1,37 +1,5 @@
 [
   {
-    "itemId": "MLB7851766374",
-    "productKey": "6da45092ee3d78e0",
-    "titleHash": "da5532a1ce14d15f",
-    "category": "áudio",
-    "sourceCategoryId": "MLB3843",
-    "reservedAt": "2026-11-23T02:16:30.821Z"
-  },
-  {
-    "itemId": "MLB4291441175",
-    "productKey": "42b3d57c38a3059e",
-    "titleHash": "ec8ae247e926de2b",
-    "category": "celular",
-    "sourceCategoryId": "MLB1055",
-    "reservedAt": "2026-11-23T02:16:30.821Z"
-  },
-  {
-    "itemId": "MLB7925791800",
-    "productKey": "7ee93f70ba994b37",
-    "titleHash": "cbc89261a0bdc7f7",
-    "category": "console",
-    "sourceCategoryId": "MLB11172",
-    "reservedAt": "2026-11-23T02:16:30.821Z"
-  },
-  {
-    "itemId": "MLB4613057233",
-    "productKey": "f1bf6bf916c5306e",
-    "titleHash": "bbdcb68937be3dc7",
-    "category": "tablet",
-    "sourceCategoryId": "MLB99889",
-    "reservedAt": "2026-11-23T02:16:30.821Z"
-  },
-  {
     "itemId": "MLB4671001438",
     "productKey": "3993210f7cd0113c",
     "titleHash": "ee59843d9f1c91fc",
@@ -4798,5 +4766,37 @@
     "category": "outros:purificador-de",
     "sourceCategoryId": "site",
     "reservedAt": "2026-11-30T00:45:37.169Z"
+  },
+  {
+    "itemId": "MLB78181056",
+    "productKey": "5009f45338af8b4a",
+    "titleHash": "d333a80ff3c72851",
+    "category": "celular",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-30T01:00:45.705Z"
+  },
+  {
+    "itemId": "MLB65800740",
+    "productKey": "d88ad161cdfdfb16",
+    "titleHash": "b0ac2c8416c166f2",
+    "category": "áudio",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-30T01:00:45.705Z"
+  },
+  {
+    "itemId": "MLBU3913032820",
+    "productKey": "b0846b49635abb4e",
+    "titleHash": "6bf7cd8f98f186c1",
+    "category": "outros:capa-capinha",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-30T01:00:45.705Z"
+  },
+  {
+    "itemId": "MLB2125341845",
+    "productKey": "b80a817489723bcd",
+    "titleHash": "064276b0936562f1",
+    "category": "games",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-30T01:00:45.705Z"
   }
 ]
