@@ -1,37 +1,5 @@
 [
   {
-    "itemId": "MLB6161925990",
-    "productKey": "077fe19f4736884c",
-    "titleHash": "d7b2cb595cb95e9a",
-    "category": "smartwatch",
-    "sourceCategoryId": "MLB417704",
-    "reservedAt": "2026-11-23T06:46:36.365Z"
-  },
-  {
-    "itemId": "MLB5979493700",
-    "productKey": "ef4a8ade7356b7de",
-    "titleHash": "884030f96bc8b69d",
-    "category": "computador",
-    "sourceCategoryId": "MLB430637",
-    "reservedAt": "2026-11-23T07:01:44.388Z"
-  },
-  {
-    "itemId": "MLB3175719088",
-    "productKey": "67919f68f0a928b2",
-    "titleHash": "9cd23174e8fc768b",
-    "category": "fogão",
-    "sourceCategoryId": "MLB1580",
-    "reservedAt": "2026-11-23T07:01:44.388Z"
-  },
-  {
-    "itemId": "MLB5690956816",
-    "productKey": "e90f1fbd72f1e8e6",
-    "titleHash": "1aa74a66f8ad3cfb",
-    "category": "som",
-    "sourceCategoryId": "MLB3835",
-    "reservedAt": "2026-11-23T07:31:37.573Z"
-  },
-  {
     "itemId": "MLB6171381864",
     "productKey": "b5ddbc5fc16e2eb7",
     "titleHash": "1a469a09813e0b46",
@@ -4798,5 +4766,37 @@
     "category": "outros:escova-rotativa",
     "sourceCategoryId": "site",
     "reservedAt": "2026-11-30T02:30:44.241Z"
+  },
+  {
+    "itemId": "MLBU4314643827",
+    "productKey": "d17f976c66f7ce65",
+    "titleHash": "034bfd84223f6dea",
+    "category": "moda",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-30T02:45:38.831Z"
+  },
+  {
+    "itemId": "MLB29367157",
+    "productKey": "32b27221611b26e4",
+    "titleHash": "a54a88df7b4a6dc2",
+    "category": "outros:karsten-empire",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-30T02:45:38.831Z"
+  },
+  {
+    "itemId": "MLB21794558",
+    "productKey": "fb06345fdfd25c31",
+    "titleHash": "cb7eb8a774cd4802",
+    "category": "games",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-30T02:45:38.831Z"
+  },
+  {
+    "itemId": "MLB58890133",
+    "productKey": "7035ef9d46b558d2",
+    "titleHash": "048a8afa82bd7bcc",
+    "category": "casa",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-30T02:45:38.831Z"
   }
 ]
