@@ -1,37 +1,5 @@
 [
   {
-    "itemId": "MLB4234334947",
-    "productKey": "cc28a8a0479860e3",
-    "titleHash": "8835b2ef394c928f",
-    "category": "cozinha",
-    "sourceCategoryId": "MLB1618",
-    "reservedAt": "2026-11-23T15:31:42.687Z"
-  },
-  {
-    "itemId": "MLB5243428860",
-    "productKey": "994e36c5b096c9e1",
-    "titleHash": "8a37142a5fdadc67",
-    "category": "eletrodoméstico",
-    "sourceCategoryId": "MLB9188",
-    "reservedAt": "2026-11-23T15:46:47.860Z"
-  },
-  {
-    "itemId": "MLB6819871490",
-    "productKey": "a256261d4df6f661",
-    "titleHash": "9df7cd8fcf29ae55",
-    "category": "smartwatch",
-    "sourceCategoryId": "MLB417704",
-    "reservedAt": "2026-11-23T16:01:45.070Z"
-  },
-  {
-    "itemId": "MLB4473369755",
-    "productKey": "df4075e6f8f85700",
-    "titleHash": "1eb445f93e0337cb",
-    "category": "refrigeração",
-    "sourceCategoryId": "MLB1576",
-    "reservedAt": "2026-11-23T16:01:45.071Z"
-  },
-  {
     "itemId": "MLB5746915066",
     "productKey": "15cbe337a1821ebb",
     "titleHash": "eb4f571b369048dd",
@@ -4798,5 +4766,37 @@
     "category": "tv",
     "sourceCategoryId": "site",
     "reservedAt": "2026-11-30T04:15:31.324Z"
+  },
+  {
+    "itemId": "MLB66518540",
+    "productKey": "fc1f12aba7d689e4",
+    "titleHash": "0130a0668e5ed122",
+    "category": "eletrodoméstico",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-30T04:30:43.721Z"
+  },
+  {
+    "itemId": "MLB65436824",
+    "productKey": "989146d20f5d8ada",
+    "titleHash": "48c3d0153b53f123",
+    "category": "computador",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-30T04:30:43.721Z"
+  },
+  {
+    "itemId": "MLB40870011",
+    "productKey": "788e4ecef9cb0557",
+    "titleHash": "f13c44245240fb38",
+    "category": "outros:purificador-de",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-30T04:30:43.721Z"
+  },
+  {
+    "itemId": "MLB70235850",
+    "productKey": "98189aca37cd1fa8",
+    "titleHash": "45b870d1288dbc82",
+    "category": "outros:roteador-wi",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-30T04:30:43.721Z"
   }
 ]
