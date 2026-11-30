@@ -1,37 +1,5 @@
 [
   {
-    "itemId": "MLB51545470",
-    "productKey": "51c02f3e55ff5527",
-    "titleHash": "24a8d2a69ce8bb15",
-    "category": "games",
-    "sourceCategoryId": "site",
-    "reservedAt": "2026-11-28T17:15:39.495Z"
-  },
-  {
-    "itemId": "MLB18572540",
-    "productKey": "ce034a7c0ea40aa9",
-    "titleHash": "464b5572c7ccd03a",
-    "category": "eletrodoméstico",
-    "sourceCategoryId": "site",
-    "reservedAt": "2026-11-28T17:15:39.495Z"
-  },
-  {
-    "itemId": "MLBU765509845",
-    "productKey": "96e51f483fb9dfd7",
-    "titleHash": "9d8d21df069d1082",
-    "category": "tv",
-    "sourceCategoryId": "site",
-    "reservedAt": "2026-11-28T17:15:39.495Z"
-  },
-  {
-    "itemId": "MLB16016004",
-    "productKey": "17c769dffbce772f",
-    "titleHash": "50bbee6ff9b5c348",
-    "category": "computador",
-    "sourceCategoryId": "site",
-    "reservedAt": "2026-11-28T17:15:39.495Z"
-  },
-  {
     "itemId": "MLB77671293",
     "productKey": "4552bc2aabb11dcc",
     "titleHash": "830bbb135a3c19cb",
@@ -4798,5 +4766,37 @@
     "category": "outros:roteador-ip",
     "sourceCategoryId": "site",
     "reservedAt": "2026-11-30T06:30:45.823Z"
+  },
+  {
+    "itemId": "MLB60012839",
+    "productKey": "0fd7914e83943bac",
+    "titleHash": "d482736d0cb61f9f",
+    "category": "outros:parafusadeira-furadeira",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-30T06:45:40.150Z"
+  },
+  {
+    "itemId": "MLB53666291",
+    "productKey": "b21e49f0c3b4596a",
+    "titleHash": "c1732788635845a8",
+    "category": "outros:controle-gamesir",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-30T06:45:40.150Z"
+  },
+  {
+    "itemId": "MLBU4670416250",
+    "productKey": "9226e6dd883b0498",
+    "titleHash": "66edbef5d6796bce",
+    "category": "outros:smartwatch-relogio",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-30T06:45:40.150Z"
+  },
+  {
+    "itemId": "MLB20998312",
+    "productKey": "21f9a779d4ace91b",
+    "titleHash": "c4ea00233423a85d",
+    "category": "outros:caixa-jbl",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-30T06:45:40.150Z"
   }
 ]
