@@ -1,37 +1,5 @@
 [
   {
-    "itemId": "MLB7924699146",
-    "productKey": "fdc3da5d20d7933d",
-    "titleHash": "ae7b17f57e7828e2",
-    "category": "eletrodoméstico",
-    "sourceCategoryId": "MLB9188",
-    "reservedAt": "2026-11-23T09:31:46.344Z"
-  },
-  {
-    "itemId": "MLB4229198275",
-    "productKey": "fe8deb3696fa75bc",
-    "titleHash": "99b6f6297e915fe9",
-    "category": "fogão",
-    "sourceCategoryId": "MLB1580",
-    "reservedAt": "2026-11-23T10:16:42.334Z"
-  },
-  {
-    "itemId": "MLB7535842350",
-    "productKey": "fb1d90d3e2311de7",
-    "titleHash": "3ee21ab1648fcc37",
-    "category": "segurança",
-    "sourceCategoryId": "MLB7069",
-    "reservedAt": "2026-11-23T11:16:32.964Z"
-  },
-  {
-    "itemId": "MLB6823283528",
-    "productKey": "e2489c1451cb6572",
-    "titleHash": "313364498118e4ab",
-    "category": "ciclismo",
-    "sourceCategoryId": "MLB1292",
-    "reservedAt": "2026-11-23T11:46:42.982Z"
-  },
-  {
     "itemId": "MLB5400098189",
     "productKey": "d8cdb8921362f102",
     "titleHash": "1b7a10c533ed1347",
@@ -4798,5 +4766,37 @@
     "category": "tv",
     "sourceCategoryId": "site",
     "reservedAt": "2026-11-30T03:15:34.960Z"
+  },
+  {
+    "itemId": "MLB67008669",
+    "productKey": "3fbe2417def0e4b4",
+    "titleHash": "62632245a7b164b8",
+    "category": "eletrodoméstico",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-30T03:30:37.582Z"
+  },
+  {
+    "itemId": "MLB80110561",
+    "productKey": "34ac5bd57d109484",
+    "titleHash": "6e952163f25a2fb8",
+    "category": "computador",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-30T03:30:37.583Z"
+  },
+  {
+    "itemId": "MLB37513037",
+    "productKey": "3e5556c05df88e71",
+    "titleHash": "727e2b5405e5c552",
+    "category": "outros:lego-speed",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-30T03:30:37.583Z"
+  },
+  {
+    "itemId": "MLB2063897099",
+    "productKey": "5b35e5499ac9bab5",
+    "titleHash": "d7abb9052752cf3c",
+    "category": "outros:suporte-guidao",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-30T03:30:37.583Z"
   }
 ]
