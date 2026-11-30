@@ -1,37 +1,5 @@
 [
   {
-    "itemId": "MLB5389969200",
-    "productKey": "a118621d40b57b8e",
-    "titleHash": "694431df34d4305d",
-    "category": "fogão",
-    "sourceCategoryId": "MLB1580",
-    "reservedAt": "2026-11-23T16:31:48.050Z"
-  },
-  {
-    "itemId": "MLB5466692691",
-    "productKey": "31d21cd7b3243873",
-    "titleHash": "2d6545f358c0aa7b",
-    "category": "armazenamento",
-    "sourceCategoryId": "MLB430598",
-    "reservedAt": "2026-11-23T16:31:48.050Z"
-  },
-  {
-    "itemId": "MLB4571774956",
-    "productKey": "7e61c94a53a14a35",
-    "titleHash": "7192cec501e94269",
-    "category": "cabelo",
-    "sourceCategoryId": "MLB1263",
-    "reservedAt": "2026-11-23T16:46:35.398Z"
-  },
-  {
-    "itemId": "MLB6492073308",
-    "productKey": "7c1203a2803ba98c",
-    "titleHash": "c471681ba2f9bd71",
-    "category": "móveis",
-    "sourceCategoryId": "MLB436380",
-    "reservedAt": "2026-11-23T16:46:35.398Z"
-  },
-  {
     "itemId": "MLB4265708013",
     "productKey": "3ca801cb1e1d27d3",
     "titleHash": "9fab40653042a04f",
@@ -4798,5 +4766,37 @@
     "category": "outros:relogio-smartwatch",
     "sourceCategoryId": "site",
     "reservedAt": "2026-11-30T04:45:41.662Z"
+  },
+  {
+    "itemId": "MLB80864944",
+    "productKey": "e4e7a74f8c8494bd",
+    "titleHash": "ee458d6f5ea12ea6",
+    "category": "celular",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-30T05:00:46.436Z"
+  },
+  {
+    "itemId": "MLB54493043",
+    "productKey": "39d2bf77ce50fe75",
+    "titleHash": "a6abf97013a40119",
+    "category": "áudio",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-30T05:00:46.436Z"
+  },
+  {
+    "itemId": "MLB59273854",
+    "productKey": "4bab599a228cfe5d",
+    "titleHash": "7c85ead30a794271",
+    "category": "outros:smartwatch-esoyip",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-30T05:00:46.436Z"
+  },
+  {
+    "itemId": "MLB67447880",
+    "productKey": "964ac055517e25e7",
+    "titleHash": "90f79e4abd547512",
+    "category": "outros:conversor-fonte",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-30T05:00:46.436Z"
   }
 ]
