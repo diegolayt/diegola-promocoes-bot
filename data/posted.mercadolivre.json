@@ -1,37 +1,5 @@
 [
   {
-    "itemId": "MLB4265708013",
-    "productKey": "3ca801cb1e1d27d3",
-    "titleHash": "9fab40653042a04f",
-    "category": "colchão",
-    "sourceCategoryId": "MLB438928",
-    "reservedAt": "2026-11-23T17:16:35.632Z"
-  },
-  {
-    "itemId": "MLB4695787711",
-    "productKey": "44820bb2dd9758cc",
-    "titleHash": "81ff72309bb23f0c",
-    "category": "drone",
-    "sourceCategoryId": "MLB264065",
-    "reservedAt": "2026-11-23T17:16:35.632Z"
-  },
-  {
-    "itemId": "MLB4096819713",
-    "productKey": "b4f9ef44e31e7cd4",
-    "titleHash": "05149fb4766cf1e0",
-    "category": "barbearia",
-    "sourceCategoryId": "MLB264787",
-    "reservedAt": "2026-11-23T17:16:35.632Z"
-  },
-  {
-    "itemId": "MLB3888776593",
-    "productKey": "076edd030559a500",
-    "titleHash": "32bfc7c6658969c8",
-    "category": "purificador",
-    "sourceCategoryId": "MLB21171",
-    "reservedAt": "2026-11-23T17:16:35.632Z"
-  },
-  {
     "itemId": "MLB77538233",
     "productKey": "9a4767d7b6a63f29",
     "titleHash": "370b805640a139ef",
@@ -4798,5 +4766,37 @@
     "category": "outros:conversor-fonte",
     "sourceCategoryId": "site",
     "reservedAt": "2026-11-30T05:00:46.436Z"
+  },
+  {
+    "itemId": "MLB19601146",
+    "productKey": "71dc4fab62ff5976",
+    "titleHash": "0f3800949245e1d3",
+    "category": "outros:kerastase-blond",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-30T05:15:46.537Z"
+  },
+  {
+    "itemId": "MLBU5282121301",
+    "productKey": "896e00a7a768cc15",
+    "titleHash": "28de7a3508864512",
+    "category": "outros:conector-emenda",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-30T05:15:46.537Z"
+  },
+  {
+    "itemId": "MLBU5525187116",
+    "productKey": "2e5f63d6b153035e",
+    "titleHash": "9e634e22b007c0d0",
+    "category": "outros:camera-fotografica",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-30T05:15:46.537Z"
+  },
+  {
+    "itemId": "MLB42931183",
+    "productKey": "a1d451055d2da1c7",
+    "titleHash": "2a7824768c70185f",
+    "category": "outros:torre-de",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-30T05:15:46.537Z"
   }
 ]
