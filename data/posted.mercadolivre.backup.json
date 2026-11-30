@@ -1,37 +1,5 @@
 [
   {
-    "itemId": "MLB8032709812",
-    "productKey": "e6050d267f47cfc8",
-    "titleHash": "5b3cb68fe22fad69",
-    "category": "eletrodoméstico",
-    "sourceCategoryId": "MLB9188",
-    "reservedAt": "2026-11-23T12:31:56.904Z"
-  },
-  {
-    "itemId": "MLB4222712171",
-    "productKey": "03268f9fe00e909e",
-    "titleHash": "6ed609609a19a867",
-    "category": "eletrodoméstico",
-    "sourceCategoryId": "MLB31683",
-    "reservedAt": "2026-11-23T12:46:45.425Z"
-  },
-  {
-    "itemId": "MLB4574564509",
-    "productKey": "9d5c96d703bbb08b",
-    "titleHash": "2b97da7a4eb942e4",
-    "category": "cuidado pessoal",
-    "sourceCategoryId": "MLB439347",
-    "reservedAt": "2026-11-23T13:31:45.701Z"
-  },
-  {
-    "itemId": "MLB4747976917",
-    "productKey": "1c0c2cfead503f62",
-    "titleHash": "4092e4d6763c3705",
-    "category": "redes",
-    "sourceCategoryId": "MLB1700",
-    "reservedAt": "2026-11-23T13:31:45.701Z"
-  },
-  {
     "itemId": "MLB3783948041",
     "productKey": "daaa74c13b09b117",
     "titleHash": "2a5c8d2871860c20",
@@ -4798,5 +4766,37 @@
     "category": "outros:controle-samsung",
     "sourceCategoryId": "site",
     "reservedAt": "2026-11-30T03:45:36.596Z"
+  },
+  {
+    "itemId": "MLB68202122",
+    "productKey": "8e1120496bd7ff18",
+    "titleHash": "e4511b6e841022a1",
+    "category": "celular",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-30T04:00:45.223Z"
+  },
+  {
+    "itemId": "MLB47262907",
+    "productKey": "c9b5fe7fc85f5695",
+    "titleHash": "452f912075b74539",
+    "category": "áudio",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-30T04:00:45.223Z"
+  },
+  {
+    "itemId": "MLBU4744325186",
+    "productKey": "d3aebf16e134a37c",
+    "titleHash": "046beecdd6da73f7",
+    "category": "outros:pulseira-elegante",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-30T04:00:45.223Z"
+  },
+  {
+    "itemId": "MLB15238956",
+    "productKey": "bc0bb9a0c3fb15a1",
+    "titleHash": "0e851e97989db4c8",
+    "category": "outros:chapinha-de",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-30T04:00:45.223Z"
   }
 ]
