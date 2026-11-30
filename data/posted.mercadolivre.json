@@ -1,37 +1,5 @@
 [
   {
-    "itemId": "MLB5511161377",
-    "productKey": "7996d894587d17ae",
-    "titleHash": "7ec3def6ccf605d1",
-    "category": "celular",
-    "sourceCategoryId": "MLB1055",
-    "reservedAt": "2026-11-23T08:16:39.850Z"
-  },
-  {
-    "itemId": "MLB4110427699",
-    "productKey": "a42d98f7b575f48f",
-    "titleHash": "5a853c171e00f952",
-    "category": "eletrodoméstico",
-    "sourceCategoryId": "MLB456045",
-    "reservedAt": "2026-11-23T08:46:45.668Z"
-  },
-  {
-    "itemId": "MLB6142794264",
-    "productKey": "2527dd838b018334",
-    "titleHash": "34d297fdc0d07825",
-    "category": "monitor",
-    "sourceCategoryId": "MLB99245",
-    "reservedAt": "2026-11-23T09:01:42.739Z"
-  },
-  {
-    "itemId": "MLB5784138032",
-    "productKey": "cabbb447af73cacd",
-    "titleHash": "13bc6b92a0023758",
-    "category": "tablet",
-    "sourceCategoryId": "MLB99889",
-    "reservedAt": "2026-11-23T09:16:41.525Z"
-  },
-  {
     "itemId": "MLB7924699146",
     "productKey": "fdc3da5d20d7933d",
     "titleHash": "ae7b17f57e7828e2",
@@ -4798,5 +4766,37 @@
     "category": "outros:tablet-lenovo",
     "sourceCategoryId": "site",
     "reservedAt": "2026-11-30T03:00:43.696Z"
+  },
+  {
+    "itemId": "MLB43292149",
+    "productKey": "241ab9923c5de88d",
+    "titleHash": "3fb6c6da39e8985e",
+    "category": "esporte",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-30T03:15:34.959Z"
+  },
+  {
+    "itemId": "MLB1032847477",
+    "productKey": "d159dcf4d8afbafd",
+    "titleHash": "0736de676ab87b23",
+    "category": "beleza",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-30T03:15:34.959Z"
+  },
+  {
+    "itemId": "MLB50555746",
+    "productKey": "7ab3873ad527c7a7",
+    "titleHash": "85eef03a409796bf",
+    "category": "outros:jogo-de",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-30T03:15:34.960Z"
+  },
+  {
+    "itemId": "MLBU4026822772",
+    "productKey": "a9b7f41af7481c8c",
+    "titleHash": "1f901c6979459387",
+    "category": "tv",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-30T03:15:34.960Z"
   }
 ]
