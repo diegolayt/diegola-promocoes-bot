@@ -1,37 +1,5 @@
 [
   {
-    "itemId": "MLB2654504800",
-    "productKey": "02983e6cebf8fe5d",
-    "titleHash": "29879c6e3f2ebbc5",
-    "category": "cuidado pessoal",
-    "sourceCategoryId": "MLB439347",
-    "reservedAt": "2026-11-23T00:46:44.138Z"
-  },
-  {
-    "itemId": "MLB7764156062",
-    "productKey": "690d29606093b12a",
-    "titleHash": "eff4b6f329165dbf",
-    "category": "fogão",
-    "sourceCategoryId": "MLB1580",
-    "reservedAt": "2026-11-23T01:01:53.220Z"
-  },
-  {
-    "itemId": "MLB4481245767",
-    "productKey": "d7c13b5792513c9a",
-    "titleHash": "76baa199fb0390bb",
-    "category": "streaming",
-    "sourceCategoryId": "MLB133950",
-    "reservedAt": "2026-11-23T01:16:44.365Z"
-  },
-  {
-    "itemId": "MLB4904094632",
-    "productKey": "9ee46f646c4f61c2",
-    "titleHash": "f8b77aa9bf7772c8",
-    "category": "livros",
-    "sourceCategoryId": "MLB437616",
-    "reservedAt": "2026-11-23T01:31:42.682Z"
-  },
-  {
     "itemId": "MLB5326725229",
     "productKey": "bae1653716216553",
     "titleHash": "53a63b533fde190b",
@@ -4798,5 +4766,37 @@
     "category": "outros:mala-de",
     "sourceCategoryId": "site",
     "reservedAt": "2026-11-30T00:15:40.395Z"
+  },
+  {
+    "itemId": "MLB66271625",
+    "productKey": "06651e2562cbb16b",
+    "titleHash": "827ce4bd52859f56",
+    "category": "eletrodoméstico",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-30T00:30:45.498Z"
+  },
+  {
+    "itemId": "MLB62639062",
+    "productKey": "f27415c4da5bb9ae",
+    "titleHash": "7131084be3fdd959",
+    "category": "computador",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-30T00:30:45.498Z"
+  },
+  {
+    "itemId": "MLB63036814",
+    "productKey": "586170da6abacc2c",
+    "titleHash": "9db3ad497b1f6ba2",
+    "category": "tv",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-30T00:30:45.498Z"
+  },
+  {
+    "itemId": "MLBU4391868579",
+    "productKey": "c7f84769380362d6",
+    "titleHash": "6dd2a542f0fd7f26",
+    "category": "outros:relogio-inteligente",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-30T00:30:45.498Z"
   }
 ]
