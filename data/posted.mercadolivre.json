@@ -1,37 +1,5 @@
 [
   {
-    "itemId": "MLB78270054",
-    "productKey": "2e677cb290cc3d44",
-    "titleHash": "1f2cd054d49087d4",
-    "category": "celular",
-    "sourceCategoryId": "site",
-    "reservedAt": "2026-11-29T04:00:48.625Z"
-  },
-  {
-    "itemId": "MLBU3278926817",
-    "productKey": "77bb4971eea352e9",
-    "titleHash": "38fd73838aa70a44",
-    "category": "áudio",
-    "sourceCategoryId": "site",
-    "reservedAt": "2026-11-29T04:00:48.626Z"
-  },
-  {
-    "itemId": "MLBU5528722925",
-    "productKey": "f9fa316218147c93",
-    "titleHash": "54ef0ebf057d940c",
-    "category": "games",
-    "sourceCategoryId": "site",
-    "reservedAt": "2026-11-29T04:00:48.626Z"
-  },
-  {
-    "itemId": "MLBU4355124894",
-    "productKey": "0e3d5496c709c5ac",
-    "titleHash": "21806cf4f8af1601",
-    "category": "outros:oura-ring",
-    "sourceCategoryId": "site",
-    "reservedAt": "2026-11-29T04:00:48.626Z"
-  },
-  {
     "itemId": "MLB50878451",
     "productKey": "58167e7b7b41290b",
     "titleHash": "7549ed13a7d829a8",
@@ -4798,5 +4766,37 @@
     "category": "outros:carregador-portatil",
     "sourceCategoryId": "site",
     "reservedAt": "2026-11-30T17:15:31.908Z"
+  },
+  {
+    "itemId": "MLB45160657",
+    "productKey": "9d501d04b619787b",
+    "titleHash": "60b43647216b307c",
+    "category": "computador",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-30T17:30:48.053Z"
+  },
+  {
+    "itemId": "MLB46220740",
+    "productKey": "549b84a996815459",
+    "titleHash": "86feca71767baaa7",
+    "category": "casa",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-30T17:30:48.053Z"
+  },
+  {
+    "itemId": "MLBU3372327605",
+    "productKey": "05e3f12f558a6752",
+    "titleHash": "0c0c19095ffba6f2",
+    "category": "outros:hub-usb",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-30T17:30:48.053Z"
+  },
+  {
+    "itemId": "MLB39944739",
+    "productKey": "1bcb36cda9f8887a",
+    "titleHash": "c29c9ceb83a5fa8c",
+    "category": "outros:amazon-alexa",
+    "sourceCategoryId": "site",
+    "reservedAt": "2026-11-30T17:30:48.053Z"
   }
 ]
