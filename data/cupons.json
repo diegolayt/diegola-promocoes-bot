@@ -125,18 +125,6 @@
   "link": "https://www.amazon.com.br/megaofertaprime?tag=diegola00-20"
  },
  {
-  "loja": "shopee",
-  "codigo": "4FFN0V3MBR0",
-  "descricao": "R$10 OFF",
-  "regra": "Compras acima de R$ 59 · válido até 30/11 ou enquanto durar",
-  "precoMinimo": 59,
-  "soLista": false,
-  "fim": "2026-12-01T03:00:00Z",
-  "link": null,
-  "auto": "shopee-telegram",
-  "postadoEm": "2026-11-30T14:35:31.000Z"
- },
- {
   "loja": "aliexpress",
   "codigo": "MARCUS95WP",
   "descricao": "R$ 47,03 OFF em Projetores no brasil Projetor Full HD",
@@ -193,17 +181,6 @@
  },
  {
   "loja": "aliexpress",
-  "codigo": "XTEP11211",
-  "descricao": "R$ 18,56 OFF em Tênis de Corrida Masculino XTEP 2000km",
-  "regra": "vale no produto do link · até 30/11",
-  "precoMinimo": 18.56,
-  "soLista": true,
-  "fim": "2026-12-01T02:59:59.000Z",
-  "link": "https://s.click.aliexpress.com/e/_c3jY4uf1",
-  "auto": "aliexpress-hot"
- },
- {
-  "loja": "aliexpress",
   "codigo": "KR1YY6",
   "descricao": "R$ 17,63 OFF em Tênis de Corrida Masculino Li-Ning YUEYING",
   "regra": "vale no produto do link · até 03/12",
@@ -211,17 +188,6 @@
   "soLista": true,
   "fim": "2026-12-03T10:00:00.000Z",
   "link": "https://s.click.aliexpress.com/e/_c3MzsctH",
-  "auto": "aliexpress-hot"
- },
- {
-  "loja": "aliexpress",
-  "codigo": "8BITDOVIPIT",
-  "descricao": "R$ 17,63 OFF em 8BitDo - Novo controlador de jogos",
-  "regra": "vale no produto do link · até 30/11",
-  "precoMinimo": 17.69,
-  "soLista": true,
-  "fim": "2026-12-01T02:59:59.000Z",
-  "link": "https://s.click.aliexpress.com/e/_c4PsobXd",
   "auto": "aliexpress-hot"
  },
  {
@@ -244,6 +210,17 @@
   "soLista": true,
   "fim": "2026-12-03T21:59:59.000Z",
   "link": "https://s.click.aliexpress.com/e/_c3jdcGH9",
+  "auto": "aliexpress-hot"
+ },
+ {
+  "loja": "aliexpress",
+  "codigo": "BR0CYRL7SP3D",
+  "descricao": "R$ 5,88 OFF em A espiga listada ul conduziu a",
+  "regra": "vale no produto do link · até 31/12",
+  "precoMinimo": 5.94,
+  "soLista": true,
+  "fim": "2027-01-01T02:59:59.000Z",
+  "link": "https://s.click.aliexpress.com/e/_c3OuOGiX",
   "auto": "aliexpress-hot"
  }
 ]
