@@ -3,6 +3,7 @@ import { mkdir, readdir, readFile, unlink, writeFile } from "node:fs/promises";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { FONTES } from "./fontes.mjs";
+import { legenda, cupomDaLoja, foraDoPublico } from "./estilo.mjs";
 
 const here = dirname(fileURLToPath(import.meta.url));
 const root = join(here, "..");
@@ -389,23 +390,19 @@ function soldLabel(sales) {
   return sold >= 50 ? `${sold}+ vendidos` : "";
 }
 
+// Estilo único do grupo desde 02/12/2026 (src/estilo.mjs).
 function offerText(offer) {
   const low = Number(offer.priceMin || offer.priceMax || 0);
-  const high = Number(offer.priceMax || 0);
   const discount = Number(offer.priceDiscountRate || 0);
-  let price = high && high !== low ? `A partir de ${money(low)}` : `Por ${money(low)}`;
-  if (discount >= 5 && discount < 100) price = `De ${money(low / (1 - discount / 100))} por ${money(low)} (-${discount}%)`;
+  const precoDe = discount >= 5 && discount < 100 ? low / (1 - discount / 100) : null;
   const rating = Number(offer.ratingStar || 0);
   const proof = [rating >= 4 ? `⭐ ${rating.toFixed(1).replace(".", ",")}` : "", soldLabel(offer.sales), isOfficialShop(offer) ? "✅ Loja oficial" : ""].filter(Boolean).join(" · ");
-  return [
-    `🛍️ ${offer.productName}`,
-    proof,
-    "",
-    `💥 ${price}`,
-    `🛒 Compre aqui 👉 ${offer.offerLink}`,
-    "",
-    "⚠️ Oferta sujeita à alteração de preço e estoque no site.",
-  ].join("\n");
+  const cupom = cupomDaLoja("shopee", low, offer.fonte);
+  return legenda({
+    titulo: offer.productName, preco: low, precoDe, link: offer.offerLink, loja: "shopee",
+    cupom: cupom && { codigo: cupom.codigo, link: cupom.link, texto: cupom.descricao },
+    extras: [proof],
+  });
 }
 
 async function telegram(config, method, body) {
@@ -421,14 +418,15 @@ async function postOffer(config, offer) {
   const base = {
     chat_id: config.TELEGRAM_CHAT_ID,
     caption: offerText(offer),
-    reply_markup: { inline_keyboard: [[{ text: "🛒 Garantir oferta na Shopee", url: offer.offerLink }]] },
+    parse_mode: "HTML",
+    reply_markup: { inline_keyboard: [[{ text: "🛒 Compre aqui na Shopee", url: offer.offerLink }]] },
   };
   if (config.TELEGRAM_MESSAGE_THREAD_ID) base.message_thread_id = Number(config.TELEGRAM_MESSAGE_THREAD_ID);
   if (offer.imageUrl) {
     try { return await telegram(config, "sendPhoto", { ...base, photo: offer.imageUrl }); }
     catch (error) { console.warn(`Foto indisponível; enviando texto: ${error.message}`); }
   }
-  const textBody = { chat_id: base.chat_id, text: base.caption, disable_web_page_preview: false, reply_markup: base.reply_markup };
+  const textBody = { chat_id: base.chat_id, text: base.caption, parse_mode: "HTML", disable_web_page_preview: false, reply_markup: base.reply_markup };
   if (base.message_thread_id) textBody.message_thread_id = base.message_thread_id;
   return telegram(config, "sendMessage", textBody);
 }
@@ -521,6 +519,7 @@ function rejection(offer, source, config, posted, longSeen) {
   if (Number(offer.commissionRate || 0) * 100 < config.minCommission) return "comissão baixa";
   if (source.exige && !source.exige.test(name)) return "fora do público do tópico";
   if (source.evita && source.evita.test(name)) return "fora do público do tópico";
+  if (foraDoPublico(offer.productName)) return "fora do público do grupo";
   // As listas de termos do .env foram feitas para a busca por palavra-chave e
   // barram coisas legítimas aqui (por exemplo "pote" em whey). Na busca por
   // categoria vale só esta lista de produto falso, usado ou perto de vencer.
