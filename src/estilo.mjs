@@ -26,7 +26,7 @@ const TIPOS = [
   [/\bmouse\b/, "🖱️", "mouse"],
   [/\bcontroles?\b|\bgamepad\b|\bjoystick\b|\bdualsense\b|\bvolante\b/, "🎮", "controle"],
   [/\bplaystation\b|\bps[45]\b|\bxbox\b|\bnintendo\b|\bswitch\b|\bconsoles?\b|\bsteam deck\b/, "🎮", "console"],
-  [/\bjogos?\b|\bgames?\b/, "🎮", "games"],
+  [/\bjogos? (para |de )?(ps[345]|playstation|xbox|nintendo|switch|pc)\b|\bgames?\b/, "🎮", "games"],
   [/\bheadsets?\b|\bfones?\b|\bearbuds\b|\bairpods\b|\bheadphones?\b/, "🎧", "fone"],
   [/\bcaixas? de som\b|\bsoundbar\b|\bjbl\b|\bcaixa amplificada\b/, "🔊", "caixadesom"],
   [/\bsmartwatch\b|\brelogio inteligente\b|\bsmartband\b|\bapple watch\b|\bgalaxy watch\b|\bamazfit\b/, "⌚", "smartwatch"],
@@ -53,9 +53,13 @@ const TIPOS = [
   [/\bkindle\b|\becho\b|\balexa\b|\bchromecast\b|\bfire tv\b|\btv box\b/, "📺", "streaming"],
 ];
 
+// Acessório que só cita o aparelho ("forro para geladeira", "suporte de monitor").
+const NAO_E_APARELHO = /^(\d+\/?)*\s*(pcs?|pecas?|kit de )?\s*(jogo de panelas?|panelas?|forros?|organizador|mochila|poltrona|cadeira (de )?(escritorio|jantar)|capa|suporte|pes? |almofada|adesivo|tapete)/;
+
 export function tipoDe(titulo) {
-  const nome = semAcento(titulo).slice(0, 70);
-  const achado = TIPOS.find(([padrao]) => padrao.test(nome));
+  // O tipo vem no começo do título; no fim a loja cita "compatível com ...".
+  const nome = semAcento(titulo).slice(0, 50);
+  const achado = !NAO_E_APARELHO.test(nome) && TIPOS.find(([padrao]) => padrao.test(nome));
   return achado ? { emoji: achado[1], tag: achado[2], doPublico: true } : { emoji: "🔥", tag: "oferta", doPublico: false };
 }
 
