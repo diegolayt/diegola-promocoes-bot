@@ -421,7 +421,9 @@ async function postOffer(config, offer) {
     parse_mode: "HTML",
     reply_markup: { inline_keyboard: [[{ text: "🛒 Compre aqui na Shopee", url: offer.offerLink }]] },
   };
-  if (config.TELEGRAM_MESSAGE_THREAD_ID) base.message_thread_id = Number(config.TELEGRAM_MESSAGE_THREAD_ID);
+  // Desde 02/12/2026 o grupo é um tópico só: o número de tópico antigo dos
+  // workflows é ignorado. Para voltar a usar tópico, defina TOPICO_FORCADO.
+  if (process.env.TOPICO_FORCADO) base.message_thread_id = Number(process.env.TOPICO_FORCADO);
   if (offer.imageUrl) {
     try { return await telegram(config, "sendPhoto", { ...base, photo: offer.imageUrl }); }
     catch (error) { console.warn(`Foto indisponível; enviando texto: ${error.message}`); }
@@ -706,6 +708,12 @@ async function publishReservedOffer(config) {
 
 async function cycle(config) {
   if (await reserveOffer(config)) await publishReservedOffer(config);
+}
+
+// Desligados em 02/12/2026: o grupo virou um tópico só, para público masculino.
+if (["feminino", "mercado"].includes(stateNamespace)) {
+  console.log(`Fluxo "${stateNamespace}" desligado em 02/12/2026; nada a publicar.`);
+  process.exit(0);
 }
 
 const config = await loadConfig();
