@@ -238,7 +238,7 @@ async function telegram(method, payload) {
 // Desde 02/12/2026 o grupo é um tópico só: sem número de tópico, a mensagem
 // cai no chat principal (o tópico antigo "Promoções AliExpress" não recebe mais).
 async function topicId() {
-  return process.env.TELEGRAM_MESSAGE_THREAD_ID ? Number(process.env.TELEGRAM_MESSAGE_THREAD_ID) : undefined;
+  return process.env.TOPICO_FORCADO ? Number(process.env.TOPICO_FORCADO) : undefined;
 }
 
 // Estilo único do grupo (src/estilo.mjs).
@@ -257,6 +257,12 @@ function caption(offer) {
 }
 
 async function publish(dryRun) {
+  // Desde 02/12/2026 o AliExpress é a última opção do grupo: o workflow chama
+  // 4 vezes por rodada (ALI_PASSO 0 a 3), mas só a primeira publica.
+  if (Number(process.env.ALI_PASSO || 0) > 0) {
+    console.log("AliExpress: 1 oferta por rodada; passo extra ignorado.");
+    return;
+  }
   const history = await readJson(statePath, []);
   const seen = new Set(history.map((entry) => entry.id));
   // Cada publicação começa por uma fonte diferente, para o tópico não repetir categoria.
