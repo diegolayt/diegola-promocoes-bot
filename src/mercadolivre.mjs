@@ -513,9 +513,10 @@ function money(value) {
 }
 
 // Desde 02/12/2026 o grupo é um tópico só: sem número de tópico, a mensagem
-// cai no chat principal. Só vai para um tópico se o workflow pedir.
+// cai no chat principal. O TELEGRAM_MESSAGE_THREAD_ID antigo dos workflows é
+// ignorado; para voltar a usar tópico, defina TOPICO_FORCADO.
 function threadId() {
-  const id = Number(process.env.TELEGRAM_MESSAGE_THREAD_ID || 0);
+  const id = Number(process.env.TOPICO_FORCADO || 0);
   return id ? { message_thread_id: id } : {};
 }
 
