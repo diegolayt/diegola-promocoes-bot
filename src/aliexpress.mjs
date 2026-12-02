@@ -8,6 +8,7 @@ import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { createServer } from "node:http";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
+import { legenda, doPublico } from "./estilo.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const dataPath = (name) => join(root, "data", name);
@@ -234,30 +235,25 @@ async function telegram(method, payload) {
   return json.result;
 }
 
-// O tópico é criado na primeira publicação e o número fica guardado no repositório.
+// Desde 02/12/2026 o grupo é um tópico só: sem número de tópico, a mensagem
+// cai no chat principal (o tópico antigo "Promoções AliExpress" não recebe mais).
 async function topicId() {
-  if (process.env.TELEGRAM_MESSAGE_THREAD_ID) return Number(process.env.TELEGRAM_MESSAGE_THREAD_ID);
-  const saved = await readJson(topicPath, null);
-  if (saved?.id) return saved.id;
-  const topic = await telegram("createForumTopic", { chat_id: await env("TELEGRAM_CHAT_ID"), name: "Promoções AliExpress" });
-  await writeJson(topicPath, { id: topic.message_thread_id, criadoEm: new Date().toISOString() });
-  return topic.message_thread_id;
+  return process.env.TELEGRAM_MESSAGE_THREAD_ID ? Number(process.env.TELEGRAM_MESSAGE_THREAD_ID) : undefined;
 }
 
+// Estilo único do grupo (src/estilo.mjs).
 function caption(offer) {
   const off = discount(offer);
-  return [
-    `🔴 <b>${escapeHtml(offer.product_title)}</b>`,
-    "",
-    off ? `De <s>${money(original(offer))}</s> por <b>${money(price(offer))}</b> (${off}% OFF)` : `💥 Por <b>${money(price(offer))}</b>`,
-    `⭐ ${percent(offer.evaluate_rate)}% de avaliações positivas · ${Number(offer.lastest_volume)} vendidos`,
-    ...(offer.doBrasil ? ["🇧🇷 Enviado do Brasil"] : []),
-    ...(offer.cupom ? [`🎟️ Cupom <code>${escapeHtml(offer.cupom.codigo)}</code>: ${money(offer.cupom.valor)} OFF em compras acima de ${money(offer.cupom.minimo)}`] : []),
-    ...(offer.cupom && price(offer) >= offer.cupom.minimo ? [`💰 Com o cupom sai por <b>${money(price(offer) - offer.cupom.valor)}</b>`] : []),
-    `🛒 <a href="${String(offer.promotion_link).replace(/&/g, "&amp;")}">Compre aqui pelo AliExpress</a>`,
-    "",
-    offer.doBrasil ? "⚠️ Preço e estoque podem mudar no site." : "⚠️ Preço e estoque podem mudar. Compra internacional pode ter imposto de importação.",
-  ].join("\n");
+  const comCupom = offer.cupom && price(offer) >= offer.cupom.minimo ? price(offer) - offer.cupom.valor : null;
+  return legenda({
+    titulo: offer.product_title, preco: price(offer), precoDe: off ? original(offer) : null,
+    link: String(offer.promotion_link), loja: "aliexpress", comCupom,
+    cupom: offer.cupom && { codigo: offer.cupom.codigo, texto: `${money(offer.cupom.valor)} OFF acima de ${money(offer.cupom.minimo)}` },
+    extras: [
+      `⭐ ${percent(offer.evaluate_rate)}% de avaliações positivas · ${Number(offer.lastest_volume)} vendidos`,
+      offer.doBrasil ? "🇧🇷 Enviado do Brasil" : "🌎 Compra internacional: pode ter imposto",
+    ],
+  });
 }
 
 async function publish(dryRun) {
@@ -272,7 +268,7 @@ async function publish(dryRun) {
   for (let step = 0; step < FONTES.length && !offer; step++) {
     const source = FONTES[(start + step) % FONTES.length];
     try {
-      offer = (await bestOf(source, 1)).find((candidate) => !seen.has(String(candidate.product_id)));
+      offer = (await bestOf(source, 1)).find((candidate) => !seen.has(String(candidate.product_id)) && doPublico(candidate.product_title));
     } catch (error) {
       console.warn(`${source.nome}: ${error.message}`);
     }
@@ -289,7 +285,7 @@ async function publish(dryRun) {
     parse_mode: "HTML",
     caption: caption(offer),
     photo: offer.product_main_image_url,
-    reply_markup: { inline_keyboard: [[{ text: "🛒 Ver oferta no AliExpress", url: offer.promotion_link }]] },
+    reply_markup: { inline_keyboard: [[{ text: "🛒 Compre aqui no AliExpress", url: offer.promotion_link }]] },
   };
   try {
     await telegram("sendPhoto", payload);
@@ -356,7 +352,7 @@ async function receiveHot() {
 // Oferta em alta ainda válida (coletada há menos de 72h, cupom dentro do prazo) e não publicada.
 async function nextHot(seen, turn) {
   const limit = Date.now() - 72 * 3_600_000;
-  const valid = (await readJson(hotRawPath, [])).filter((offer) => Date.parse(offer.coletadoEm) > limit && !seen.has(String(offer.product_id))
+  const valid = (await readJson(hotRawPath, [])).filter((offer) => Date.parse(offer.coletadoEm) > limit && !seen.has(String(offer.product_id)) && doPublico(offer.product_title)
     && (!offer.cupom || Date.parse(offer.cupom.fim.replace(" ", "T")) > Date.now() + 24 * 3_600_000));
   // A lista vem com produtos parecidos em sequência; saltar pela lista evita repetir o mesmo tipo.
   return valid[(turn * 37) % (valid.length || 1)];
