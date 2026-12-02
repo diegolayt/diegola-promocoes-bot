@@ -126,6 +126,18 @@
  },
  {
   "loja": "shopee",
+  "codigo": "ULT1M0D0D14",
+  "descricao": "R$20 OFF",
+  "regra": "Compras acima de R$ 110 · válido até 02/12 ou enquanto durar",
+  "precoMinimo": 110,
+  "soLista": false,
+  "fim": "2026-12-03T03:00:00Z",
+  "link": null,
+  "auto": "shopee-telegram",
+  "postadoEm": "2026-12-02T20:04:26.000Z"
+ },
+ {
+  "loja": "shopee",
   "codigo": "SU4C0MPR4150FF",
   "descricao": "R$15 OFF",
   "regra": "Compras acima de R$ 79 · válido até 02/12 ou enquanto durar",
