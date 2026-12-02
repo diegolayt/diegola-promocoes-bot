@@ -2,6 +2,7 @@
 import { mkdir, readFile, unlink, writeFile } from "node:fs/promises";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
+import { legenda, doPublico, foraDoPublico } from "./estilo.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const statePath = join(root, "data", "posted.mercadolivre.json");
@@ -397,7 +398,10 @@ async function productsFromSite(history) {
   if (!Array.isArray(ofertas)) throw new Error("arquivo do site inválido");
   const frescas = ofertas.filter((o) => Date.now() - Date.parse(o.precoEm) < SITE_MAX_IDADE_MS);
   const items = frescas
-    .filter((o) => o.link && o.titulo && Number(o.preco) > 0 && !FORA_DO_TELEGRAM.test(o.titulo))
+    .filter((o) => o.link && o.titulo && Number(o.preco) > 0 && !FORA_DO_TELEGRAM.test(o.titulo) && !foraDoPublico(o.titulo))
+    // Público do grupo (02/12/2026): só o que tem tipo conhecido (PC, games,
+    // celular, carro, eletrodoméstico...). Se sobrar pouco, vale o resto.
+    .filter((o, _, todas) => doPublico(o.titulo) || todas.filter((x) => doPublico(x.titulo)).length < 20)
     .map((o) => {
       const link = String(o.link).split("?")[0];
       const id = String(o.id || link).replace(/^ml-/, "");
@@ -508,29 +512,31 @@ function money(value) {
   return Number(value).toLocaleString("pt-BR", { style: "currency", currency: "BRL" });
 }
 
+// Desde 02/12/2026 o grupo é um tópico só: sem número de tópico, a mensagem
+// cai no chat principal. Só vai para um tópico se o workflow pedir.
+function threadId() {
+  const id = Number(process.env.TELEGRAM_MESSAGE_THREAD_ID || 0);
+  return id ? { message_thread_id: id } : {};
+}
+
 async function postToTelegram(item) {
   const link = affiliateUrl(item.permalink);
   const original = Number(item.original_price || 0);
   const price = Number(item.price || 0);
   const discount = original > price ? Math.round((1 - price / original) * 100) : 0;
   const coupon = couponFor(item, await loadCoupons());
-  const lines = [
-    `🟡 <b>${String(item.title).replace(/[&<>]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;" }[c]))}</b>`,
-    "",
-    original > price ? `De <s>${money(original)}</s> por <b>${money(price)}</b>${discount ? ` (${discount}% OFF)` : ""}` : `💥 Por <b>${money(price)}</b>`,
-    item.shipping?.free_shipping ? "🚚 Frete grátis" : "",
-    coupon ? `${TICKET} Cupom <code>${escapeHtml(coupon.codigo)}</code>: ${escapeHtml(coupon.descricao)}` : "",
-    `🛒 <a href="${link.replace(/&/g, "&amp;")}">Compre aqui pelo Mercado Livre</a>`,
-    "",
-    "⚠️ Preço e estoque podem mudar no site.",
-  ].filter((line, index, all) => line || (index && all[index - 1]));
+  // Estilo único do grupo desde 02/12/2026 (src/estilo.mjs).
   const payload = {
     chat_id: required("TELEGRAM_CHAT_ID"),
-    message_thread_id: Number(process.env.TELEGRAM_MESSAGE_THREAD_ID || 960130),
+    ...threadId(),
     parse_mode: "HTML",
-    caption: lines.join("\n"),
+    caption: legenda({
+      titulo: item.title, preco: price, precoDe: original > price ? original : null, link, loja: "mercadolivre",
+      cupom: coupon && { codigo: coupon.codigo, texto: coupon.descricao },
+      extras: [item.shipping?.free_shipping ? "🚚 Frete grátis" : "", item.official_store_id ? "✅ Loja oficial" : ""],
+    }),
     photo: String(item.thumbnail || "").replace(/-I\.(jpg|webp)$/i, "-O.$1"),
-    reply_markup: { inline_keyboard: [[{ text: "🛒 Ver oferta no Mercado Livre", url: link }]] },
+    reply_markup: { inline_keyboard: [[{ text: "🛒 Compre aqui no Mercado Livre", url: link }]] },
   };
   let response = await fetch(`https://api.telegram.org/bot${required("TELEGRAM_BOT_TOKEN")}/sendPhoto`, {
     method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(payload),
@@ -697,7 +703,7 @@ async function postCouponDigest() {
   const text = [`<b>${TICKET} Cupons do Mercado Livre válidos hoje</b>`, "Toque no código para copiar e use no fechamento da compra.", "", blocks.join(NL + NL)].join(NL);
   const response = await fetch(`https://api.telegram.org/bot${required("TELEGRAM_BOT_TOKEN")}/sendMessage`, {
     method: "POST", headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({ chat_id: required("TELEGRAM_CHAT_ID"), message_thread_id: Number(process.env.TELEGRAM_MESSAGE_THREAD_ID || 960130), parse_mode: "HTML", text, disable_web_page_preview: true }),
+    body: JSON.stringify({ chat_id: required("TELEGRAM_CHAT_ID"), ...threadId(), parse_mode: "HTML", text, disable_web_page_preview: true }),
   });
   const json = await response.json();
   if (!response.ok || !json.ok) throw new Error(`Telegram recusou os cupons: ${json.description || response.status}`);
