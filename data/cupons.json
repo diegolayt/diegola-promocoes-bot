@@ -125,6 +125,18 @@
   "link": "https://www.amazon.com.br/megaofertaprime?tag=diegola00-20"
  },
  {
+  "loja": "shopee",
+  "codigo": "3SQU3NT41212",
+  "descricao": "R$150 OFF",
+  "regra": "Compras acima de R$ 999 · válido até 02/12 ou enquanto durar",
+  "precoMinimo": 999,
+  "soLista": false,
+  "fim": "2026-12-03T03:00:00Z",
+  "link": null,
+  "auto": "shopee-telegram",
+  "postadoEm": "2026-12-02T03:02:11.000Z"
+ },
+ {
   "loja": "aliexpress",
   "codigo": "MARCUS95WP",
   "descricao": "R$ 47,03 OFF em Projetores no brasil Projetor Full HD",
