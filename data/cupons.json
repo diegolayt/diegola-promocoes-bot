@@ -126,6 +126,18 @@
  },
  {
   "loja": "shopee",
+  "codigo": "F1MD012124FF",
+  "descricao": "R$10 OFF",
+  "regra": "Compras acima de R$ 59 · válido até 12/12 ou enquanto durar",
+  "precoMinimo": 59,
+  "soLista": false,
+  "fim": "2026-12-13T03:00:00Z",
+  "link": null,
+  "auto": "shopee-telegram",
+  "postadoEm": "2026-12-12T20:00:43.000Z"
+ },
+ {
+  "loja": "shopee",
   "codigo": "3C0N0M1Z4R20",
   "descricao": "R$20 OFF",
   "regra": "Compras acima de R$ 99 · válido até 12/12 ou enquanto durar",
@@ -168,7 +180,7 @@
   "precoMinimo": 170,
   "soLista": false,
   "fim": "2026-12-13T03:00:00Z",
-  "link": "https://s.shopee.com.br/3VmY9QrXMu",
+  "link": "https://s.shopee.com.br/2BHAd6H8rx",
   "auto": "shopee-telegram",
   "postadoEm": "2026-12-12T12:01:06.000Z"
  },
