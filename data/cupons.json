@@ -125,6 +125,18 @@
   "link": "https://www.amazon.com.br/megaofertaprime?tag=diegola00-20"
  },
  {
+  "loja": "shopee",
+  "codigo": "1212D4SH0",
+  "descricao": "R$200 OFF",
+  "regra": "Compras acima de R$ 1200 · válido até 12/12 ou enquanto durar",
+  "precoMinimo": 1200,
+  "soLista": false,
+  "fim": "2026-12-13T03:00:00Z",
+  "link": "https://s.shopee.com.br/4B2Dwpt1rZ",
+  "auto": "shopee-telegram",
+  "postadoEm": "2026-12-12T03:04:19.000Z"
+ },
+ {
   "loja": "aliexpress",
   "codigo": "BRKZ79",
   "descricao": "R$ 18,56 OFF em Webcam 4K EMEET S600, webcam para",
