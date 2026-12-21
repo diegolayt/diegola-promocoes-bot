@@ -23,6 +23,9 @@ const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const STATE = join(root, "data", "radar.json");
 const FILA_ML = join(root, "data", "radar-ml.json");
 const PRONTOS_ML = join(root, "data", "radar-ml-prontos.json");
+// O site (diegola.com.br/promocoes) lê este arquivo: é a vitrine da Amazon e
+// do ML enquanto o navegador do app não abre essas lojas (bloqueadas desde dez/2026).
+const FEED = join(root, "data", "feed.radar.json");
 const DRY = process.argv.includes("--dry-run");
 const FORCAR = process.argv.includes("--force");
 
@@ -289,6 +292,11 @@ const agora = Date.now();
 for (const [k, t] of Object.entries(estado.postados)) if (agora - Date.parse(t) > 7 * 24 * 3600e3) delete estado.postados[k];
 const jaFoi = (k) => estado.postados[k] && agora - Date.parse(estado.postados[k]) < REPETIR_DEPOIS_MS;
 const marcar = (k) => { estado.postados[k] = new Date().toISOString(); };
+const feed = (await lerJson(FEED, [])).filter((o) => agora - Date.parse(o.publicadoEm) < 72 * 3600e3);
+const noSite = ({ chave, loja, titulo, foto, preco, precoDe, link }) => {
+  const quando = new Date().toISOString();
+  feed.unshift({ id: `radar-${chave}`, loja, titulo, imagem: foto || null, preco, precoDe: precoDe || null, link, precoEm: quando, publicadoEm: quando, fonte: "radar" });
+};
 
 const todas = (await Promise.all(CANAIS.map(mensagensDo))).flat().filter((m) => agora - m.data < IDADE_MAX_MS);
 console.log(`Radar: ${todas.length} posts das últimas 2h em ${CANAIS.length} canais.`);
@@ -349,7 +357,7 @@ for (const p of prontos) {
     texto: legenda({ titulo: p.titulo, preco: p.preco, precoDe: p.precoDe, link: p.link, loja: "mercadolivre", cupom: p.cupom && { codigo: p.cupom, texto: p.regraCupom } }),
     foto: p.foto, botao: "🛒 Comprar no Mercado Livre", link: p.link,
   });
-  if (ok) { p.publicado = true; marcar(p.chave); publicados++; }
+  if (ok) { p.publicado = true; marcar(p.chave); publicados++; noSite({ ...p, loja: "mercadolivre" }); }
 }
 // 2) Amazon e Shopee direto.
 for (const [chave, p] of fila) {
@@ -362,7 +370,10 @@ for (const [chave, p] of fila) {
     texto: legenda({ titulo: p.titulo, preco: nosso.preco || p.preco, precoDe: p.precoDe, link: nosso.link, loja: p.loja, cupom: p.cupom && { codigo: p.cupom, texto: p.regraCupom } }),
     foto: nosso.foto || p.foto, botao: `🛒 Comprar ${NA[p.loja]}`, link: nosso.link,
   });
-  if (ok) { marcar(chave); marcar(nosso.chave); publicados++; }
+  if (ok) {
+    marcar(chave); marcar(nosso.chave); publicados++;
+    noSite({ chave: nosso.chave, loja: p.loja, titulo: p.titulo, foto: nosso.foto || p.foto, preco: nosso.preco || p.preco, precoDe: p.precoDe, link: nosso.link });
+  }
 }
 // 3) Cupom mais repetido entre os canais.
 let cuponsPublicados = 0;
@@ -377,5 +388,6 @@ console.log(`Publicados: ${publicados} produto(s), ${cuponsPublicados} cupom(ns)
 if (!DRY) {
   await writeFile(STATE, JSON.stringify(estado, null, 1) + "\n");
   await writeFile(FILA_ML, JSON.stringify(filaMl, null, 1) + "\n");
+  await writeFile(FEED, JSON.stringify(feed.slice(0, 400), null, 1) + "\n");
   if (prontos.length) await writeFile(PRONTOS_ML, JSON.stringify(prontos.filter((p) => !p.publicado && agora - Date.parse(p.prontoEm || p.achadoEm || 0) < 8 * 3600e3), null, 1) + "\n");
 }
