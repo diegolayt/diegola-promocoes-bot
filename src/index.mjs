@@ -697,6 +697,12 @@ async function publishReservedOffer(config) {
     console.log("Nenhuma oferta reservada para publicar.");
     return false;
   }
+  // Reserva feita antes de um filtro novo (ex.: roupa saiu em 21/12/2026) não passa.
+  if (foraDoPublico(pending.offer.productName)) {
+    console.log(`Reserva descartada (fora do público): ${pending.offer.productName}`);
+    await clearPending();
+    return false;
+  }
   await postOffer(config, pending.offer);
   // A publicação no Telegram já aconteceu; uma falha no feed do site não
   // pode derrubar o ciclo nem deixar a reserva presa.
