@@ -268,8 +268,22 @@ async function enviar({ texto, foto, botao, link }) {
   const token = process.env.TELEGRAM_BOT_TOKEN, chat = process.env.TELEGRAM_CHAT_ID;
   const base = { chat_id: chat, parse_mode: "HTML", reply_markup: { inline_keyboard: [[{ text: botao, url: link }]] } };
   if (foto) {
-    const r = await fetch(`https://api.telegram.org/bot${token}/sendPhoto`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ ...base, photo: foto, caption: texto }) });
-    if (r.ok) return true;
+    // A foto do CDN do Telegram (telesco.pe) o próprio Telegram não baixa por URL;
+    // então baixamos aqui e mandamos o arquivo.
+    try {
+      const img = await fetch(foto, { headers: UA, signal: AbortSignal.timeout(15000) });
+      if (img.ok) {
+        const form = new FormData();
+        form.append("chat_id", String(chat));
+        form.append("parse_mode", "HTML");
+        form.append("caption", texto);
+        form.append("reply_markup", JSON.stringify(base.reply_markup));
+        form.append("photo", new Blob([await img.arrayBuffer()], { type: img.headers.get("content-type") || "image/jpeg" }), "oferta.jpg");
+        const r = await fetch(`https://api.telegram.org/bot${token}/sendPhoto`, { method: "POST", body: form });
+        if (r.ok) return true;
+        console.log("Foto recusada:", r.status, (await r.text()).slice(0, 150));
+      }
+    } catch (erro) { console.log("Foto falhou:", erro.message); }
   }
   const r = await fetch(`https://api.telegram.org/bot${token}/sendMessage`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ ...base, text: texto, link_preview_options: { is_disabled: true } }) });
   if (!r.ok) console.log("Telegram recusou:", r.status, (await r.text()).slice(0, 200));
