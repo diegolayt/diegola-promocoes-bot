@@ -1,4 +1,4 @@
-﻿import { createCipheriv, createDecipheriv, createHash, randomBytes } from "node:crypto";
+import { createCipheriv, createDecipheriv, createHash, randomBytes } from "node:crypto";
 import { mkdir, readFile, unlink, writeFile } from "node:fs/promises";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -401,7 +401,8 @@ async function productsFromSite(history) {
     .filter((o) => o.link && o.titulo && Number(o.preco) > 0 && !FORA_DO_TELEGRAM.test(o.titulo) && !foraDoPublico(o.titulo))
     // Público do grupo (02/12/2026): só o que tem tipo conhecido (PC, games,
     // celular, carro, eletrodoméstico...). Se sobrar pouco, vale o resto.
-    .filter((o, _, todas) => doPublico(o.titulo) || todas.filter((x) => doPublico(x.titulo)).length < 20)
+    // 21/12/2026: só o nicho de eletrônicos, sem "resto" quando sobra pouco.
+    .filter((o) => doPublico(o.titulo))
     .map((o) => {
       const link = String(o.link).split("?")[0];
       const id = String(o.id || link).replace(/^ml-/, "");
