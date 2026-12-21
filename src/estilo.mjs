@@ -47,8 +47,17 @@ const TIPOS = [
   [/\bar condicionado\b|\bventilador\b|\bclimatizador\b/, "❄️", "climatizacao"],
   [/\bbarbeador\b|\baparador\b|\bmaquina de (cortar|corte)\b|\bbarba\b/, "🪒", "barba"],
   [/\bperfumes?\b|\bcolonia\b/, "🧴", "perfume"],
-  [/\btenis\b/, "👟", "tenis"],
   [/\bpower ?bank\b|\bcarregador\b|\bbateria portatil\b/, "🔋", "carregador"],
+  [/\bmicrofones?\b/, "🎙️", "microfone"],
+  [/\bring ?light\b|\btripe\b|\bgimbal\b|\bplaca de captura\b/, "📸", "criador"],
+  [/\bpen ?drive\b|\bcartao (de )?memoria\b|\bmicro ?sd\b/, "💾", "armazenamento"],
+  [/\bimpressoras?\b|\bmultifuncional\b/, "🖨️", "impressora"],
+  [/\bnobreak\b|\bestabilizador\b/, "🔌", "energia"],
+  [/\bdrones?\b/, "🚁", "drone"],
+  [/\boculos (de )?(realidade virtual|vr)\b|\bmeta quest\b/, "🥽", "vr"],
+  [/\bvitrola\b|\btoca[- ]discos\b|\bradio\b/, "📻", "som"],
+  [/\bfechadura digital\b|\blampadas? (inteligente|smart|wi-?fi)\b|\btomada inteligente\b|\bcameras? de seguranca\b|\bcamera ip\b/, "🏠", "casainteligente"],
+  [/\bcafeteira\b|\bliquidificador\b|\bpanela eletrica\b|\bsanduicheira\b|\bmixer\b|\bpurificador\b|\bchaleira eletrica\b/, "☕", "eletroportatil"],
   [/\bcamera\b|\bwebcam\b|\bgopro\b/, "📷", "camera"],
   [/\bkindle\b|\becho\b|\balexa\b|\bchromecast\b|\bfire tv\b|\btv box\b/, "📺", "streaming"],
 ];
@@ -65,7 +74,7 @@ export function tipoDe(titulo) {
 
 // O que não é para o grupo, nem em último caso (pedido de 02/12/2026: nada de
 // roupa feminina, maquiagem, mercado e coisinha desnecessária).
-const FORA = /\b(feminin[oa]s?|mulher(es)?|vestidos?|saias?|lingerie|sutia|calcinhas?|biquini|maquiagem|batom|blush|rimel|esmalte|unhas?|cilios|legging|salto|sandalias?|bolsas? feminina|brincos?|colar|pulseira feminina|infantil|bebe|fraldas?|chupeta|mamadeira|boneca|sabao|amaciante|detergente|desinfetante|papel higienico|alvejante|biscoito|bolacha|granola|chocolate|racao|capinha|capa protetora|pelicula)\b/;
+const FORA = /\b(feminin[oa]s?|mulher(es)?|vestidos?|saias?|lingerie|sutia|calcinhas?|biquini|maquiagem|batom|blush|rimel|esmalte|unhas?|cilios|legging|salto|sandalias?|bolsas? feminina|brincos?|colar|pulseira feminina|infantil|bebe|fraldas?|chupeta|mamadeira|boneca|sabao|amaciante|detergente|desinfetante|papel higienico|alvejante|biscoito|bolacha|granola|chocolate|racao|capinha|capa protetora|pelicula|camisas?|camisetas?|regatas?|calcas?|bermudas?|shorts?|jaquetas?|moletons?|casacos?|blusas?|cuecas?|meias?|bones?|mochilas?|chinelos?|tenis|sapatos?|sapatenis|botas?|bolsas?|carteiras? masculina|roupas?|pijamas?|vestuario|cintos?|oculos de sol|brinquedos?|toys|boneco|pelucia|fantasia)\b/;
 
 export function foraDoPublico(titulo) {
   return FORA.test(semAcento(titulo));
@@ -101,6 +110,9 @@ export function cupomDaLoja(loja, preco, fonte = "") {
 }
 
 const NOME_DA_LOJA = { shopee: "Shopee", mercadolivre: "Mercado Livre", aliexpress: "AliExpress", amazon: "Amazon" };
+// Pedido de 21/12/2026: a loja tem que saltar aos olhos, na primeira linha.
+const NA_LOJA = { shopee: "na Shopee", mercadolivre: "no Mercado Livre", amazon: "na Amazon", aliexpress: "no AliExpress" };
+const CABECALHO = { shopee: "🟠 <b>SHOPEE</b>", mercadolivre: "🟡 <b>MERCADO LIVRE</b>", amazon: "⚫ <b>AMAZON</b>", aliexpress: "🔴 <b>ALIEXPRESS</b>" };
 const SITE = "https://diegola.com.br/promocoes/";
 
 // Monta a legenda em HTML (parse_mode HTML no Telegram).
@@ -111,13 +123,13 @@ export function legenda({ titulo, preco, precoDe, link, loja, cupom, comCupom, e
   const linhaPreco = desconto >= 5 && desconto < 95
     ? `🔥 DE <s>${reais(precoDe)}</s> | POR <b>${reais(preco)}</b> (-${desconto}%)`
     : `💵 <b>${reais(preco)}</b>`;
-  const linhas = [`${emoji} <b>${escapeHtml(String(titulo).replace(/\s+/g, " ").trim())}</b>`, "", linhaPreco];
+  const linhas = [CABECALHO[loja] || "🛍️ <b>OFERTA</b>", "", `${emoji} <b>${escapeHtml(String(titulo).replace(/\s+/g, " ").trim())}</b>`, "", linhaPreco];
   if (comCupom) linhas.push(`💰 Com o cupom sai por <b>${reais(comCupom)}</b>`);
   if (cupom?.codigo) linhas.push(`🎟️ Cupom aqui: <code>${escapeHtml(cupom.codigo)}</code>${cupom.texto ? ` (${escapeHtml(cupom.texto)})` : ""}`);
   else if (cupom?.link) linhas.push(`🎟️ <a href="${escapeHtml(cupom.link)}">Cupom aqui</a>${cupom.texto ? ` (${escapeHtml(cupom.texto)})` : ""}`);
   linhas.push(...extras.filter(Boolean));
   // Link curto aparece inteiro, como no modelo; link comprido vira texto clicável.
-  const visivel = link.length <= 45 ? escapeHtml(link) : `abrir no ${NOME_DA_LOJA[loja] || "site"}`;
-  linhas.push("", `🛒 Compre aqui: <a href="${escapeHtml(link)}">${visivel}</a>`, "", `#${tag} #${loja}`, "", `🔔 Mais ofertas: <a href="${SITE}">diegola.com.br/promocoes</a>`);
+  const visivel = link.length <= 45 ? escapeHtml(link) : `abrir ${NA_LOJA[loja] || "no site"}`;
+  linhas.push("", `🛒 Comprar ${NA_LOJA[loja] || "na loja"}: <a href="${escapeHtml(link)}">${visivel}</a>`, "", `#${tag} #${loja}`, "", `🔔 Mais ofertas: <a href="${SITE}">diegola.com.br/promocoes</a>`);
   return linhas.join("\n");
 }
