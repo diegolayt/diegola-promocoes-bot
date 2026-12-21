@@ -127,11 +127,11 @@ async function aliexpressCoupons() {
 
 const current = JSON.parse(await readFile(couponsPath, "utf8"));
 const shopee = await shopeeCoupons();
-const ali = await aliexpressCoupons();
+// 21/12/2026: AliExpress saiu de tudo; os cupons dele são apagados.
+const ali = [];
 console.log(`Shopee (canal do Telegram): ${shopee.length} cupons válidos.`);
-console.log(ali ? `AliExpress (em alta): ${ali.length} cupons válidos.` : "AliExpress: lista em alta não encontrada, mantidos os anteriores.");
 
-const keep = current.filter((c) => c.auto !== "shopee-telegram" && (ali === null || c.auto !== "aliexpress-hot"));
+const keep = current.filter((c) => c.auto !== "shopee-telegram" && c.loja !== "aliexpress");
 const next = [...keep, ...shopee, ...(ali || [])];
 if (DRY) {
   for (const c of [...shopee, ...(ali || [])]) console.log(`- ${c.loja} ${c.codigo}: ${c.descricao} | ${c.regra} | ${c.link}`);
