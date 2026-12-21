@@ -365,6 +365,12 @@ async function nextHot(seen, turn) {
 }
 
 const args = process.argv.slice(2);
+// 21/12/2026: o Diego tirou o AliExpress de tudo (imposto alto, não vende).
+// Os workflows continuam sendo disparados, mas saem aqui sem fazer nada.
+if (args.includes("--publish") || args.includes("--showcase")) {
+  console.log("AliExpress desligado desde 21/12/2026.");
+  process.exit(0);
+}
 if (args.includes("--receive-hot")) await receiveHot();
 else if (args.includes("--showcase")) await buildShowcase();
 else if (args.includes("--publish")) await publish(args.includes("--dry-run"));
