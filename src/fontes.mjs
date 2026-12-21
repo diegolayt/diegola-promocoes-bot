@@ -58,7 +58,6 @@ export const FONTES = {
     { nome: "lavadora_pressao", cat: 101191, min: 250, exige: /\b(lavadora|alta pressao|parafusadeira|furadeira|esmerilhadeira)\b/ },
     { nome: "carro", cat: 102272, min: 40 },
     { nome: "aspirador_carro", cat: 102577, min: 80 },
-    { nome: "tenis", cat: 100064, min: 80, evita: INFANTIL },
     { nome: "relogio", cat: 100574, min: 60, evita: FEMININO },
     { nome: "perfume", cat: 100661, min: 50, exige: MASCULINO },
     { nome: "barbeador", cat: 100877, min: 50 },
