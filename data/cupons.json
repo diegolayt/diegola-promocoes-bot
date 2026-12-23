@@ -123,5 +123,17 @@
   "soLista": true,
   "fim": "2026-10-12T00:00:00-03:00",
   "link": "https://www.amazon.com.br/megaofertaprime?tag=diegola00-20"
+ },
+ {
+  "loja": "shopee",
+  "codigo": "F1N4LD04N0SH0",
+  "descricao": "R$70 OFF",
+  "regra": "Compras acima de R$ 350 · válido até 23/12 ou enquanto durar",
+  "precoMinimo": 350,
+  "soLista": false,
+  "fim": "2026-12-24T03:00:00Z",
+  "link": null,
+  "auto": "shopee-telegram",
+  "postadoEm": "2026-12-23T03:04:21.000Z"
  }
 ]
