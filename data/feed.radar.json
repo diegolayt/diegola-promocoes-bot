@@ -1,5 +1,17 @@
 [
  {
+  "id": "radar-amz:B0H62Z5QWK",
+  "loja": "amazon",
+  "titulo": "TP-Link Tapo C510W Câmera de Segurança Wi-Fi Externa 2K 3MP",
+  "imagem": "https://cdn5.telesco.pe/file/VaW_Gw0izCs4UeZmtWZG9FisdL8CnxuRxpV6YcAENfGmvs317TshcKkI6gjG68HzR6HaJ38Qh6-hqbWfevx0eOGyerjChF_atTdg2ruAH8_XfMsM20_VTdwfo4lxTWK6F8iYfaOZRp3cy12XVnS_tzc_gjwYMQDPSNu0c4Vz9dzzV7qOlE9qj5Mq8L6hGpNa6FHw0inLreHnknlwDuhfA2QbeARwkQIpvMLwLR_H7gu7cLeAKZ1EHfA8KBQ3sxy5nQ0m3aasV4L0ttNtoLJ7aNZwCqxtMjlT-Hw5EE4McZkGP-FmyzwT4NRSwsnO2XMZiOgQwhflB45q0uMyL6OsGw.jpg",
+  "preco": 220,
+  "precoDe": null,
+  "link": "https://www.amazon.com.br/dp/B0H62Z5QWK?tag=diegola00-20",
+  "precoEm": "2026-12-25T17:48:55.710Z",
+  "publicadoEm": "2026-12-25T17:48:55.710Z",
+  "fonte": "radar"
+ },
+ {
   "id": "radar-amz:B0FYJ1RKKP",
   "loja": "amazon",
   "titulo": "Ar Condicionado AIWA Split High Wall High Inverter 12.000 BTUs Frio AWS-AC-12F-EU 220V",
@@ -2385,42 +2397,6 @@
   "link": "https://www.amazon.com.br/dp/B09YMX71JZ?tag=diegola00-20",
   "precoEm": "2026-12-22T18:03:38.912Z",
   "publicadoEm": "2026-12-22T18:03:38.912Z",
-  "fonte": "radar"
- },
- {
-  "id": "radar-amz:B0HH1B7NXW",
-  "loja": "amazon",
-  "titulo": "Robô Aspirador e Passa Pano Kabum! Smart K800",
-  "imagem": "https://cdn1.telesco.pe/file/m48sCAX0ahPFRufRw504YpQlORiaQYMBcgrBmn3kfYumj8UKC5jg6mHYDu10I95N-Iij0tlQ1rVHbWF0A2FKTLRFhnfjP2GqrP-wr1WPaFWsoBvrWVsGk8BiSWX0H6hAg_DvnZXcnuAsiypdZ4EfL-sH-VtMf9HyuCW2CLfPfIrHLal7ea0jIQGmRAI2Y9sabXUk8UXPXubJ-vCZ-TwGWACbeDX8dtCs2pTN-DjW5soP1LGyeigztNS29dwwY6U1oMIuYZtuudYhNgLJydpVamb5GXAfmQKCEyeyq9_T0scN46u_tAxta3y-T_cwHCR2iMHjD5XobWuJEVMCjnt1WQ.jpg",
-  "preco": 849,
-  "precoDe": 1333,
-  "link": "https://www.amazon.com.br/dp/B0HH1B7NXW?tag=diegola00-20",
-  "precoEm": "2026-12-22T17:48:15.201Z",
-  "publicadoEm": "2026-12-22T17:48:15.201Z",
-  "fonte": "radar"
- },
- {
-  "id": "radar-amz:B0GFQ2Z3BM",
-  "loja": "amazon",
-  "titulo": "CONTROLE SEM FIO PLAYSTATION DUALSENSE – REMIX GREEN",
-  "imagem": "https://cdn1.telesco.pe/file/p5fGpqcQaKDb7nzxqtpgTfNMnmU5yUTWbQDmfPFtLO7KvIer-GbsnPZ46bgFflsilF-G9T2us0lkH5trBA90NT2KwXfbdYuz4EOKZLxRMzyNCccEvMYHpChjrsPKg2_03CGrceBvCutxrn3MtxUQjNSUcsmwKPRQoMTkf5jTN8gsYzl48yeUa6W3_QO2SN3Cbsg2i4cMKtc5N6F0_Rw-IE3KL_kVr9WQtABqGbZH0lPmRZsS_rq4WpGtJoMAm4Nnc9AegGKqYtaLEdT_JKIU5fY1njPHi7LmjRnYyZ1plNGeT_6obR35ys93FfIEiVaXdkEhdhg5em03STOYG5ZmlQ.jpg",
-  "preco": 417.57,
-  "precoDe": null,
-  "link": "https://www.amazon.com.br/dp/B0GFQ2Z3BM?tag=diegola00-20",
-  "precoEm": "2026-12-22T17:33:38.359Z",
-  "publicadoEm": "2026-12-22T17:33:38.359Z",
-  "fonte": "radar"
- },
- {
-  "id": "radar-amz:B0DWQK1Q8S",
-  "loja": "amazon",
-  "titulo": "Monitor Gamer Samsung Odyssey G5 27, Resolução QHD",
-  "imagem": "https://cdn1.telesco.pe/file/QwOe0QqlPehIHoPJDWVmvsTn14rrjAXzYuSNHOMzRk79-RfHD_006qgj24SREoGiFlWxKc-mXthImH3-SY5uOXRq-dJy0MpcpHgTJ8Jrv33pmJaPPiEtwviYusdsIRjWYDxfBlxqT1g4FLKfq5c4QMEqLABere7j3HXFVOS51qQwDTO7O7Q6OH3YeRi0caW0GTMaRQALAIYow0cMtqgTwdDPJhaSMY9invKW0HMsAKlEAkzIbOxb2oBZqB3qW00hAe1tH2U47khufp8Yp_3tWao6tSuZgM_nwdHJ0jL9Y7-1WhFuevUCEDwfnJ2xqSRhxVGhJYGaRPvO0kFN_WzW3A.jpg",
-  "preco": 951,
-  "precoDe": null,
-  "link": "https://www.amazon.com.br/dp/B0DWQK1Q8S?tag=diegola00-20",
-  "precoEm": "2026-12-22T17:23:07.762Z",
-  "publicadoEm": "2026-12-22T17:23:07.762Z",
   "fonte": "radar"
  }
 ]
