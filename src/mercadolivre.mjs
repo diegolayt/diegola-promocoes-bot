@@ -3,6 +3,7 @@ import { mkdir, readFile, unlink, writeFile } from "node:fs/promises";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { legenda, doPublico, foraDoPublico } from "./estilo.mjs";
+import { ofertasDoRadar } from "./radar-ml.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const statePath = join(root, "data", "posted.mercadolivre.json");
@@ -20,6 +21,8 @@ const CATEGORY_ROTATION_ITEMS = 12;
 const MAX_API_CALLS = 90;
 // Mesmo volume da Shopee, que publica uma oferta em cada um dos quatro tópicos por rodada.
 const POSTS_PER_RUN = 4;
+// Ofertas que vieram dos grupos: poucas por rodada, para render o dia todo.
+const RADAR_POR_RODADA = 2;
 const MIN_REQUEST_INTERVAL_MS = 750;
 const CATEGORIES_PER_RUN = 4;
 const HIGHLIGHTS_PER_CATEGORY = 3;
@@ -441,6 +444,22 @@ async function selectProducts(history) {
   apiCalls = 0;
   lastApiCallAt = 0;
   const token = await getAccessToken();
+  // 26/12/2026: ofertas dos grupos (radar), com o preço do post e o nosso link.
+  const doRadar = (await ofertasDoRadar((path) => apiGet(token, path), (id) => {
+    const key = fingerprint(id);
+    return history.slice(-ROTATION_ITEMS).some((entry) => sameHash(entry.productKey, key) || entry.itemId === id);
+  })).filter((item) => doPublico(item.title)).map((item) => ({ ...item, rotationCategory: broadCategory(item.title) }));
+  const aprovadas = approvedProducts(doRadar, history, false);
+  if (aprovadas.length) return aprovadas.slice(0, RADAR_POR_RODADA);
+  // O Mercado Livre nega o preço a esta aplicação desde 23/11/2026. Uma consulta
+  // basta para saber se liberou; negado, a rodada termina sem gastar outras 89.
+  try { await apiGet(token, "/products/MLB54982411/items"); }
+  catch (error) {
+    if (/HTTP 403/.test(error.message)) {
+      console.log("Preços ainda negados pelo Mercado Livre; nada novo nos grupos nesta rodada.");
+      return [];
+    }
+  }
   // O ponto de partida avança com o relógio, não com a última publicação.
   // Antes, quando as categorias seguintes à última publicada não tinham nada
   // novo, toda rodada consultava as mesmas e falhava por horas seguidas.
@@ -526,7 +545,7 @@ async function postToTelegram(item) {
   const original = Number(item.original_price || 0);
   const price = Number(item.price || 0);
   const discount = original > price ? Math.round((1 - price / original) * 100) : 0;
-  const coupon = couponFor(item, await loadCoupons());
+  const coupon = item.cupomDoPost ? { codigo: item.cupomDoPost, descricao: "" } : couponFor(item, await loadCoupons());
   // Estilo único do grupo desde 02/12/2026 (src/estilo.mjs).
   const payload = {
     chat_id: required("TELEGRAM_CHAT_ID"),
@@ -593,7 +612,10 @@ async function reserve() {
   }
   const history = await loadHistory();
   const items = await selectProducts(history);
-  if (!items.length) throw new Error("Nenhum produto novo aprovado nesta rodada.");
+  if (!items.length) {
+    console.log("Nenhuma oferta nova nesta rodada.");
+    return false;
+  }
   for (const item of items) {
     history.push({ itemId: item.id, productKey: productKey(item).slice(0, HASH_CHARS), titleHash: fingerprint(normalizedTitle(item.title)).slice(0, HASH_CHARS), category: item.rotationCategory, sourceCategoryId: item.sourceCategoryId || null, reservedAt: new Date().toISOString() });
   }
