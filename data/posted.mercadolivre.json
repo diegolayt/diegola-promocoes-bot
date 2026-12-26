@@ -1,21 +1,5 @@
 [
   {
-    "itemId": "MLB18636583",
-    "productKey": "cfb0fc21ca46c956",
-    "titleHash": "f71e1225a864221d",
-    "category": "casa",
-    "sourceCategoryId": "site",
-    "reservedAt": "2026-11-29T05:45:33.737Z"
-  },
-  {
-    "itemId": "MLB63549012",
-    "productKey": "e783b3bc9462f0ef",
-    "titleHash": "df169728a5f7747a",
-    "category": "esporte",
-    "sourceCategoryId": "site",
-    "reservedAt": "2026-11-29T05:45:33.737Z"
-  },
-  {
     "itemId": "MLBU5948090743",
     "productKey": "40b897b233adf386",
     "titleHash": "a59f38ce6cdc7331",
@@ -4798,5 +4782,21 @@
     "category": "outros:smartwatch-amazfit",
     "sourceCategoryId": "site",
     "reservedAt": "2026-11-30T19:00:50.633Z"
+  },
+  {
+    "itemId": "MLB6072136",
+    "productKey": "180d721553c30ea4",
+    "titleHash": "7cafce639ab2082d",
+    "category": "beleza",
+    "sourceCategoryId": "radar",
+    "reservedAt": "2026-12-26T17:22:38.516Z"
+  },
+  {
+    "itemId": "MLB69628935",
+    "productKey": "d12b3fee3bfe215d",
+    "titleHash": "1ab2b7b4017842de",
+    "category": "celular",
+    "sourceCategoryId": "radar",
+    "reservedAt": "2026-12-26T17:22:38.516Z"
   }
 ]
