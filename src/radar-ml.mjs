@@ -15,6 +15,7 @@ const BUSCAS_POR_RODADA = 12;
 
 // Palavras que mudam o produto: se um lado tem e o outro não, não é o mesmo.
 const MUDA_O_PRODUTO = ["pro", "max", "plus", "ultra", "mini", "lite", "slim", "fe", "ti", "super", "xt", "xtx", "air", "kit", "combo", "buds", "watch", "capa", "pelicula", "suporte", "cabo", "usado", "recondicionado", "seminovo", "controle", "digital", "oled"];
+const CORES = ["preto", "branco", "bege", "azul", "rosa", "verde", "cinza", "vermelho", "prata", "dourado", "roxo", "violeta", "laranja", "amarelo"];
 const ENFEITE = new Set("com para sem por de do da dos das em no na os as um uma ao e o a gamer novo nova original oferta promocao cor preto branco bege azul rosa verde cinza vermelho prata dourado roxo glacial smartphone celular aparelho dual sim desbloqueado ram ios android bluetooth tela hd full nativo prova ip68 edition edicao nacional garantia portatil universal".split(" "));
 
 function normal(texto) {
@@ -51,6 +52,14 @@ export function semelhanca(tituloDoPost, nomeDoCatalogo) {
   if (palavras.length + codigos.length < 2) return null;
   const batem = palavras.filter((p) => pb.has(p)).length / (palavras.length || 1);
   if (batem < (codigos.length ? 0.6 : 0.85)) return null;
+  // Cores diferentes, quando os dois lados dizem a cor, são outro anúncio.
+  const cores = (t) => CORES.filter((c) => t.has(c));
+  if (cores(pa).length && cores(pb).length && !cores(pa).some((c) => pb.has(c))) return null;
+  // Sem código de modelo, o começo do nome também precisa ser o mesmo.
+  if (!codigos.length) {
+    const inicio = b.split(" ").filter((p) => p.length > 2 && !/\d/.test(p) && !ENFEITE.has(p)).slice(0, palavras.length);
+    if (inicio.filter((p) => pa.has(p)).length / (inicio.length || 1) < 0.7) return null;
+  }
   return batem;
 }
 
