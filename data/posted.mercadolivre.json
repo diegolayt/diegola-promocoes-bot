@@ -1,21 +1,5 @@
 [
   {
-    "itemId": "MLB61990794",
-    "productKey": "6125ab4a215a6736",
-    "titleHash": "27a8bdf9ac51190e",
-    "category": "áudio",
-    "sourceCategoryId": "site",
-    "reservedAt": "2026-11-29T06:00:41.532Z"
-  },
-  {
-    "itemId": "MLB33997846",
-    "productKey": "156d7ef7542dbc79",
-    "titleHash": "c22fce82cb66886f",
-    "category": "games",
-    "sourceCategoryId": "site",
-    "reservedAt": "2026-11-29T06:00:41.532Z"
-  },
-  {
     "itemId": "MLB16133534",
     "productKey": "f0e98853bf7b382d",
     "titleHash": "1c03bc116b5ea491",
@@ -4798,5 +4782,21 @@
     "category": "outros:parafusadeira-furadeira",
     "sourceCategoryId": "radar",
     "reservedAt": "2026-12-26T20:45:52.729Z"
+  },
+  {
+    "itemId": "MLB57489948",
+    "productKey": "4da8403653ad3f9a",
+    "titleHash": "3f644395875c5baa",
+    "category": "computador",
+    "sourceCategoryId": "radar",
+    "reservedAt": "2026-12-26T21:01:13.057Z"
+  },
+  {
+    "itemId": "MLB45513356",
+    "productKey": "5c8bd49ac9806222",
+    "titleHash": "1be773a6bc666fbf",
+    "category": "celular",
+    "sourceCategoryId": "radar",
+    "reservedAt": "2026-12-26T21:01:13.057Z"
   }
 ]
