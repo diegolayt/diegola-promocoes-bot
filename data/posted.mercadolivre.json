@@ -1,13 +1,5 @@
 [
   {
-    "itemId": "MLB50567982",
-    "productKey": "b206743831eceab7",
-    "titleHash": "d020e125b68b3075",
-    "category": "celular",
-    "sourceCategoryId": "site",
-    "reservedAt": "2026-11-29T06:00:41.531Z"
-  },
-  {
     "itemId": "MLB61990794",
     "productKey": "6125ab4a215a6736",
     "titleHash": "27a8bdf9ac51190e",
@@ -4798,5 +4790,13 @@
     "category": "outros:shampoo-automotivo",
     "sourceCategoryId": "radar",
     "reservedAt": "2026-12-26T20:16:05.661Z"
+  },
+  {
+    "itemId": "MLB79105879",
+    "productKey": "c628283078f7d97f",
+    "titleHash": "b86b549a0b40eac2",
+    "category": "outros:parafusadeira-furadeira",
+    "sourceCategoryId": "radar",
+    "reservedAt": "2026-12-26T20:45:52.729Z"
   }
 ]
