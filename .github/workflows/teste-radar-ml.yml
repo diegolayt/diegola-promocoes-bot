@@ -55,26 +55,14 @@ jobs:
             console.log(`\n[${r.status}] ${nome} ${path}\n   ${t.slice(0, n)}`);
             try { return r.ok ? JSON.parse(t) : null; } catch { return null; }
           };
-          const { semelhanca } = await import(process.cwd() + "/src/radar-ml.mjs");
+          const { ofertasDoRadar } = await import(process.cwd() + "/src/radar-ml.mjs");
           const get = async (path) => {
-            await new Promise((ok) => setTimeout(ok, 600));
+            await new Promise((ok) => setTimeout(ok, 500));
             const r = await fetch(`https://api.mercadolibre.com${path}`, { headers: { Authorization: `Bearer ${auth.access_token}`, Accept: "application/json" } });
-            const t = await r.text(); let j = null; try { j = JSON.parse(t); } catch {}
-            return { s: r.status, j, t };
+            if (!r.ok) throw new Error(`HTTP ${r.status} ${(await r.text()).slice(0, 200)}`);
+            return r.json();
           };
-          const curto = (o) => JSON.stringify(Object.fromEntries(Object.entries(o || {}).filter(([k]) => !["pictures", "attributes", "main_features", "short_description", "description", "disclaimers"].includes(k)).map(([k, v]) => [k, JSON.stringify(v)?.slice(0, 120)])));
-          for (const [nota, id] of [["INDISPONIVEL", "MLB79297426"], ["INDISPONIVEL", "MLB76949461"], ["A VENDA", "MLB46196451"], ["A VENDA", "MLB69628935"]]) {
-            const p = await get(`/products/${id}`); const h = await get(`/highlights/MLB/product/${id}`);
-            console.log(`\n${nota} ${id}\n  ${curto(p.j)}\n  ranking [${h.s}] ${h.t.slice(0, 200)}`);
-          }
-          const fila = JSON.parse(await readFile("data/radar-ml.json", "utf8"));
-          for (const o of fila) {
-            const q = o.titulo.replace(/R\$.*$/, "").replace(/[^\p{L}\p{N}.,+ -]/gu, " ").slice(0, 90);
-            const b = await get(`/products/search?status=active&site_id=MLB&limit=20&q=${encodeURIComponent(q)}`);
-            const iguais = (b.j?.results || []).filter((x) => semelhanca(o.titulo, x.name) !== null);
-            console.log(`\nPOST ${o.titulo} | ${o.preco} | ${iguais.length} iguais`);
-            for (const x of iguais.slice(0, 8)) { const h = await get(`/highlights/MLB/product/${x.id}`); console.log(`  ${x.id} ranking [${h.s}] ${h.s === 200 ? h.t.slice(0, 120) : ""} ${x.name.slice(0, 70)}`); }
-          }
+          await ofertasDoRadar(get, () => false, true);
           FIM
           node /tmp/teste.mjs
       - name: Guardar o token se foi renovado
