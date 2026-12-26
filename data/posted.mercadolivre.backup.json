@@ -1,21 +1,5 @@
 [
   {
-    "itemId": "MLB16133534",
-    "productKey": "f0e98853bf7b382d",
-    "titleHash": "1c03bc116b5ea491",
-    "category": "outros:gin-london",
-    "sourceCategoryId": "site",
-    "reservedAt": "2026-11-29T06:00:41.532Z"
-  },
-  {
-    "itemId": "MLB64162738",
-    "productKey": "403b323a3aa9cfae",
-    "titleHash": "ded26f615fb4dd99",
-    "category": "computador",
-    "sourceCategoryId": "site",
-    "reservedAt": "2026-11-29T06:15:39.352Z"
-  },
-  {
     "itemId": "MLB67136040",
     "productKey": "beff4cef257732ed",
     "titleHash": "11fa0ab13597eab7",
@@ -4798,5 +4782,21 @@
     "category": "celular",
     "sourceCategoryId": "radar",
     "reservedAt": "2026-12-26T21:01:13.057Z"
+  },
+  {
+    "itemId": "MLB38478684",
+    "productKey": "bcda440658f7a47b",
+    "titleHash": "947f5392912c1eb7",
+    "category": "eletrodoméstico",
+    "sourceCategoryId": "radar",
+    "reservedAt": "2026-12-26T22:16:13.539Z"
+  },
+  {
+    "itemId": "MLB85532842",
+    "productKey": "8203d250c6cfc625",
+    "titleHash": "be6bd510466688cb",
+    "category": "beleza",
+    "sourceCategoryId": "radar",
+    "reservedAt": "2026-12-26T22:16:13.540Z"
   }
 ]
