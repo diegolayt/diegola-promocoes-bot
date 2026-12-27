@@ -1,13 +1,5 @@
 [
   {
-    "itemId": "MLB52106020",
-    "productKey": "d05677f3f13ec4ba",
-    "titleHash": "e36af9b1c3e2ca7c",
-    "category": "outros:tp-link",
-    "sourceCategoryId": "site",
-    "reservedAt": "2026-11-29T07:15:31.277Z"
-  },
-  {
     "itemId": "MLB64486812",
     "productKey": "fbae83d137d56d93",
     "titleHash": "49b0bbd4ccd73ff0",
@@ -4798,5 +4790,13 @@
     "category": "outros:relogio-casio",
     "sourceCategoryId": "radar",
     "reservedAt": "2026-12-27T20:46:21.158Z"
+  },
+  {
+    "itemId": "MLB25646210",
+    "productKey": "2610d5ce9df0ffd0",
+    "titleHash": "8c5600ad8b08771f",
+    "category": "beleza",
+    "sourceCategoryId": "radar",
+    "reservedAt": "2026-12-27T21:31:34.150Z"
   }
 ]
