@@ -1,21 +1,5 @@
 [
   {
-    "itemId": "MLB65269789",
-    "productKey": "67f52b5fb7cb0c3c",
-    "titleHash": "8b7fcc23802a9cb0",
-    "category": "esporte",
-    "sourceCategoryId": "site",
-    "reservedAt": "2026-11-29T06:45:39.184Z"
-  },
-  {
-    "itemId": "MLB18612048",
-    "productKey": "98db0d80607f7fd5",
-    "titleHash": "3bdf564ab23c61c9",
-    "category": "casa",
-    "sourceCategoryId": "site",
-    "reservedAt": "2026-11-29T06:45:39.184Z"
-  },
-  {
     "itemId": "MLB17932362",
     "productKey": "e25c5450ca1ff142",
     "titleHash": "da03768cfb0a586c",
@@ -4798,5 +4782,21 @@
     "category": "outros:relogio-orient",
     "sourceCategoryId": "radar",
     "reservedAt": "2026-12-27T00:01:23.367Z"
+  },
+  {
+    "itemId": "MLB87442312",
+    "productKey": "010ee22351b815fd",
+    "titleHash": "730c5d7b8bde5f23",
+    "category": "computador",
+    "sourceCategoryId": "radar",
+    "reservedAt": "2026-12-27T00:16:02.967Z"
+  },
+  {
+    "itemId": "MLB18283866",
+    "productKey": "950a345984ca2fb7",
+    "titleHash": "984a763a6903eafb",
+    "category": "outros:relogio-casio",
+    "sourceCategoryId": "radar",
+    "reservedAt": "2026-12-27T00:16:02.967Z"
   }
 ]
