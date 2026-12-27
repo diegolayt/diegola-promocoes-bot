@@ -1,21 +1,5 @@
 [
   {
-    "itemId": "MLB24423814",
-    "productKey": "37d8e8025fdb1a8a",
-    "titleHash": "a42c02742b6b839b",
-    "category": "esporte",
-    "sourceCategoryId": "site",
-    "reservedAt": "2026-11-29T07:45:31.654Z"
-  },
-  {
-    "itemId": "MLB46671029",
-    "productKey": "33b92cca0add5d8c",
-    "titleHash": "01d5b0171a4da264",
-    "category": "casa",
-    "sourceCategoryId": "site",
-    "reservedAt": "2026-11-29T07:45:31.654Z"
-  },
-  {
     "itemId": "MLB18917848",
     "productKey": "054275a03db93fc5",
     "titleHash": "0e12b32786c9ebbe",
@@ -4798,5 +4782,21 @@
     "category": "computador",
     "sourceCategoryId": "radar",
     "reservedAt": "2026-12-27T22:45:59.118Z"
+  },
+  {
+    "itemId": "MLB47665660",
+    "productKey": "9c9ebcba9f96abf4",
+    "titleHash": "70f432a94d4672b1",
+    "category": "outros:caixa-termica",
+    "sourceCategoryId": "radar",
+    "reservedAt": "2026-12-27T23:01:28.270Z"
+  },
+  {
+    "itemId": "MLB17371049",
+    "productKey": "e83744dfb605c176",
+    "titleHash": "91b7e2c79272f4b5",
+    "category": "outros:egeo-choc",
+    "sourceCategoryId": "radar",
+    "reservedAt": "2026-12-27T23:01:28.270Z"
   }
 ]
