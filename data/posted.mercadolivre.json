@@ -1,21 +1,5 @@
 [
   {
-    "itemId": "MLB25238701",
-    "productKey": "1cdf7a88b835f85f",
-    "titleHash": "cde611fc82301b09",
-    "category": "outros:torre-de",
-    "sourceCategoryId": "site",
-    "reservedAt": "2026-11-29T06:30:43.034Z"
-  },
-  {
-    "itemId": "MLB24264822",
-    "productKey": "8310112227df8250",
-    "titleHash": "9c3ffa07f0b0398b",
-    "category": "outros:electrolux-jogo",
-    "sourceCategoryId": "site",
-    "reservedAt": "2026-11-29T06:30:43.034Z"
-  },
-  {
     "itemId": "MLB65269789",
     "productKey": "67f52b5fb7cb0c3c",
     "titleHash": "8b7fcc23802a9cb0",
@@ -4798,5 +4782,21 @@
     "category": "outros:relogio-masculino",
     "sourceCategoryId": "radar",
     "reservedAt": "2026-12-26T23:46:09.262Z"
+  },
+  {
+    "itemId": "MLB50716633",
+    "productKey": "97104982833195aa",
+    "titleHash": "4014251aebc353e6",
+    "category": "outros:relogio-masculino",
+    "sourceCategoryId": "radar",
+    "reservedAt": "2026-12-27T00:01:23.367Z"
+  },
+  {
+    "itemId": "MLB17913852",
+    "productKey": "67c8124f8010d4d0",
+    "titleHash": "3acad1ab805f0289",
+    "category": "outros:relogio-orient",
+    "sourceCategoryId": "radar",
+    "reservedAt": "2026-12-27T00:01:23.367Z"
   }
 ]
