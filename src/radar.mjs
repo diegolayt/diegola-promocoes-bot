@@ -237,12 +237,20 @@ async function nossoLink(loja, links, titulo, preco) {
   return null;
 }
 
+// Confere o endereço de verdade: "https://golpe.com/?x=amazon.com.br" contém o nome da loja, mas não é dela.
+function ehDaLoja(url, dominio) {
+  try {
+    const { protocol, hostname } = new URL(url);
+    return /^https?:$/.test(protocol) && (hostname === dominio || hostname.endsWith(`.${dominio}`));
+  } catch { return false; }
+}
+
 async function linkDoCupom(loja, links) {
   if (loja === "mercadolivre") return `https://www.mercadolivre.com.br/cupons?${ML_AFILIADO}`;
   if (loja === "amazon") {
     for (const l of links.slice(0, 2)) {
       const fim = await resolver(l);
-      if (/amazon\.com\.br/.test(fim)) {
+      if (ehDaLoja(fim, "amazon.com.br")) {
         const u = new URL(fim);
         ["tag", "linkCode", "ref_", "ascsubtag", "creative", "camp"].forEach((p) => u.searchParams.delete(p));
         u.searchParams.set("tag", AMAZON_TAG);
@@ -253,7 +261,7 @@ async function linkDoCupom(loja, links) {
   }
   for (const l of links.filter((x) => /shopee|shope\.ee/.test(x)).slice(0, 2)) {
     const fim = await resolver(l);
-    if (/shopee\.com\.br/.test(fim)) {
+    if (ehDaLoja(fim, "shopee.com.br")) {
       const u = new URL(fim);
       const curto = await linkCurtoShopee(`${u.origin}${u.pathname}`);
       if (curto) return curto;
