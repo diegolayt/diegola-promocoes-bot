@@ -1,13 +1,5 @@
 [
   {
-    "itemId": "MLB81041922",
-    "productKey": "7d53aa2db963393e",
-    "titleHash": "2928f0c82fdfef41",
-    "category": "celular",
-    "sourceCategoryId": "site",
-    "reservedAt": "2026-11-29T07:00:45.385Z"
-  },
-  {
     "itemId": "MLBU4395605006",
     "productKey": "9e7f753bea8bb3bf",
     "titleHash": "0a755b0c3104ed08",
@@ -4798,5 +4790,13 @@
     "category": "celular",
     "sourceCategoryId": "radar",
     "reservedAt": "2026-12-27T00:45:54.517Z"
+  },
+  {
+    "itemId": "MLB18571345",
+    "productKey": "cf31f194e5125ea5",
+    "titleHash": "53f465883ca4f30e",
+    "category": "computador",
+    "sourceCategoryId": "radar",
+    "reservedAt": "2026-12-27T01:45:59.500Z"
   }
 ]
