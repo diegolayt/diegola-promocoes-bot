@@ -1,13 +1,5 @@
 [
   {
-    "itemId": "MLBU4288436855",
-    "productKey": "744a87ee10214942",
-    "titleHash": "70716210e1e00f39",
-    "category": "games",
-    "sourceCategoryId": "site",
-    "reservedAt": "2026-11-29T07:00:45.385Z"
-  },
-  {
     "itemId": "MLB26377245",
     "productKey": "102c53ef34dedb67",
     "titleHash": "2092a12aae0b27aa",
@@ -4798,5 +4790,13 @@
     "category": "tv",
     "sourceCategoryId": "radar",
     "reservedAt": "2026-12-27T12:30:58.226Z"
+  },
+  {
+    "itemId": "MLB46056259",
+    "productKey": "6c0323ca8b28669b",
+    "titleHash": "97a7ace570469385",
+    "category": "computador",
+    "sourceCategoryId": "radar",
+    "reservedAt": "2026-12-27T16:16:19.485Z"
   }
 ]
