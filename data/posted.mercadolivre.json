@@ -1,21 +1,5 @@
 [
   {
-    "itemId": "MLB41081742",
-    "productKey": "c8caf8fed2257330",
-    "titleHash": "8b921b4c90074a7a",
-    "category": "tv",
-    "sourceCategoryId": "site",
-    "reservedAt": "2026-11-29T07:15:31.277Z"
-  },
-  {
-    "itemId": "MLB18103733",
-    "productKey": "db65993fd539b32f",
-    "titleHash": "da3c01d4a9745d7d",
-    "category": "beleza",
-    "sourceCategoryId": "site",
-    "reservedAt": "2026-11-29T07:15:31.277Z"
-  },
-  {
     "itemId": "MLB52106020",
     "productKey": "d05677f3f13ec4ba",
     "titleHash": "e36af9b1c3e2ca7c",
@@ -4798,5 +4782,21 @@
     "category": "beleza",
     "sourceCategoryId": "radar",
     "reservedAt": "2026-12-27T20:31:07.297Z"
+  },
+  {
+    "itemId": "MLB62829408",
+    "productKey": "c31a53e1d60ab2ce",
+    "titleHash": "87e796d6f23eeb78",
+    "category": "games",
+    "sourceCategoryId": "radar",
+    "reservedAt": "2026-12-27T20:46:21.158Z"
+  },
+  {
+    "itemId": "MLB19721946",
+    "productKey": "0c50fbe1ab1492a5",
+    "titleHash": "08c42f6b7de828d4",
+    "category": "outros:relogio-casio",
+    "sourceCategoryId": "radar",
+    "reservedAt": "2026-12-27T20:46:21.158Z"
   }
 ]
