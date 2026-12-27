@@ -1,21 +1,5 @@
 [
   {
-    "itemId": "MLB24526733",
-    "productKey": "b0ce19bf6dbfd4e1",
-    "titleHash": "a1079a3ebb9e8427",
-    "category": "outros:esmerilhadeira-bosch",
-    "sourceCategoryId": "site",
-    "reservedAt": "2026-11-29T07:30:44.487Z"
-  },
-  {
-    "itemId": "MLB37439378",
-    "productKey": "11f1f6b2326641a9",
-    "titleHash": "cecd39608b39eece",
-    "category": "outros:carregador-portatil",
-    "sourceCategoryId": "site",
-    "reservedAt": "2026-11-29T07:30:44.487Z"
-  },
-  {
     "itemId": "MLB24423814",
     "productKey": "37d8e8025fdb1a8a",
     "titleHash": "a42c02742b6b839b",
@@ -4798,5 +4782,21 @@
     "category": "computador",
     "sourceCategoryId": "radar",
     "reservedAt": "2026-12-27T22:31:15.511Z"
+  },
+  {
+    "itemId": "MLB84324659",
+    "productKey": "3c5cb411123ea515",
+    "titleHash": "f60bd6641a25c33d",
+    "category": "computador",
+    "sourceCategoryId": "radar",
+    "reservedAt": "2026-12-27T22:45:59.118Z"
+  },
+  {
+    "itemId": "MLB84721396",
+    "productKey": "52e5be9107e1738c",
+    "titleHash": "1fc9c1dccf193ef3",
+    "category": "computador",
+    "sourceCategoryId": "radar",
+    "reservedAt": "2026-12-27T22:45:59.118Z"
   }
 ]
