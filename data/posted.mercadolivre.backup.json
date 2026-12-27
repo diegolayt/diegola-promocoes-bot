@@ -1,21 +1,5 @@
 [
   {
-    "itemId": "MLB64486812",
-    "productKey": "fbae83d137d56d93",
-    "titleHash": "49b0bbd4ccd73ff0",
-    "category": "eletrodoméstico",
-    "sourceCategoryId": "site",
-    "reservedAt": "2026-11-29T07:30:44.486Z"
-  },
-  {
-    "itemId": "MLB18925150",
-    "productKey": "fbf1b7f7e2fe7a2e",
-    "titleHash": "4d5269c883670a13",
-    "category": "outros:tanquinho-lavadora",
-    "sourceCategoryId": "site",
-    "reservedAt": "2026-11-29T07:30:44.487Z"
-  },
-  {
     "itemId": "MLB24526733",
     "productKey": "b0ce19bf6dbfd4e1",
     "titleHash": "a1079a3ebb9e8427",
@@ -4798,5 +4782,21 @@
     "category": "beleza",
     "sourceCategoryId": "radar",
     "reservedAt": "2026-12-27T21:31:34.150Z"
+  },
+  {
+    "itemId": "MLB45737405",
+    "productKey": "9f19e1b2e2f24bc2",
+    "titleHash": "8466f929ae2b235f",
+    "category": "outros:pcyes-frost",
+    "sourceCategoryId": "radar",
+    "reservedAt": "2026-12-27T22:31:15.511Z"
+  },
+  {
+    "itemId": "MLB75910152",
+    "productKey": "9f4407667839a78a",
+    "titleHash": "1710e1df8314a730",
+    "category": "computador",
+    "sourceCategoryId": "radar",
+    "reservedAt": "2026-12-27T22:31:15.511Z"
   }
 ]
