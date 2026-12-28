@@ -1,13 +1,5 @@
 [
   {
-    "itemId": "MLB65952157",
-    "productKey": "e2e9a43093739747",
-    "titleHash": "ca7a30da0487340d",
-    "category": "celular",
-    "sourceCategoryId": "site",
-    "reservedAt": "2026-11-29T09:00:47.648Z"
-  },
-  {
     "itemId": "MLB47714127",
     "productKey": "28a8c3368b1a6193",
     "titleHash": "956d58b74f69c6f0",
@@ -4798,5 +4790,13 @@
     "category": "eletrodoméstico",
     "sourceCategoryId": "radar",
     "reservedAt": "2026-12-28T18:01:14.188Z"
+  },
+  {
+    "itemId": "MLB79093325",
+    "productKey": "1551bf9f32c05b23",
+    "titleHash": "41a02a3933f5017f",
+    "category": "computador",
+    "sourceCategoryId": "radar",
+    "reservedAt": "2026-12-28T18:16:00.724Z"
   }
 ]
