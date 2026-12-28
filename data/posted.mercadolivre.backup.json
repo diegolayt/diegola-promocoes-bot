@@ -1,13 +1,5 @@
 [
   {
-    "itemId": "MLB19109935",
-    "productKey": "113d9604631d6b0d",
-    "titleHash": "02055506bdcf30fc",
-    "category": "outros:esmerilhadeira-bosch",
-    "sourceCategoryId": "site",
-    "reservedAt": "2026-11-29T09:15:35.538Z"
-  },
-  {
     "itemId": "MLB81631115",
     "productKey": "697a14876bf9dace",
     "titleHash": "a46175b4670311fd",
@@ -4798,5 +4790,13 @@
     "category": "computador",
     "sourceCategoryId": "radar",
     "reservedAt": "2026-12-28T23:01:11.348Z"
+  },
+  {
+    "itemId": "MLB75085913",
+    "productKey": "111ae194e8509387",
+    "titleHash": "b63662b1b5d5f84c",
+    "category": "outros:chaleira-eletrica",
+    "sourceCategoryId": "radar",
+    "reservedAt": "2026-12-28T23:16:11.330Z"
   }
 ]
