@@ -1,13 +1,5 @@
 [
   {
-    "itemId": "MLB47714127",
-    "productKey": "28a8c3368b1a6193",
-    "titleHash": "956d58b74f69c6f0",
-    "category": "áudio",
-    "sourceCategoryId": "site",
-    "reservedAt": "2026-11-29T09:00:47.648Z"
-  },
-  {
     "itemId": "MLB68186564",
     "productKey": "63b5fdb78c943922",
     "titleHash": "843be4c08457e021",
@@ -4798,5 +4790,13 @@
     "category": "computador",
     "sourceCategoryId": "radar",
     "reservedAt": "2026-12-28T18:16:00.724Z"
+  },
+  {
+    "itemId": "MLB70514530",
+    "productKey": "9ede02f0539263ce",
+    "titleHash": "dcec262dc44bd147",
+    "category": "celular",
+    "sourceCategoryId": "radar",
+    "reservedAt": "2026-12-28T20:31:05.897Z"
   }
 ]
