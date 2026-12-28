@@ -1,21 +1,5 @@
 [
   {
-    "itemId": "MLBU3790638272",
-    "productKey": "b4941ee459a6a37e",
-    "titleHash": "38117eb2528d21af",
-    "category": "outros:antena-interna",
-    "sourceCategoryId": "site",
-    "reservedAt": "2026-11-29T09:00:47.649Z"
-  },
-  {
-    "itemId": "MLB47137238",
-    "productKey": "a9cae0a28560e7a3",
-    "titleHash": "d81a2f310b80cd21",
-    "category": "computador",
-    "sourceCategoryId": "site",
-    "reservedAt": "2026-11-29T09:15:35.538Z"
-  },
-  {
     "itemId": "MLB19109935",
     "productKey": "113d9604631d6b0d",
     "titleHash": "02055506bdcf30fc",
@@ -4798,5 +4782,21 @@
     "category": "beleza",
     "sourceCategoryId": "radar",
     "reservedAt": "2026-12-28T21:31:07.210Z"
+  },
+  {
+    "itemId": "MLB67409469",
+    "productKey": "057704b61670da31",
+    "titleHash": "4bdc37177aed9d7f",
+    "category": "outros:mini-compressor",
+    "sourceCategoryId": "radar",
+    "reservedAt": "2026-12-28T23:01:11.348Z"
+  },
+  {
+    "itemId": "MLB68571799",
+    "productKey": "92927a372a3e0f9b",
+    "titleHash": "ab04cd53046ee5b2",
+    "category": "computador",
+    "sourceCategoryId": "radar",
+    "reservedAt": "2026-12-28T23:01:11.348Z"
   }
 ]
