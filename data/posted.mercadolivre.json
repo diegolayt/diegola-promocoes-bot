@@ -1,13 +1,5 @@
 [
   {
-    "itemId": "MLB68186564",
-    "productKey": "63b5fdb78c943922",
-    "titleHash": "843be4c08457e021",
-    "category": "games",
-    "sourceCategoryId": "site",
-    "reservedAt": "2026-11-29T09:00:47.648Z"
-  },
-  {
     "itemId": "MLBU3790638272",
     "productKey": "b4941ee459a6a37e",
     "titleHash": "38117eb2528d21af",
@@ -4798,5 +4790,13 @@
     "category": "celular",
     "sourceCategoryId": "radar",
     "reservedAt": "2026-12-28T20:31:05.897Z"
+  },
+  {
+    "itemId": "MLB79265463",
+    "productKey": "9b274315e3d23220",
+    "titleHash": "a75c1d37e7a289ec",
+    "category": "beleza",
+    "sourceCategoryId": "radar",
+    "reservedAt": "2026-12-28T21:31:07.210Z"
   }
 ]
