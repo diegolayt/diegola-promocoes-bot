@@ -1,13 +1,5 @@
 [
   {
-    "itemId": "MLB69751621",
-    "productKey": "331dc2dcba6effb3",
-    "titleHash": "873c84e38e748010",
-    "category": "outros:panela-pressao",
-    "sourceCategoryId": "site",
-    "reservedAt": "2026-11-29T09:15:35.538Z"
-  },
-  {
     "itemId": "MLB51032488",
     "productKey": "12ba1e7daad2e455",
     "titleHash": "308ca2a85e1b8a8a",
@@ -4798,5 +4790,13 @@
     "category": "outros:placa-mae",
     "sourceCategoryId": "radar",
     "reservedAt": "2026-12-29T00:31:16.458Z"
+  },
+  {
+    "itemId": "MLB74723438",
+    "productKey": "1a39a647508b6edc",
+    "titleHash": "a9e80bf075d9b8d7",
+    "category": "eletrodoméstico",
+    "sourceCategoryId": "radar",
+    "reservedAt": "2026-12-29T01:46:07.308Z"
   }
 ]
