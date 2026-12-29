@@ -1,21 +1,5 @@
 [
   {
-    "itemId": "MLB46545138",
-    "productKey": "4f559f36c45b5e01",
-    "titleHash": "43a7caf50363e91c",
-    "category": "outros:gimbal-hohem",
-    "sourceCategoryId": "site",
-    "reservedAt": "2026-11-29T10:45:31.585Z"
-  },
-  {
-    "itemId": "MLB65374941",
-    "productKey": "60a473c09405441a",
-    "titleHash": "65f5710888a7c184",
-    "category": "outros:balanca-bioimpedancia",
-    "sourceCategoryId": "site",
-    "reservedAt": "2026-11-29T10:45:31.585Z"
-  },
-  {
     "itemId": "MLB80693259",
     "productKey": "9605bb4523e19d78",
     "titleHash": "76e60702c39bb647",
@@ -4798,5 +4782,21 @@
     "category": "áudio",
     "sourceCategoryId": "radar",
     "reservedAt": "2026-12-29T23:16:14.696Z"
+  },
+  {
+    "itemId": "MLB53218854",
+    "productKey": "4cb790406983ab2f",
+    "titleHash": "832d4755bd47ff41",
+    "category": "computador",
+    "sourceCategoryId": "radar",
+    "reservedAt": "2026-12-29T23:31:20.669Z"
+  },
+  {
+    "itemId": "MLB41552994",
+    "productKey": "b5ad29d95fd238f3",
+    "titleHash": "ea85bf34ab65059e",
+    "category": "outros:gabinete-gamer",
+    "sourceCategoryId": "radar",
+    "reservedAt": "2026-12-29T23:31:20.669Z"
   }
 ]
