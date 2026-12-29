@@ -1,13 +1,5 @@
 [
   {
-    "itemId": "MLB51032488",
-    "productKey": "12ba1e7daad2e455",
-    "titleHash": "308ca2a85e1b8a8a",
-    "category": "eletrodoméstico",
-    "sourceCategoryId": "site",
-    "reservedAt": "2026-11-29T09:30:41.367Z"
-  },
-  {
     "itemId": "MLB24526996",
     "productKey": "911962bfb47f4879",
     "titleHash": "e7988e9ea23c90fa",
@@ -4798,5 +4790,13 @@
     "category": "eletrodoméstico",
     "sourceCategoryId": "radar",
     "reservedAt": "2026-12-29T01:46:07.308Z"
+  },
+  {
+    "itemId": "MLB19175924",
+    "productKey": "4e3f9834187f2b13",
+    "titleHash": "ae4ff6292a0a280f",
+    "category": "beleza",
+    "sourceCategoryId": "radar",
+    "reservedAt": "2026-12-29T02:16:00.059Z"
   }
 ]
