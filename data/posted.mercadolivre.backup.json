@@ -1,13 +1,5 @@
 [
   {
-    "itemId": "MLB67497060",
-    "productKey": "5bdb8f932e09018c",
-    "titleHash": "7c06836664a41c32",
-    "category": "computador",
-    "sourceCategoryId": "site",
-    "reservedAt": "2026-11-29T10:15:39.319Z"
-  },
-  {
     "itemId": "MLB47561256",
     "productKey": "68f1e90e6a043e35",
     "titleHash": "e6026e1a3529f6c4",
@@ -4798,5 +4790,13 @@
     "category": "beleza",
     "sourceCategoryId": "radar",
     "reservedAt": "2026-12-29T17:46:35.217Z"
+  },
+  {
+    "itemId": "MLB21388227",
+    "productKey": "5c0ccb67012933cd",
+    "titleHash": "47e94ab42b42745b",
+    "category": "computador",
+    "sourceCategoryId": "radar",
+    "reservedAt": "2026-12-29T19:31:18.049Z"
   }
 ]
