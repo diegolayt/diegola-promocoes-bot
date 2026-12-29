@@ -1,21 +1,5 @@
 [
   {
-    "itemId": "MLB65816408",
-    "productKey": "ff421bfc5b7494e9",
-    "titleHash": "99d616055bdb57e7",
-    "category": "outros:smartwatch-huawei",
-    "sourceCategoryId": "site",
-    "reservedAt": "2026-11-29T10:30:35.049Z"
-  },
-  {
-    "itemId": "MLB18995362",
-    "productKey": "8cc259aba70a5307",
-    "titleHash": "bc04da6c1829edc4",
-    "category": "outros:caixa-amplificada",
-    "sourceCategoryId": "site",
-    "reservedAt": "2026-11-29T10:30:35.049Z"
-  },
-  {
     "itemId": "MLB40183187",
     "productKey": "98d7d10c18f77cca",
     "titleHash": "afe5d290c7ae746a",
@@ -4798,5 +4782,21 @@
     "category": "outros:camera-ip",
     "sourceCategoryId": "radar",
     "reservedAt": "2026-12-29T22:01:31.263Z"
+  },
+  {
+    "itemId": "MLB35152824",
+    "productKey": "4843af37ba392f4d",
+    "titleHash": "3d09415984c23593",
+    "category": "outros:placa-de",
+    "sourceCategoryId": "radar",
+    "reservedAt": "2026-12-29T22:16:08.328Z"
+  },
+  {
+    "itemId": "MLB50828816",
+    "productKey": "c770875708d9799e",
+    "titleHash": "180c96bf3a15e6d5",
+    "category": "áudio",
+    "sourceCategoryId": "radar",
+    "reservedAt": "2026-12-29T22:16:08.329Z"
   }
 ]
