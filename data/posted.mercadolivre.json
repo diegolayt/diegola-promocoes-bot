@@ -1,21 +1,5 @@
 [
   {
-    "itemId": "MLB47561256",
-    "productKey": "68f1e90e6a043e35",
-    "titleHash": "e6026e1a3529f6c4",
-    "category": "outros:huawei-matepad",
-    "sourceCategoryId": "site",
-    "reservedAt": "2026-11-29T10:15:39.319Z"
-  },
-  {
-    "itemId": "MLB81504518",
-    "productKey": "49f572f5054b49ec",
-    "titleHash": "efe2d16180d736c3",
-    "category": "tv",
-    "sourceCategoryId": "site",
-    "reservedAt": "2026-11-29T10:15:39.319Z"
-  },
-  {
     "itemId": "MLBU4082651995",
     "productKey": "d78c77ca5a1fae7a",
     "titleHash": "6cd28147ae53d4b0",
@@ -4798,5 +4782,21 @@
     "category": "computador",
     "sourceCategoryId": "radar",
     "reservedAt": "2026-12-29T19:31:18.049Z"
+  },
+  {
+    "itemId": "MLB47137238",
+    "productKey": "a9cae0a28560e7a3",
+    "titleHash": "d81a2f310b80cd21",
+    "category": "computador",
+    "sourceCategoryId": "radar",
+    "reservedAt": "2026-12-29T21:16:11.953Z"
+  },
+  {
+    "itemId": "MLB51435621",
+    "productKey": "9f620b521d231202",
+    "titleHash": "8ebbebef839099e6",
+    "category": "computador",
+    "sourceCategoryId": "radar",
+    "reservedAt": "2026-12-29T21:16:11.953Z"
   }
 ]
