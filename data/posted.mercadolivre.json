@@ -1,13 +1,5 @@
 [
   {
-    "itemId": "MLB74572765",
-    "productKey": "6f6f14500d070d5c",
-    "titleHash": "b29688bd233c9fbf",
-    "category": "outros:cartao-de",
-    "sourceCategoryId": "site",
-    "reservedAt": "2026-11-29T09:45:39.978Z"
-  },
-  {
     "itemId": "MLB69983495",
     "productKey": "3a42958f459e8ada",
     "titleHash": "1d4c393afa799ee5",
@@ -4798,5 +4790,13 @@
     "category": "eletrodoméstico",
     "sourceCategoryId": "radar",
     "reservedAt": "2026-12-29T16:31:30.484Z"
+  },
+  {
+    "itemId": "MLB51857731",
+    "productKey": "712280f75891a2cf",
+    "titleHash": "13525a15668afbff",
+    "category": "áudio",
+    "sourceCategoryId": "radar",
+    "reservedAt": "2026-12-29T17:01:23.575Z"
   }
 ]
