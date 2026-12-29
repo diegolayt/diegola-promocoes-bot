@@ -1,13 +1,5 @@
 [
   {
-    "itemId": "MLB24526996",
-    "productKey": "911962bfb47f4879",
-    "titleHash": "e7988e9ea23c90fa",
-    "category": "outros:mascara-tratamento",
-    "sourceCategoryId": "site",
-    "reservedAt": "2026-11-29T09:30:41.367Z"
-  },
-  {
     "itemId": "MLBU1462047601",
     "productKey": "5aa1374285777e98",
     "titleHash": "9affa2488b46e2a4",
@@ -4798,5 +4790,13 @@
     "category": "beleza",
     "sourceCategoryId": "radar",
     "reservedAt": "2026-12-29T02:16:00.059Z"
+  },
+  {
+    "itemId": "MLB28639601",
+    "productKey": "d3a9b2dcef841193",
+    "titleHash": "41a42a9a173d5635",
+    "category": "outros:pneu-goodyear",
+    "sourceCategoryId": "radar",
+    "reservedAt": "2026-12-29T11:30:59.131Z"
   }
 ]
