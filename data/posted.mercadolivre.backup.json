@@ -1,13 +1,5 @@
 [
   {
-    "itemId": "MLB27790011",
-    "productKey": "fd737aadf4381670",
-    "titleHash": "78730df97f88614d",
-    "category": "outros:relogio-feminino",
-    "sourceCategoryId": "site",
-    "reservedAt": "2026-11-29T10:30:35.049Z"
-  },
-  {
     "itemId": "MLB65816408",
     "productKey": "ff421bfc5b7494e9",
     "titleHash": "99d616055bdb57e7",
@@ -4798,5 +4790,13 @@
     "category": "áudio",
     "sourceCategoryId": "radar",
     "reservedAt": "2026-12-29T21:46:05.760Z"
+  },
+  {
+    "itemId": "MLB38281783",
+    "productKey": "e55a69f570e29522",
+    "titleHash": "c14084cbda69a830",
+    "category": "outros:camera-ip",
+    "sourceCategoryId": "radar",
+    "reservedAt": "2026-12-29T22:01:31.263Z"
   }
 ]
