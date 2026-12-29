@@ -1,13 +1,5 @@
 [
   {
-    "itemId": "MLB81631115",
-    "productKey": "697a14876bf9dace",
-    "titleHash": "a46175b4670311fd",
-    "category": "outros:cabo-dc",
-    "sourceCategoryId": "site",
-    "reservedAt": "2026-11-29T09:15:35.538Z"
-  },
-  {
     "itemId": "MLB69751621",
     "productKey": "331dc2dcba6effb3",
     "titleHash": "873c84e38e748010",
@@ -4798,5 +4790,13 @@
     "category": "outros:chaleira-eletrica",
     "sourceCategoryId": "radar",
     "reservedAt": "2026-12-28T23:16:11.330Z"
+  },
+  {
+    "itemId": "MLB36476927",
+    "productKey": "b9ee45f2c4136d0e",
+    "titleHash": "ae8d97b0516bc2b5",
+    "category": "outros:placa-mae",
+    "sourceCategoryId": "radar",
+    "reservedAt": "2026-12-29T00:31:16.458Z"
   }
 ]
