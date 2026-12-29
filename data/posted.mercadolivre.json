@@ -1,21 +1,5 @@
 [
   {
-    "itemId": "MLBU4082651995",
-    "productKey": "d78c77ca5a1fae7a",
-    "titleHash": "6cd28147ae53d4b0",
-    "category": "outros:relogio-inteligente",
-    "sourceCategoryId": "site",
-    "reservedAt": "2026-11-29T10:15:39.319Z"
-  },
-  {
-    "itemId": "MLB17003267",
-    "productKey": "dffe848960a3da5d",
-    "titleHash": "9d1f0834ce476971",
-    "category": "eletrodoméstico",
-    "sourceCategoryId": "site",
-    "reservedAt": "2026-11-29T10:30:35.049Z"
-  },
-  {
     "itemId": "MLB27790011",
     "productKey": "fd737aadf4381670",
     "titleHash": "78730df97f88614d",
@@ -4798,5 +4782,21 @@
     "category": "computador",
     "sourceCategoryId": "radar",
     "reservedAt": "2026-12-29T21:16:11.953Z"
+  },
+  {
+    "itemId": "MLB19055866",
+    "productKey": "873a360bbc93b276",
+    "titleHash": "f286bb4769ccb2ae",
+    "category": "outros:lava-e",
+    "sourceCategoryId": "radar",
+    "reservedAt": "2026-12-29T21:46:05.760Z"
+  },
+  {
+    "itemId": "MLB73641065",
+    "productKey": "29741b1e32ae26a9",
+    "titleHash": "d7d53dcec21bbff7",
+    "category": "áudio",
+    "sourceCategoryId": "radar",
+    "reservedAt": "2026-12-29T21:46:05.760Z"
   }
 ]
