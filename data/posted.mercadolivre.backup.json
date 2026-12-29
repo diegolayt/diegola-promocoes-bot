@@ -1,21 +1,5 @@
 [
   {
-    "itemId": "MLB67305678",
-    "productKey": "2ffd0b9e413c6e90",
-    "titleHash": "348bd5aae812cfcc",
-    "category": "games",
-    "sourceCategoryId": "site",
-    "reservedAt": "2026-11-29T10:00:41.710Z"
-  },
-  {
-    "itemId": "MLB66266804",
-    "productKey": "64b17a81f3cabfc5",
-    "titleHash": "6b36336b3c8a81d2",
-    "category": "outros:mega-man",
-    "sourceCategoryId": "site",
-    "reservedAt": "2026-11-29T10:00:41.710Z"
-  },
-  {
     "itemId": "MLB67497060",
     "productKey": "5bdb8f932e09018c",
     "titleHash": "7c06836664a41c32",
@@ -4798,5 +4782,21 @@
     "category": "tv",
     "sourceCategoryId": "radar",
     "reservedAt": "2026-12-29T17:31:28.647Z"
+  },
+  {
+    "itemId": "MLB77365894",
+    "productKey": "522853f6fd6ae874",
+    "titleHash": "fc20d67652991489",
+    "category": "outros:chaleira-eletrica",
+    "sourceCategoryId": "radar",
+    "reservedAt": "2026-12-29T17:46:35.216Z"
+  },
+  {
+    "itemId": "MLB19479660",
+    "productKey": "f9ed4a86d59c19ef",
+    "titleHash": "35c24a1a3fb0bd12",
+    "category": "beleza",
+    "sourceCategoryId": "radar",
+    "reservedAt": "2026-12-29T17:46:35.217Z"
   }
 ]
