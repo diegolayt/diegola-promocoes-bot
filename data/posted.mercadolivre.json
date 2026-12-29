@@ -1,21 +1,5 @@
 [
   {
-    "itemId": "MLB40183187",
-    "productKey": "98d7d10c18f77cca",
-    "titleHash": "afe5d290c7ae746a",
-    "category": "esporte",
-    "sourceCategoryId": "site",
-    "reservedAt": "2026-11-29T10:45:31.585Z"
-  },
-  {
-    "itemId": "MLB27946359",
-    "productKey": "2582e84a06cf522c",
-    "titleHash": "abda8896591ac5e3",
-    "category": "outros:natura-kaiak",
-    "sourceCategoryId": "site",
-    "reservedAt": "2026-11-29T10:45:31.585Z"
-  },
-  {
     "itemId": "MLB46545138",
     "productKey": "4f559f36c45b5e01",
     "titleHash": "43a7caf50363e91c",
@@ -4798,5 +4782,21 @@
     "category": "áudio",
     "sourceCategoryId": "radar",
     "reservedAt": "2026-12-29T22:16:08.329Z"
+  },
+  {
+    "itemId": "MLB58534618",
+    "productKey": "58bdcbede8631ca1",
+    "titleHash": "5b7664c670a4e1b1",
+    "category": "computador",
+    "sourceCategoryId": "radar",
+    "reservedAt": "2026-12-29T23:16:14.696Z"
+  },
+  {
+    "itemId": "MLB6417063",
+    "productKey": "d48f7cca282d584a",
+    "titleHash": "f8612e1b9600b0b9",
+    "category": "áudio",
+    "sourceCategoryId": "radar",
+    "reservedAt": "2026-12-29T23:16:14.696Z"
   }
 ]
