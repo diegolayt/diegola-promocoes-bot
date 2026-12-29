@@ -1,21 +1,5 @@
 [
   {
-    "itemId": "MLB27806842",
-    "productKey": "d11f460c33a16b84",
-    "titleHash": "9862bbac17afaf98",
-    "category": "casa",
-    "sourceCategoryId": "site",
-    "reservedAt": "2026-11-29T09:45:39.978Z"
-  },
-  {
-    "itemId": "MLB16033366",
-    "productKey": "a3bdc060022bfc40",
-    "titleHash": "886e233f835bb828",
-    "category": "outros:intelbras-xnb",
-    "sourceCategoryId": "site",
-    "reservedAt": "2026-11-29T09:45:39.978Z"
-  },
-  {
     "itemId": "MLB74572765",
     "productKey": "6f6f14500d070d5c",
     "titleHash": "b29688bd233c9fbf",
@@ -4798,5 +4782,21 @@
     "category": "áudio",
     "sourceCategoryId": "radar",
     "reservedAt": "2026-12-29T15:16:05.040Z"
+  },
+  {
+    "itemId": "MLB40347107",
+    "productKey": "aec0452e56ca4564",
+    "titleHash": "b5db9f16a4cf3a5c",
+    "category": "celular",
+    "sourceCategoryId": "radar",
+    "reservedAt": "2026-12-29T16:31:30.484Z"
+  },
+  {
+    "itemId": "MLB74948452",
+    "productKey": "8129acab742f1377",
+    "titleHash": "4c8a54574287fc74",
+    "category": "eletrodoméstico",
+    "sourceCategoryId": "radar",
+    "reservedAt": "2026-12-29T16:31:30.484Z"
   }
 ]
