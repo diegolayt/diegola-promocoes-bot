@@ -1,21 +1,5 @@
 [
   {
-    "itemId": "MLB69983495",
-    "productKey": "3a42958f459e8ada",
-    "titleHash": "1d4c393afa799ee5",
-    "category": "celular",
-    "sourceCategoryId": "site",
-    "reservedAt": "2026-11-29T10:00:41.710Z"
-  },
-  {
-    "itemId": "MLB71984647",
-    "productKey": "9363df7f066d0f8e",
-    "titleHash": "81f580fddd278e97",
-    "category": "áudio",
-    "sourceCategoryId": "site",
-    "reservedAt": "2026-11-29T10:00:41.710Z"
-  },
-  {
     "itemId": "MLB67305678",
     "productKey": "2ffd0b9e413c6e90",
     "titleHash": "348bd5aae812cfcc",
@@ -4798,5 +4782,21 @@
     "category": "áudio",
     "sourceCategoryId": "radar",
     "reservedAt": "2026-12-29T17:01:23.575Z"
+  },
+  {
+    "itemId": "MLB49270475",
+    "productKey": "3c2b6325dd7a2c16",
+    "titleHash": "59683b5b8863465b",
+    "category": "beleza",
+    "sourceCategoryId": "radar",
+    "reservedAt": "2026-12-29T17:31:28.647Z"
+  },
+  {
+    "itemId": "MLB78851940",
+    "productKey": "b85496033fc72f54",
+    "titleHash": "924c154db2e32b9c",
+    "category": "tv",
+    "sourceCategoryId": "radar",
+    "reservedAt": "2026-12-29T17:31:28.647Z"
   }
 ]
