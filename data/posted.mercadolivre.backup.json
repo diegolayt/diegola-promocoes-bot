@@ -1,13 +1,5 @@
 [
   {
-    "itemId": "MLB69331466",
-    "productKey": "b2fa683b977ac002",
-    "titleHash": "67528dd50d6611ea",
-    "category": "outros:casa-de",
-    "sourceCategoryId": "site",
-    "reservedAt": "2026-11-29T11:30:38.619Z"
-  },
-  {
     "itemId": "MLB19069354",
     "productKey": "edbb51732c323251",
     "titleHash": "7cba6a5b9720c6f0",
@@ -4798,5 +4790,13 @@
     "category": "eletrodoméstico",
     "sourceCategoryId": "radar",
     "reservedAt": "2026-12-30T17:46:11.044Z"
+  },
+  {
+    "itemId": "MLB45617876",
+    "productKey": "8a5cc19f5fa3af1f",
+    "titleHash": "3ec3ade5cbdb1caa",
+    "category": "beleza",
+    "sourceCategoryId": "radar",
+    "reservedAt": "2026-12-30T18:01:06.860Z"
   }
 ]
