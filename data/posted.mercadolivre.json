@@ -1,21 +1,5 @@
 [
   {
-    "itemId": "MLB66785410",
-    "productKey": "43c481c8ca2e2efb",
-    "titleHash": "179e3cb13a63ca5b",
-    "category": "tv",
-    "sourceCategoryId": "site",
-    "reservedAt": "2026-11-29T11:15:31.688Z"
-  },
-  {
-    "itemId": "MLB78857841",
-    "productKey": "ff9bc0d1f81d6b0e",
-    "titleHash": "5b208d6de7b8b829",
-    "category": "outros:cascata-natal",
-    "sourceCategoryId": "site",
-    "reservedAt": "2026-11-29T11:30:38.619Z"
-  },
-  {
     "itemId": "MLB45873105",
     "productKey": "3f092ab547e859e7",
     "titleHash": "b0f01915f16acd76",
@@ -4798,5 +4782,21 @@
     "category": "computador",
     "sourceCategoryId": "radar",
     "reservedAt": "2026-12-30T14:46:10.404Z"
+  },
+  {
+    "itemId": "MLB50743390",
+    "productKey": "dd701e6b81ee327d",
+    "titleHash": "f6ab7f2bdbcdda65",
+    "category": "outros:parafusadeira-e",
+    "sourceCategoryId": "radar",
+    "reservedAt": "2026-12-30T15:31:08.526Z"
+  },
+  {
+    "itemId": "MLB19055869",
+    "productKey": "a70b7c259f26c55a",
+    "titleHash": "e6210a7dcb2a7e66",
+    "category": "outros:lava-e",
+    "sourceCategoryId": "radar",
+    "reservedAt": "2026-12-30T15:31:08.527Z"
   }
 ]
