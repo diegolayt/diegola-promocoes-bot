@@ -1,13 +1,5 @@
 [
   {
-    "itemId": "MLB45873105",
-    "productKey": "3f092ab547e859e7",
-    "titleHash": "b0f01915f16acd76",
-    "category": "eletrodoméstico",
-    "sourceCategoryId": "site",
-    "reservedAt": "2026-11-29T11:30:38.619Z"
-  },
-  {
     "itemId": "MLB69331466",
     "productKey": "b2fa683b977ac002",
     "titleHash": "67528dd50d6611ea",
@@ -4798,5 +4790,13 @@
     "category": "outros:lava-e",
     "sourceCategoryId": "radar",
     "reservedAt": "2026-12-30T15:31:08.527Z"
+  },
+  {
+    "itemId": "MLB44539662",
+    "productKey": "ea64af01cd9dd044",
+    "titleHash": "f809726311cdb328",
+    "category": "eletrodoméstico",
+    "sourceCategoryId": "radar",
+    "reservedAt": "2026-12-30T17:46:11.044Z"
   }
 ]
