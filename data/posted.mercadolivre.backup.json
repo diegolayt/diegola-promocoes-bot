@@ -1,21 +1,5 @@
 [
   {
-    "itemId": "MLB19069354",
-    "productKey": "edbb51732c323251",
-    "titleHash": "7cba6a5b9720c6f0",
-    "category": "casa",
-    "sourceCategoryId": "site",
-    "reservedAt": "2026-11-29T11:30:38.619Z"
-  },
-  {
-    "itemId": "MLB34219371",
-    "productKey": "2ba7a603046c32ab",
-    "titleHash": "e8ed37b66090adca",
-    "category": "esporte",
-    "sourceCategoryId": "site",
-    "reservedAt": "2026-11-29T11:45:38.688Z"
-  },
-  {
     "itemId": "MLB69595570",
     "productKey": "b9f79198f2c28db5",
     "titleHash": "7603a7351a46504f",
@@ -4798,5 +4782,21 @@
     "category": "beleza",
     "sourceCategoryId": "radar",
     "reservedAt": "2026-12-30T18:01:06.860Z"
+  },
+  {
+    "itemId": "MLB61455819",
+    "productKey": "7e5eeb5fc2da9a55",
+    "titleHash": "6ab4b45d11833727",
+    "category": "computador",
+    "sourceCategoryId": "radar",
+    "reservedAt": "2026-12-30T20:01:00.354Z"
+  },
+  {
+    "itemId": "MLB65693439",
+    "productKey": "16905b292e896335",
+    "titleHash": "0d48402755f1af50",
+    "category": "eletrodoméstico",
+    "sourceCategoryId": "radar",
+    "reservedAt": "2026-12-30T20:01:00.354Z"
   }
 ]
