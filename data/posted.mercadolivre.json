@@ -1,21 +1,5 @@
 [
   {
-    "itemId": "MLB72197495",
-    "productKey": "760a3477bc3d8155",
-    "titleHash": "8fb8b6f97147dd27",
-    "category": "celular",
-    "sourceCategoryId": "site",
-    "reservedAt": "2026-11-29T12:00:51.555Z"
-  },
-  {
-    "itemId": "MLBU4971654346",
-    "productKey": "a7af4a5f86bac3dd",
-    "titleHash": "5eaf80671b6cde2d",
-    "category": "áudio",
-    "sourceCategoryId": "site",
-    "reservedAt": "2026-11-29T12:00:51.556Z"
-  },
-  {
     "itemId": "MLBU1753030241",
     "productKey": "ee5eabd5019cf373",
     "titleHash": "08a914f88961850f",
@@ -4798,5 +4782,21 @@
     "category": "beleza",
     "sourceCategoryId": "radar",
     "reservedAt": "2026-12-30T21:46:00.779Z"
+  },
+  {
+    "itemId": "MLB64716197",
+    "productKey": "b3c403b7e931c9b7",
+    "titleHash": "1e4872b71e133c97",
+    "category": "beleza",
+    "sourceCategoryId": "radar",
+    "reservedAt": "2026-12-30T23:46:07.021Z"
+  },
+  {
+    "itemId": "MLB68421323",
+    "productKey": "baba110e366dbb43",
+    "titleHash": "e564f8f25d50fd0f",
+    "category": "outros:parafusadeira-furadeira",
+    "sourceCategoryId": "radar",
+    "reservedAt": "2026-12-30T23:46:07.021Z"
   }
 ]
