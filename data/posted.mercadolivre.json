@@ -1,21 +1,5 @@
 [
   {
-    "itemId": "MLB42164745",
-    "productKey": "14eebcc92b2f2131",
-    "titleHash": "9e0ab8a463f5f9e1",
-    "category": "computador",
-    "sourceCategoryId": "site",
-    "reservedAt": "2026-11-29T11:15:31.687Z"
-  },
-  {
-    "itemId": "MLBU5921794055",
-    "productKey": "7910a67fc09a7508",
-    "titleHash": "7754af0a6da02d5d",
-    "category": "outros:tablet-infantil",
-    "sourceCategoryId": "site",
-    "reservedAt": "2026-11-29T11:15:31.688Z"
-  },
-  {
     "itemId": "MLB79208335",
     "productKey": "5132aa3362d1b9ed",
     "titleHash": "9395477e0030884a",
@@ -4798,5 +4782,21 @@
     "category": "outros:placa-mae",
     "sourceCategoryId": "radar",
     "reservedAt": "2026-12-30T13:45:57.317Z"
+  },
+  {
+    "itemId": "MLB79297426",
+    "productKey": "45200e30d08f760f",
+    "titleHash": "8ab31a2230c749d6",
+    "category": "outros:processador-amd",
+    "sourceCategoryId": "radar",
+    "reservedAt": "2026-12-30T14:31:21.484Z"
+  },
+  {
+    "itemId": "MLB81585262",
+    "productKey": "275d73cb530dd42b",
+    "titleHash": "806c78c3f78505ff",
+    "category": "outros:de-fundo",
+    "sourceCategoryId": "radar",
+    "reservedAt": "2026-12-30T14:31:21.484Z"
   }
 ]
