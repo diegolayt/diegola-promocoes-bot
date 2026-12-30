@@ -1,21 +1,5 @@
 [
   {
-    "itemId": "MLB79642176",
-    "productKey": "2f3d28d3a74997c9",
-    "titleHash": "199e44897cf12ac0",
-    "category": "outros:tablet-zeeno",
-    "sourceCategoryId": "site",
-    "reservedAt": "2026-11-29T11:45:38.688Z"
-  },
-  {
-    "itemId": "MLB80793397",
-    "productKey": "62791042b5ebca24",
-    "titleHash": "c16a66a3b3db3ebb",
-    "category": "outros:cabo-baseus",
-    "sourceCategoryId": "site",
-    "reservedAt": "2026-11-29T11:45:38.688Z"
-  },
-  {
     "itemId": "MLB72197495",
     "productKey": "760a3477bc3d8155",
     "titleHash": "8fb8b6f97147dd27",
@@ -4798,5 +4782,21 @@
     "category": "outros:ssd-m",
     "sourceCategoryId": "radar",
     "reservedAt": "2026-12-30T21:30:58.692Z"
+  },
+  {
+    "itemId": "MLB36213556",
+    "productKey": "478f2b09f651deaa",
+    "titleHash": "df9d583b1f040d7e",
+    "category": "outros:roteador-huawei",
+    "sourceCategoryId": "radar",
+    "reservedAt": "2026-12-30T21:46:00.779Z"
+  },
+  {
+    "itemId": "MLB24558070",
+    "productKey": "227e236343942af4",
+    "titleHash": "cd1a38ab913bdb01",
+    "category": "beleza",
+    "sourceCategoryId": "radar",
+    "reservedAt": "2026-12-30T21:46:00.779Z"
   }
 ]
