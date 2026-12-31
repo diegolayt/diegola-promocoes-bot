@@ -1,13 +1,5 @@
 [
   {
-    "itemId": "MLB18308495",
-    "productKey": "22b57f7ea0eb8bec",
-    "titleHash": "a4799926f8d9a4cb",
-    "category": "outros:espumante-brasileiro",
-    "sourceCategoryId": "site",
-    "reservedAt": "2026-11-29T12:45:42.608Z"
-  },
-  {
     "itemId": "MLB48692416",
     "productKey": "fbc872cc19f2a582",
     "titleHash": "7fba5a2b7c1657cf",
@@ -4798,5 +4790,13 @@
     "category": "celular",
     "sourceCategoryId": "radar",
     "reservedAt": "2026-12-31T18:01:11.318Z"
+  },
+  {
+    "itemId": "MLB63031515",
+    "productKey": "84d2883bc1225065",
+    "titleHash": "374d130422826220",
+    "category": "outros:relogio-seculus",
+    "sourceCategoryId": "radar",
+    "reservedAt": "2026-12-31T18:45:58.800Z"
   }
 ]
