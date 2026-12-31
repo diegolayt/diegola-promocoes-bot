@@ -1,13 +1,5 @@
 [
   {
-    "itemId": "MLBU4757035513",
-    "productKey": "57b7f0d058161c7b",
-    "titleHash": "db90dde2f072b1ee",
-    "category": "outros:tela-de",
-    "sourceCategoryId": "site",
-    "reservedAt": "2026-11-29T12:45:42.608Z"
-  },
-  {
     "itemId": "MLBU5570752958",
     "productKey": "3b0b568572a77fbb",
     "titleHash": "5998f3b0ba30574c",
@@ -4798,5 +4790,13 @@
     "category": "outros:relogio-technos",
     "sourceCategoryId": "radar",
     "reservedAt": "2026-12-31T16:46:20.418Z"
+  },
+  {
+    "itemId": "MLB38580480",
+    "productKey": "c832f82c2e0bbfd2",
+    "titleHash": "dd94e28612954f7f",
+    "category": "beleza",
+    "sourceCategoryId": "radar",
+    "reservedAt": "2026-12-31T17:31:01.599Z"
   }
 ]
