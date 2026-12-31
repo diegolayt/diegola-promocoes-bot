@@ -1,13 +1,5 @@
 [
   {
-    "itemId": "MLBU3485980305",
-    "productKey": "20523770ec2e3aa3",
-    "titleHash": "c7bbc0e2e9618973",
-    "category": "outros:suporte-fixo",
-    "sourceCategoryId": "site",
-    "reservedAt": "2026-11-29T12:15:35.018Z"
-  },
-  {
     "itemId": "MLB52868715",
     "productKey": "30428afb79b31575",
     "titleHash": "64c4bc9f4147c80a",
@@ -4798,5 +4790,13 @@
     "category": "outros:relogio-orient",
     "sourceCategoryId": "radar",
     "reservedAt": "2026-12-31T12:00:58.474Z"
+  },
+  {
+    "itemId": "MLB65460379",
+    "productKey": "4974e75c6eb81579",
+    "titleHash": "5ca55b2a989e30d7",
+    "category": "computador",
+    "sourceCategoryId": "radar",
+    "reservedAt": "2026-12-31T12:31:02.112Z"
   }
 ]
