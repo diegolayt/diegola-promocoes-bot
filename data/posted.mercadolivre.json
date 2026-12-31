@@ -1,21 +1,5 @@
 [
   {
-    "itemId": "MLB48692416",
-    "productKey": "fbc872cc19f2a582",
-    "titleHash": "7fba5a2b7c1657cf",
-    "category": "celular",
-    "sourceCategoryId": "site",
-    "reservedAt": "2026-11-29T13:00:48.465Z"
-  },
-  {
-    "itemId": "MLB53658747",
-    "productKey": "1302c0898d04dfc2",
-    "titleHash": "1753d25e0bf22cac",
-    "category": "áudio",
-    "sourceCategoryId": "site",
-    "reservedAt": "2026-11-29T13:00:48.465Z"
-  },
-  {
     "itemId": "MLB19620491",
     "productKey": "511fc15d93907ab0",
     "titleHash": "29765379176ba821",
@@ -4798,5 +4782,21 @@
     "category": "outros:relogio-seculus",
     "sourceCategoryId": "radar",
     "reservedAt": "2026-12-31T18:45:58.800Z"
+  },
+  {
+    "itemId": "MLB74197053",
+    "productKey": "6fb1ebeb51d55f26",
+    "titleHash": "86059d684e6c5487",
+    "category": "outros:relogio-de",
+    "sourceCategoryId": "radar",
+    "reservedAt": "2026-12-31T19:31:02.140Z"
+  },
+  {
+    "itemId": "MLB68626819",
+    "productKey": "52517885b5276905",
+    "titleHash": "e21e902d99ee30f0",
+    "category": "outros:relogio-de",
+    "sourceCategoryId": "radar",
+    "reservedAt": "2026-12-31T19:31:02.140Z"
   }
 ]
