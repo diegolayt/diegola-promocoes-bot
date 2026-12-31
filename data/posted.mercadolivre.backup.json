@@ -1,13 +1,5 @@
 [
   {
-    "itemId": "MLB15755061",
-    "productKey": "bb34fd4032fe4c30",
-    "titleHash": "2466103dbef6a00b",
-    "category": "computador",
-    "sourceCategoryId": "site",
-    "reservedAt": "2026-11-29T13:15:30.209Z"
-  },
-  {
     "itemId": "MLB64206554",
     "productKey": "ccac054018f89d7d",
     "titleHash": "7eab011910f0bb9d",
@@ -4798,5 +4790,13 @@
     "category": "outros:furadeira-parafusadeira",
     "sourceCategoryId": "radar",
     "reservedAt": "2026-12-31T21:31:14.677Z"
+  },
+  {
+    "itemId": "MLB85062898",
+    "productKey": "4be32058d7dd9d7d",
+    "titleHash": "355cfb90ba0c62d9",
+    "category": "outros:chave-de",
+    "sourceCategoryId": "radar",
+    "reservedAt": "2026-12-31T21:46:02.944Z"
   }
 ]
