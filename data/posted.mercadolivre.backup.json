@@ -1,13 +1,5 @@
 [
   {
-    "itemId": "MLBU5570752958",
-    "productKey": "3b0b568572a77fbb",
-    "titleHash": "5998f3b0ba30574c",
-    "category": "outros:refil-filamento",
-    "sourceCategoryId": "site",
-    "reservedAt": "2026-11-29T12:45:42.608Z"
-  },
-  {
     "itemId": "MLB18308495",
     "productKey": "22b57f7ea0eb8bec",
     "titleHash": "a4799926f8d9a4cb",
@@ -4798,5 +4790,13 @@
     "category": "beleza",
     "sourceCategoryId": "radar",
     "reservedAt": "2026-12-31T17:31:01.599Z"
+  },
+  {
+    "itemId": "MLB55254425",
+    "productKey": "0215df961b4f034f",
+    "titleHash": "36267ebec8c3568d",
+    "category": "celular",
+    "sourceCategoryId": "radar",
+    "reservedAt": "2026-12-31T18:01:11.318Z"
   }
 ]
