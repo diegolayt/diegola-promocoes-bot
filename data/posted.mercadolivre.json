@@ -1,21 +1,5 @@
 [
   {
-    "itemId": "MLB57794144",
-    "productKey": "35f173b2e5417a13",
-    "titleHash": "2daf7282a09f2ec3",
-    "category": "outros:smartwatch-zw01",
-    "sourceCategoryId": "site",
-    "reservedAt": "2026-11-29T12:30:46.151Z"
-  },
-  {
-    "itemId": "MLB78083127",
-    "productKey": "fc97b04337f5dcb9",
-    "titleHash": "dad9112ed161e16d",
-    "category": "esporte",
-    "sourceCategoryId": "site",
-    "reservedAt": "2026-11-29T12:45:42.608Z"
-  },
-  {
     "itemId": "MLBU4757035513",
     "productKey": "57b7f0d058161c7b",
     "titleHash": "db90dde2f072b1ee",
@@ -4798,5 +4782,21 @@
     "category": "computador",
     "sourceCategoryId": "radar",
     "reservedAt": "2026-12-31T16:15:48.253Z"
+  },
+  {
+    "itemId": "MLB36980349",
+    "productKey": "68e0f823a1634d81",
+    "titleHash": "cf44389c4ec4872e",
+    "category": "outros:carregador-portatil",
+    "sourceCategoryId": "radar",
+    "reservedAt": "2026-12-31T16:46:20.418Z"
+  },
+  {
+    "itemId": "MLB19925056",
+    "productKey": "1e70d1679f5708c5",
+    "titleHash": "16c43052627d7f15",
+    "category": "outros:relogio-technos",
+    "sourceCategoryId": "radar",
+    "reservedAt": "2026-12-31T16:46:20.418Z"
   }
 ]
