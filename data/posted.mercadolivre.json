@@ -1,13 +1,5 @@
 [
   {
-    "itemId": "MLB75001430",
-    "productKey": "dadc1ee16bdd2767",
-    "titleHash": "07a7799fec781912",
-    "category": "tv",
-    "sourceCategoryId": "site",
-    "reservedAt": "2026-11-29T12:15:35.018Z"
-  },
-  {
     "itemId": "MLB29099771",
     "productKey": "0d87c230c559c4f5",
     "titleHash": "52caf112158cd87d",
@@ -4798,5 +4790,13 @@
     "category": "eletrodoméstico",
     "sourceCategoryId": "radar",
     "reservedAt": "2026-12-31T01:31:09.225Z"
+  },
+  {
+    "itemId": "MLB16089964",
+    "productKey": "213c2a40a42d4079",
+    "titleHash": "5a9954fea2a64c53",
+    "category": "outros:micro-ondas",
+    "sourceCategoryId": "radar",
+    "reservedAt": "2026-12-31T02:01:23.957Z"
   }
 ]
