@@ -1,13 +1,5 @@
 [
   {
-    "itemId": "MLBU3427208932",
-    "productKey": "cd141a3defe2672a",
-    "titleHash": "c28cd4da341d9379",
-    "category": "computador",
-    "sourceCategoryId": "site",
-    "reservedAt": "2026-11-29T12:15:35.018Z"
-  },
-  {
     "itemId": "MLB75001430",
     "productKey": "dadc1ee16bdd2767",
     "titleHash": "07a7799fec781912",
@@ -4798,5 +4790,13 @@
     "category": "outros:fogao-star",
     "sourceCategoryId": "radar",
     "reservedAt": "2026-12-31T01:16:10.557Z"
+  },
+  {
+    "itemId": "MLB77725252",
+    "productKey": "fe7bdfa5a7185f74",
+    "titleHash": "db016e79104b6d21",
+    "category": "eletrodoméstico",
+    "sourceCategoryId": "radar",
+    "reservedAt": "2026-12-31T01:31:09.225Z"
   }
 ]
