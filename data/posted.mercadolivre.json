@@ -1,13 +1,5 @@
 [
   {
-    "itemId": "MLB67841910",
-    "productKey": "231d000e6644e60b",
-    "titleHash": "6ef174c173ace409",
-    "category": "outros:maquina-de",
-    "sourceCategoryId": "site",
-    "reservedAt": "2026-11-29T13:15:30.209Z"
-  },
-  {
     "itemId": "MLB66128451",
     "productKey": "2c05ad29d963968c",
     "titleHash": "26447a25bca334e9",
@@ -4798,5 +4790,13 @@
     "category": "beleza",
     "sourceCategoryId": "radar",
     "reservedAt": "2026-12-31T22:16:07.647Z"
+  },
+  {
+    "itemId": "MLB39936557",
+    "productKey": "bfd6728ad1b171f9",
+    "titleHash": "181b50122314a076",
+    "category": "computador",
+    "sourceCategoryId": "radar",
+    "reservedAt": "2027-01-01T19:16:06.205Z"
   }
 ]
