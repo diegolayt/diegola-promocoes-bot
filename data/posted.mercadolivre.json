@@ -1,13 +1,5 @@
 [
   {
-    "itemId": "MLB66128451",
-    "productKey": "2c05ad29d963968c",
-    "titleHash": "26447a25bca334e9",
-    "category": "eletrodoméstico",
-    "sourceCategoryId": "site",
-    "reservedAt": "2026-11-29T13:30:43.803Z"
-  },
-  {
     "itemId": "MLB52429969",
     "productKey": "9e375add62a12428",
     "titleHash": "c7e8a9321b1a39f8",
@@ -4798,5 +4790,13 @@
     "category": "computador",
     "sourceCategoryId": "radar",
     "reservedAt": "2027-01-01T19:16:06.205Z"
+  },
+  {
+    "itemId": "MLB20875012",
+    "productKey": "05dede5efb8f8a17",
+    "titleHash": "77aefb69beec1f0e",
+    "category": "beleza",
+    "sourceCategoryId": "radar",
+    "reservedAt": "2027-01-01T21:01:14.028Z"
   }
 ]
