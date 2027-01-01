@@ -126,6 +126,18 @@
  },
  {
   "loja": "shopee",
+  "codigo": "AFF2027N4SH0",
+  "descricao": "R$5 OFF",
+  "regra": "Compras acima de R$ 25 · válido até 01/01 ou enquanto durar",
+  "precoMinimo": 25,
+  "soLista": false,
+  "fim": "2027-01-02T03:00:00Z",
+  "link": null,
+  "auto": "shopee-telegram",
+  "postadoEm": "2027-01-01T15:01:44.000Z"
+ },
+ {
+  "loja": "shopee",
   "codigo": "3N0N0V0AFF",
   "descricao": "R$35 OFF",
   "regra": "Compras acima de R$ 170 · válido até 01/01 ou enquanto durar",
