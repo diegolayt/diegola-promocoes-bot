@@ -1,5 +1,17 @@
 [
  {
+  "id": "radar-amz:B0CBQPG37R",
+  "loja": "amazon",
+  "titulo": "Forno Elétrico Philco 50L Dupla Resistência PFE52P 220v",
+  "imagem": "https://cdn5.telesco.pe/file/ItyZIDo--wTUBUKdZARVI2UDHPTlp1feaUIFU9kBvGsSIaVs0_eOnqUZhKrdDHD2YX5W9i6-jPkioIpJNS3o_U1bMVL3hzghYRr01FkVLcO5N8pVvhhGwdh1Tkfd2MLgPuyiqgnSvCFxxSeEj6QLBFPjV9FC2ejs4WYl3qRdMLxpMBDUtSMKy-niRHOi7xpAnSMVxsDPWzA0JzUAsZ34So1JOUmyShnf14gatN6C0mRwLgK6mM5E9q_PXV2oMu7fcHjAfedyLcgR_gs20Z_Ifrq_tE8qcnBqO29Noe7mBsfn9x_EgBsIvfZMWoMSzrGGujmuXxazSH-d0EGPO-yg_w.jpg",
+  "preco": 417,
+  "precoDe": 529,
+  "link": "https://www.amazon.com.br/dp/B0CBQPG37R?tag=diegola00-20",
+  "precoEm": "2027-01-02T11:33:52.636Z",
+  "publicadoEm": "2027-01-02T11:33:52.636Z",
+  "fonte": "radar"
+ },
+ {
   "id": "radar-amz:B0GFDP32S5",
   "loja": "amazon",
   "titulo": "SOUNDPEATS Air6 HS Fone Bluetooth, LDAC Hi-Res",
@@ -2505,42 +2517,6 @@
   "link": "https://www.amazon.com.br/dp/B0CP69PW35?tag=diegola00-20",
   "precoEm": "2026-12-30T11:48:14.841Z",
   "publicadoEm": "2026-12-30T11:48:14.841Z",
-  "fonte": "radar"
- },
- {
-  "id": "radar-amz:B0H4HB55J5",
-  "loja": "amazon",
-  "titulo": "Smart TV LG QNED70 50\" 4K Mini LED",
-  "imagem": "https://cdn1.telesco.pe/file/TgQrYHDEQIYH0CHPgHHxVYM7jtEmeJLl7kbHKA-bCrRUt2AKcQ9P9iO_sz_aWv9bVvrdiBoWJ72A_jue8TjC4cmxr8aj2eo8pp6L1ru3hlShyc6gbxq0GDWAWV4cx1_0qRiNBqvcXPhBxJph2kClZSeRqOCiY2KigDbctI02MqXyRuIH0VXVDtMJqkzYN4nZZNJsFIGUDVf1AUsrFPzqqdRIUQOM4iRlOecxGWdRqTsyU1glqvNjKxcFESW0mnC_0AjDnFO6k8ZRtfO_vgB3DmaWiYnfcUCAHFlz6eT27Az54NJoEtxhLFu3Kx4F6dp4CwMOOcoQTOHiu3L78C-gzQ.jpg",
-  "preco": 2338,
-  "precoDe": null,
-  "link": "https://www.amazon.com.br/dp/B0H4HB55J5?tag=diegola00-20",
-  "precoEm": "2026-12-30T11:33:13.279Z",
-  "publicadoEm": "2026-12-30T11:33:13.279Z",
-  "fonte": "radar"
- },
- {
-  "id": "radar-amz:B0DWBCG2M9",
-  "loja": "amazon",
-  "titulo": "Ninja, Liquidificador, Kitchen System, 3 em 1, 1.200W, 110V",
-  "imagem": "https://cdn5.telesco.pe/file/kHwSdU-F11oljZlLcPoZJdm1-V62FrXH6FC7AoexJ032Kql3lqFw6FlwQcknpUXU0IGabrV2ORUMP6ehpvgaYE5MlelMS3xO01NzS4bLdSOuO_yOvQPKswmnhP3bpblU2Vbe2vXo5Wjzl64s5R8o39RXsTRQWaXYI57i0C-sdQugbLa66vTXyOVDkvD7m4MPFULX0a2jVkETWxTejPDjeRtqVRAueWSq2JbxcnHIWXmRyQSBKhJ0Hn0ZJfVO2-2bNih6bd3MCbQk_3vwK013SCFm4HY9Ab13oZcn3cayk0VYdy5zMEhML7H7H3oLnHzCWvpqmJi8a0PNxqT4M5xpIA.jpg",
-  "preco": 1277,
-  "precoDe": 2499,
-  "link": "https://www.amazon.com.br/dp/B0DWBCG2M9?tag=diegola00-20",
-  "precoEm": "2026-12-30T11:22:02.335Z",
-  "publicadoEm": "2026-12-30T11:22:02.335Z",
-  "fonte": "radar"
- },
- {
-  "id": "radar-amz:B0CZ4C88VD",
-  "loja": "amazon",
-  "titulo": "Cafeteira Philco PCF20A 720ml 20 Cafezinhos 650W 127V",
-  "imagem": "https://cdn5.telesco.pe/file/Yt6BChKf2T4CHYB6YrHKoT3tUArcVWzeLf7gRYE3kVrY2G4FW9YOiInCsT2HTLJQqcuLkYKyvrVF1rTx98vzol-IosbCT8QUwUoTihMmOlU_8Pz8kFwacTXNkUQuiJbAhnTz8nCoqjgm00jOaKEERUhf2mwqU169IRDK0BV7ZppiVMZBJNFKUbS_wDBccKqfU6rLdqMooByPb6eNfvEVzNFNKdpGfrSAM5NMeEliw_k0XXB0GszQ6kQxzyB8djbfRfMfCCfktPyYlhil7m344dqJ2wrXep5-cIZt3q3JRPO9_hMqo_h2184imM7A9TahousJquZqMj9i33IBFaWg6w.jpg",
-  "preco": 89,
-  "precoDe": 169,
-  "link": "https://www.amazon.com.br/dp/B0CZ4C88VD?tag=diegola00-20",
-  "precoEm": "2026-12-30T11:18:49.539Z",
-  "publicadoEm": "2026-12-30T11:18:49.539Z",
   "fonte": "radar"
  }
 ]
